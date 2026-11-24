@@ -360,6 +360,15 @@ public abstract class AppWindow : PageWindow {
         }
     }
     
+    protected override void size_allocate (int width, int height, int baseline) {
+        base.size_allocate (width, height, baseline);
+
+        if (!maximized) {
+            dimensions.width = width;
+            dimensions.height = height;
+        }
+    }
+
     protected override bool close_request() {
         on_quit();
 
