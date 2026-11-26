@@ -59,7 +59,7 @@ public class ViewCollection : DataCollection {
     private ViewCollection mirroring = null;
     private unowned CreateView mirroring_ctor = null;
     private unowned CreateViewPredicate should_mirror = null;
-    private Gee.Set<ViewFilter> filters = new Gee.HashSet<ViewFilter>();
+    private Gee.ArrayList<ViewFilter> filters = new Gee.ArrayList<ViewFilter>();
     private DataSet selected = new DataSet();
     private DataSet visible = null;
     private Gee.HashSet<DataView> frozen_views_altered = null;
@@ -362,8 +362,9 @@ public class ViewCollection : DataCollection {
     
     // Runs predicate on all filters, returns ANDed result.
     private bool is_in_filter(DataView view) {
-        foreach (ViewFilter f in filters) {
-            if (!f.predicate(view))
+        // index loop: a foreach would allocate an iterator for each of the many views filtered
+        for (int i = 0; i < filters.size; i++) {
+            if (!filters[i].predicate(view))
                 return false;
         }
         return true;
