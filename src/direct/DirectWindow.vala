@@ -81,6 +81,8 @@ public class DirectWindow : AppWindow {
                 close_check_pending = false;
                 var result = get_direct_page().check_quit.end(res);
                 if (result) {
+                    Config.Facade.get_instance().set_direct_window_state(maximized, dimensions);
+
                     destroy();
                 }
             });
