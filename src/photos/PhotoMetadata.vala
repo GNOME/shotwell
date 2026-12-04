@@ -474,6 +474,18 @@ public class PhotoMetadata : MediaMetadata {
         return null;
     }
     
+    // Strips a leading 'lang="x-default" ' prefix that older gexiv2 builds
+    // leave in XMP LangAlt values (e.g. titles), so it never reaches the UI
+    // or exported files.
+    private static string strip_language_marker(string value) {
+        try {
+            var re = new Regex("^lang=\"?[A-Za-z0-9-]+\"?\\s+");
+            return re.replace(value, -1, 0, "", RegexMatchFlags.DEFAULT);
+        } catch (Error err) {
+            return value;
+        }
+    }
+    
     // Returns a List that has been filtered through a Set, so no duplicates will be returned.
     //
     // NOTE: get_tag_multiple() in gexiv2 currently does not work with EXIF tags (as EXIF can 
@@ -490,8 +502,8 @@ public class PhotoMetadata : MediaMetadata {
             
             Gee.HashSet<string> collection = new Gee.HashSet<string>();
             foreach (string value in values) {
-                string? prepped = prepare_input_text(value, PREPARE_STRING_OPTIONS,
-                    DEFAULT_USER_TEXT_INPUT_LENGTH);
+                string? prepped = prepare_input_text(strip_language_marker(value),
+                    PREPARE_STRING_OPTIONS, DEFAULT_USER_TEXT_INPUT_LENGTH);
                     
                 if (prepped != null && !collection.contains(prepped)) {
                     list.add(prepped);
