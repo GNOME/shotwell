@@ -22,16 +22,13 @@ camera, and from the File menu.
 * Drag-and-drop: Simply drag photos from your file manager and drop them
   onto the Shotwell window.  You may drag files or directories.  The photos
   will be imported into the library.
-
 * Camera: Connect your digital camera to your computer.  Shotwell will
   detect it and list it in the sidebar.  When you select the camera, Shotwell
   will load previews of each photo.  You may choose specific photos to
   import or to import them all.
-
   Shotwell uses gPhoto2 to communicate with digital cameras.  If your camera
   does not appear in Shotwell's sidebar or there is a problem importing
   photos, visit <http://www.gphoto.org> to see if it is supported.
-
 * File menu: Select File -> Import From Folder ... and select a directory
   from the chooser dialog box.  Shotwell will scan the directory and all
   sub-directories for photo files and automatically import them.
