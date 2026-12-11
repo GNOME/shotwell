@@ -36,15 +36,16 @@ camera, and from the File menu.
 Once your photos are in Shotwell's library, you can view, edit, and export
 them.
 
-Shotwell project page: <https://shotwell-project.org/>
-Shotwell documentation: <http://shotwell-project.org/doc/html/>
-GNOME Gitlab Project: <https://gitlab.gnome.org/GNOME/shotwell>
+## Further links
+
+* Shotwell project page: <https://shotwell-project.org/>
+* Shotwell documentation: <http://shotwell-project.org/doc/html/>
+* GNOME Gitlab Project: <https://gitlab.gnome.org/GNOME/shotwell>
+* FAQ: <https://gitlab.gnome.org/GNOME/shotwell/-/wikis/Frequently-Asked-Questions>
 
 The place for discussions with other users of Shotwell is GNOME's discourse,
 using the Application category and the tag "shotwell":
 
 <https://discourse.gnome.org/tag/shotwell>
 
-```text
 Copyright 2016 Software Freedom Conservancy Inc.
-```
