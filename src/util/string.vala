@@ -193,9 +193,10 @@ public string strip_leading_zeroes(string str) {
 
 public string remove_diacritics(string istring) {
     var builder = new StringBuilder ();
+    var normalized = istring.normalize();
     unichar ch;
     int i = 0;
-    while(istring.normalize().get_next_char(ref i, out ch)) {
+    while(normalized.get_next_char(ref i, out ch)) {
         switch(ch.type()) {
             case UnicodeType.CONTROL:
             case UnicodeType.FORMAT:
