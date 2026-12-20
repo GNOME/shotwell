@@ -362,9 +362,9 @@ public abstract class EditingHostPage : SinglePhotoPage {
         rotate_button_label = (Gtk.Label)builder.get_object("RotateButtonLabel");
         zoom_slider = (Gtk.Scale)builder.get_object("ZoomSlider");
 
-        // The enabled state was set way before we have access to the zoom_slider widget on
-        // initial creation. Just copy the state from one of the actions here.
-        zoom_slider.sensitive = get_action("Enhance").get_enabled();
+        // The slider state was set before we had access to the widget on initial creation.
+        // Sync it here from the photo and tool state.
+        sync_zoom_slider_sensitivity();
         
         var drag_gesture = new Gtk.GestureDrag();
         drag_gesture.set_name("Zoom Slider Drag");
@@ -621,6 +621,14 @@ public abstract class EditingHostPage : SinglePhotoPage {
     
     protected virtual void update_ui(bool missing) {
         //deactivate_tool();
+        sync_zoom_slider_sensitivity();
+    }
+
+    private void sync_zoom_slider_sensitivity() {
+        if (zoom_slider == null)
+            return;
+
+        zoom_slider.sensitive = !photo_missing && (current_tool == null);
     }
     
     // This should only be called when it's known that the photo is actually missing.
@@ -1570,7 +1578,7 @@ public abstract class EditingHostPage : SinglePhotoPage {
     
     private void on_tool_activated() {
         assert(current_editing_toggle != null);
-        zoom_slider.set_sensitive(false);
+        sync_zoom_slider_sensitivity();
         if (!(bool)current_editing_toggle.get_state()) {
              current_editing_toggle.change_state(true);
         }
@@ -1578,7 +1586,7 @@ public abstract class EditingHostPage : SinglePhotoPage {
     
     private void on_tool_deactivated() {
         assert(current_editing_toggle != null);
-        zoom_slider.set_sensitive(true);
+        sync_zoom_slider_sensitivity();
         if ((bool)current_editing_toggle.get_state()) {
             current_editing_toggle.change_state(false);
        }
