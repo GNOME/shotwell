@@ -466,8 +466,8 @@ public class StraightenTool : EditingTool {
      */
     public override void paint(Cairo.Context ctx) {
         var dim = canvas.get_surface_dim();
-        var w = dim.width * Application.get_scale();
-        var h = dim.height * Application.get_scale();
+        var w = dim.width;
+        var h = dim.height;
 
         // fill region behind the rotation surface with neutral color.
         canvas.get_default_ctx().identity_matrix();
