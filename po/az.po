@@ -1,64 +1,81 @@
 # Azerbaijani translation for shotwell
 # Copyright (c) 2013 Rosetta Contributors and Canonical Ltd 2013
 # This file is distributed under the same license as the shotwell package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2013.
 # Elmin Əlirzayev <elmin.alirzayev@gmail.com>, 2025.
+#  Nicat Məmmədov <n1c4t97@gmail.com>, 2026.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: shotwell\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/shotwell/issues\n"
-"POT-Creation-Date: 2026-10-28 13:31+0000\n"
-"PO-Revision-Date: 2026-10-30 15:56+0400\n"
-"Last-Translator: Nicat Məmmədov <n1c4t97@gmail.com>\n"
-"Language-Team: Azerbaijani <az@li.org>\n"
+"POT-Creation-Date: 2026-11-28 18:43+0000\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2026-10-01 16:56+0000\n"
-"X-Generator: Poedit 3.10\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: data/gsettings/org.gnome.shotwell-extras.gschema.xml:9 data/gsettings/org.gnome.shotwell.gschema.xml:442
+#: data/gsettings/org.gnome.shotwell-extras.gschema.xml:9
+#: data/gsettings/org.gnome.shotwell.gschema.xml:444
 msgid "OAuth Access Phase Token"
 msgstr "OAuth Giriş Mərhələsi Tokeni"
 
 #: data/gsettings/org.gnome.shotwell-extras.gschema.xml:10
-msgid "The authorization token for the currently logged in Tumblr user, if any"
-msgstr "Hazırda daxil olmuş Tumblr istifadəçisi üçün səlahiyətləndirmə tokeni (əgər varsa)"
+msgid ""
+"The authorization token for the currently logged in Tumblr user, if any"
+msgstr ""
+"Hazırda daxil olmuş Tumblr istifadəçisi üçün səlahiyətləndirmə tokeni (əgər "
+"varsa)"
 
-#: data/gsettings/org.gnome.shotwell-extras.gschema.xml:15 data/gsettings/org.gnome.shotwell.gschema.xml:448
+#: data/gsettings/org.gnome.shotwell-extras.gschema.xml:15
+#: data/gsettings/org.gnome.shotwell.gschema.xml:450
 msgid "OAuth Access Phase Token Secret"
 msgstr "OAuth Giriş Mərhələsi Token Sirri"
 
 #: data/gsettings/org.gnome.shotwell-extras.gschema.xml:16
-msgid "The cryptographic secret used to sign requests against the authorization token for the currently logged in Tumblr user, if any"
-msgstr "Hazırda daxil olmuş Tumblr istifadəçisi üçün səlahiyətləndirmə tokeninə qarşı sorğuları imzalamaq üçün istifadə olunan kriptoqrafik sirr (əgər varsa)"
+msgid ""
+"The cryptographic secret used to sign requests against the authorization "
+"token for the currently logged in Tumblr user, if any"
+msgstr ""
+"Hazırda daxil olmuş Tumblr istifadəçisi üçün səlahiyətləndirmə tokeninə "
+"qarşı sorğuları imzalamaq üçün istifadə olunan kriptoqrafik sirr (əgər "
+"varsa)"
 
-#: data/gsettings/org.gnome.shotwell-extras.gschema.xml:21 data/gsettings/org.gnome.shotwell.gschema.xml:454 data/gsettings/org.gnome.shotwell.gschema.xml:512 data/gsettings/org.gnome.shotwell.gschema.xml:574
+#: data/gsettings/org.gnome.shotwell-extras.gschema.xml:21
+#: data/gsettings/org.gnome.shotwell.gschema.xml:456
+#: data/gsettings/org.gnome.shotwell.gschema.xml:514
+#: data/gsettings/org.gnome.shotwell.gschema.xml:576
 msgid "username"
 msgstr "istifadəçi adı"
 
-#: data/gsettings/org.gnome.shotwell-extras.gschema.xml:22 data/gsettings/org.gnome.shotwell.gschema.xml:455
+#: data/gsettings/org.gnome.shotwell-extras.gschema.xml:22
+#: data/gsettings/org.gnome.shotwell.gschema.xml:457
 msgid "The user name of the currently logged in Flickr user, if any"
-msgstr "Hazırda daxil olmuş Flickr istifadəçisinin istifadəçi adı (əgər varsa)"
+msgstr ""
+"Hazırda daxil olmuş Flickr istifadəçisinin istifadəçi adı (əgər varsa)"
 
-#: data/gsettings/org.gnome.shotwell-extras.gschema.xml:27 data/gsettings/org.gnome.shotwell.gschema.xml:486
+#: data/gsettings/org.gnome.shotwell-extras.gschema.xml:27
+#: data/gsettings/org.gnome.shotwell.gschema.xml:488
 msgid "default size"
-msgstr "varsayılan ölçü"
+msgstr "standart ölçü"
 
 #: data/gsettings/org.gnome.shotwell-extras.gschema.xml:28
-msgid "A numeric code representing the default size for photos uploaded to Tumblr"
-msgstr "Tumblr-a yüklənən fotolar üçün varsayılan ölçünü təmsil edən rəqəmsal kod"
+msgid ""
+"A numeric code representing the default size for photos uploaded to Tumblr"
+msgstr ""
+"Tumblr-a yüklənən fotolar üçün standart ölçünü təmsil edən rəqəmsal kod"
 
 #: data/gsettings/org.gnome.shotwell-extras.gschema.xml:33
 msgid "default blog"
-msgstr "varsayılan bloq"
+msgstr "standart bloq"
 
 #: data/gsettings/org.gnome.shotwell-extras.gschema.xml:34
 msgid "The name of the default blog of the user, if any"
-msgstr "İstifadəçinin varsayılan bloqunun adı (əgər varsa)"
+msgstr "İstifadəçinin standart bloqunun adı (əgər varsa)"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:25
 msgid "display basic properties"
@@ -66,15 +83,20 @@ msgstr "əsas xüsusiyyətləri göstər"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:26
 msgid "True if the basic properties pane is to be displayed, false otherwise"
-msgstr "Əgər əsas xüsusiyyətlər paneli göstərilməlidirsə doğrudur, əks halda yanlışdır"
+msgstr ""
+"Əgər əsas xüsusiyyətlər paneli göstərilməlidirsə doğrudur, əks halda "
+"yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:31
 msgid "display extended properties"
 msgstr "genişləndirilmiş xüsusiyyətləri göstər"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:32
-msgid "True if the extended properties window is to be displayed, false otherwise"
-msgstr "Əgər genişləndirilmiş xüsusiyyətlər pəncərəsi göstərilməlidirsə doğrudur, əks halda yanlışdır"
+msgid ""
+"True if the extended properties window is to be displayed, false otherwise"
+msgstr ""
+"Əgər genişləndirilmiş xüsusiyyətlər pəncərəsi göstərilməlidirsə doğrudur, "
+"əks halda yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:37
 msgid "display sidebar"
@@ -90,7 +112,8 @@ msgstr "alət çubuğunu göstər"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:44
 msgid "True if the bottom toolbar is to be displayed, false otherwise"
-msgstr "Əgər aşağıdakı alət çubuğu göstərilməlidirsə doğrudur, əks halda yanlışdır"
+msgstr ""
+"Əgər aşağıdakı alət çubuğu göstərilməlidirsə doğrudur, əks halda yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:49
 msgid "display map widget"
@@ -106,57 +129,84 @@ msgstr "axtarış çubuğunu göstər"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:56
 msgid "True if the Search/Filter Toolbar is to be displayed, false otherwise"
-msgstr "Əgər axtarış/süzgəc alət çubuğu göstərilməlidirsə doğrudur, əks halda yanlışdır"
+msgstr ""
+"Əgər axtarış/süzgəc alət çubuğu göstərilməlidirsə doğrudur, əks halda "
+"yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:61
 msgid "display photo titles"
 msgstr "foto başlıqlarını göstər"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:62
-msgid "True if photo titles are to be displayed beneath thumbnails in collection views, false otherwise"
-msgstr "Əgər kolleksiya görünüşündə kiçik şəkillərin altında foto başlıqları göstərilməlidirsə doğrudur, əks halda yanlışdır"
+msgid ""
+"True if photo titles are to be displayed beneath thumbnails in collection "
+"views, false otherwise"
+msgstr ""
+"Əgər kolleksiya görünüşündə kiçik şəkillərin altında foto başlıqları "
+"göstərilməlidirsə doğrudur, əks halda yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:67
 msgid "display photo comments"
 msgstr "foto rəylərini göstər"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:68
-msgid "True if photo comments are to be displayed beneath thumbnails in collection views, false otherwise"
-msgstr "Əgər kolleksiya görünüşündə kiçik şəkillərin altında foto rəyləri göstərilməlidirsə doğrudur, əks halda yanlışdır"
+msgid ""
+"True if photo comments are to be displayed beneath thumbnails in collection "
+"views, false otherwise"
+msgstr ""
+"Əgər kolleksiya görünüşündə kiçik şəkillərin altında foto rəyləri "
+"göstərilməlidirsə doğrudur, əks halda yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:73
 msgid "display event comments"
 msgstr "hadisə rəylərini göstər"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:74
-msgid "True if event comments are to be displayed beneath thumbnails in event views, false otherwise"
-msgstr "Əgər hadisə görünüşündə kiçik şəkillərin altında hadisə rəyləri göstərilməlidirsə doğrudur, əks halda yanlışdır"
+msgid ""
+"True if event comments are to be displayed beneath thumbnails in event "
+"views, false otherwise"
+msgstr ""
+"Əgər hadisə görünüşündə kiçik şəkillərin altında hadisə rəyləri "
+"göstərilməlidirsə doğrudur, əks halda yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:79
 msgid "display photo tags"
 msgstr "foto teqlərini göstər"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:80
-msgid "True if photo tags are to be listed beneath thumbnails in collection views, false otherwise"
-msgstr "Əgər kolleksiya görünüşündə kiçik şəkillərin altında foto teqləri göstərilməlidirsə doğrudur, əks halda yanlışdır"
+msgid ""
+"True if photo tags are to be listed beneath thumbnails in collection views, "
+"false otherwise"
+msgstr ""
+"Əgər kolleksiya görünüşündə kiçik şəkillərin altında foto teqləri "
+"göstərilməlidirsə doğrudur, əks halda yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:85
 msgid "display photo ratings"
 msgstr "foto qiymətləndirmələrini göstər"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:86
-msgid "True if a photo’s rating should be displayed as overlaid trinket, false otherwise"
-msgstr "Əgər fotonun qiyməti üst-üstə işarə kimi göstərilməlidirsə doğrudur, əks halda yanlışdır"
+msgid ""
+"True if a photo’s rating should be displayed as overlaid trinket, false "
+"otherwise"
+msgstr ""
+"Əgər fotonun qiyməti üst-üstə işarə kimi göstərilməlidirsə doğrudur, əks "
+"halda yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:91
 msgid "rating filter level"
 msgstr "qiymətləndirmə süzgəc səviyyəsi"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:92
-msgid "Determines how to filter photos based on their ratings. 1: Rejected or better, 2: Unrated or better, 3: One or better, 4: Two or better, 5: Three or better, 6: Four or better, 7: Five or better"
+msgid ""
+"Determines how to filter photos based on their ratings. 1: Rejected or "
+"better, 2: Unrated or better, 3: One or better, 4: Two or better, 5: Three "
+"or better, 6: Four or better, 7: Five or better"
 msgstr ""
-"Fotoların qiymətləndirmələrinə görə necə süzüləcəyini müəyyən edir. 1: Rədd edilmiş və ya daha yaxşı, 2: Qiymətləndirilməmiş və ya daha yaxşı, 3: Bir və ya daha yaxşı, 4: İki və ya daha yaxşı, 5: Üç və ya daha "
-"yaxşı, 6: Dörd və ya daha yaxşı, 7: Beş və ya daha yaxşı"
+"Fotoların qiymətləndirmələrinə görə necə süzüləcəyini müəyyən edir. 1: Rədd "
+"edilmiş və ya daha yaxşı, 2: Qiymətləndirilməmiş və ya daha yaxşı, 3: Bir və"
+" ya daha yaxşı, 4: İki və ya daha yaxşı, 5: Üç və ya daha yaxşı, 6: Dörd və "
+"ya daha yaxşı, 7: Beş və ya daha yaxşı"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:97
 msgid "sort events ascending"
@@ -164,7 +214,9 @@ msgstr "hadisələri artan sıralama"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:98
 msgid "True if events should be sorted ascending, false if descending"
-msgstr "Əgər hadisələr artan qaydada sıralanmalıdırsa doğrudur, azalan qaydada olmalıdırsa yanlışdır"
+msgstr ""
+"Əgər hadisələr artan qaydada sıralanmalıdırsa doğrudur, azalan qaydada "
+"olmalıdırsa yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:103
 msgid "sort library photos ascending"
@@ -172,15 +224,20 @@ msgstr "kitabxana fotolarını artan sıralama"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:104
 msgid "True if library photos should be sorted ascending, false if descending"
-msgstr "Əgər kitabxana fotoları artan qaydada sıralanmalıdırsa doğrudur, azalan qaydada olmalıdırsa yanlışdır"
+msgstr ""
+"Əgər kitabxana fotoları artan qaydada sıralanmalıdırsa doğrudur, azalan "
+"qaydada olmalıdırsa yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:109
 msgid "sort library photos criteria"
 msgstr "kitabxana fotolarının sıralama meyarı"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:110
-msgid "A numeric code that specifies the sort criteria for photos in library views"
-msgstr "Kitabxana görünüşlərində fotolar üçün sıralama meyarını göstərən rəqəmsal kod"
+msgid ""
+"A numeric code that specifies the sort criteria for photos in library views"
+msgstr ""
+"Kitabxana görünüşlərində fotolar üçün sıralama meyarını göstərən rəqəmsal "
+"kod"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:115
 msgid "sort event photos ascending"
@@ -188,7 +245,9 @@ msgstr "hadisə fotolarını artan sıralama"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:116
 msgid "True if event photos should be sorted ascending, false if descending"
-msgstr "Əgər hadisə fotoları artan qaydada sıralanmalıdırsa doğrudur, azalan qaydada olmalıdırsa yanlışdır"
+msgstr ""
+"Əgər hadisə fotoları artan qaydada sıralanmalıdırsa doğrudur, azalan qaydada"
+" olmalıdırsa yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:121
 msgid "sort event photos criteria"
@@ -203,32 +262,49 @@ msgid "use 24 hour time"
 msgstr "24 saatlıq zamanı istifadə et"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:128
-msgid "True if should display times with a 24 hour clock, false if times should use AM/PM notation"
-msgstr "Əgər zaman 24 saatlıq formatda göstərilməlidirsə doğrudur, əks halda AM/PM qeydindən istifadə olunacaq"
+msgid ""
+"True if should display times with a 24 hour clock, false if times should use"
+" AM/PM notation"
+msgstr ""
+"Əgər zaman 24 saatlıq formatda göstərilməlidirsə doğrudur, əks halda AM/PM "
+"qeydindən istifadə olunacaq"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:133
 msgid "keep relative time between photos"
 msgstr "fotolar arasında nisbi zamanı saxla"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:134
-msgid "True if when adjusting time/date of photos, relative time should be maintained. False if all photos should be set to the same time"
-msgstr "Əgər fotoların tarix/zamanı tənzimlənərkən nisbi zaman saxlanmalıdırsa doğrudur, bütün fotolar eyni zamana qoyulmalıdırsa yanlışdır"
+msgid ""
+"True if when adjusting time/date of photos, relative time should be "
+"maintained. False if all photos should be set to the same time"
+msgstr ""
+"Əgər fotoların tarix/zamanı tənzimlənərkən nisbi zaman saxlanmalıdırsa "
+"doğrudur, bütün fotolar eyni zamana qoyulmalıdırsa yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:139
 msgid "modify original photo files"
 msgstr "orijinal foto fayllarını dəyiş"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:140
-msgid "True if when adjusting time/date of photos, the original files should be modified as well. False if changes are made only in the database"
-msgstr "Əgər fotoların tarix/zamanı tənzimlənərkən orijinal fayllar da dəyişdirilməlidirsə doğrudur, yalnız verilənlər bazasında dəyişiklik edilirsə yanlışdır"
+msgid ""
+"True if when adjusting time/date of photos, the original files should be "
+"modified as well. False if changes are made only in the database"
+msgstr ""
+"Əgər fotoların tarix/zamanı tənzimlənərkən orijinal fayllar da "
+"dəyişdirilməlidirsə doğrudur, yalnız verilənlər bazasında dəyişiklik "
+"edilirsə yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:145
 msgid "show welcome dialog on startup"
 msgstr "başlanğıcda xoş gəldiniz dialoqunu göstər"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:146
-msgid "True if, when on startup, a welcome dialog should be shown. False if it should not be shown"
-msgstr "Əgər başlanğıcda xoş gəldiniz dialoqu göstərilməlidirsə doğrudur, göstərilməməlidirsə yanlışdır"
+msgid ""
+"True if, when on startup, a welcome dialog should be shown. False if it "
+"should not be shown"
+msgstr ""
+"Əgər başlanğıcda xoş gəldiniz dialoqu göstərilməlidirsə doğrudur, "
+"göstərilməməlidirsə yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:151
 msgid "sidebar position"
@@ -275,16 +351,22 @@ msgid "color for solid transparency background"
 msgstr "bərk şəffaflıq arxa fonu üçün rəng"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:182
-msgid "Color to use if background for transparent images is set to solid color"
-msgstr "Əgər şəffaf şəkillər üçün arxa fon düz rəng seçilərsə istifadə olunacaq rəng"
+msgid ""
+"Color to use if background for transparent images is set to solid color"
+msgstr ""
+"Əgər şəffaf şəkillər üçün arxa fon düz rəng seçilərsə istifadə olunacaq rəng"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:187
 msgid "Selection state of “hide photos” option"
 msgstr "“fotoları gizlət” seçiminin seçim vəziyyəti"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:188
-msgid "Last used selection state of the “hide photos already imported” option in the import page"
-msgstr "İdxal səhifəsində “artıq idxal edilmiş fotoları gizlət” seçiminin sonuncu istifadə vəziyyəti"
+msgid ""
+"Last used selection state of the “hide photos already imported” option in "
+"the import page"
+msgstr ""
+"İdxal səhifəsində “artıq idxal edilmiş fotoları gizlət” seçiminin sonuncu "
+"istifadə vəziyyəti"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:195
 msgid "duration"
@@ -299,7 +381,8 @@ msgid "transition duration"
 msgstr "keçid müddəti"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:202
-msgid "The time (in seconds) that a transition runs between photos in a slideshow"
+msgid ""
+"The time (in seconds) that a transition runs between photos in a slideshow"
 msgstr "Slayd-şouda fotolar arasında keçidin davametmə müddəti (saniyə ilə)"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:207
@@ -307,8 +390,10 @@ msgid "transition effect id"
 msgstr "keçid effekti id-si"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:208
-msgid "The time (in seconds) to show each transition between photos in a slideshow"
-msgstr "Slayd-şouda fotolar arasındakı hər keçidin göstərilmə müddəti (saniyə ilə)"
+msgid ""
+"The time (in seconds) to show each transition between photos in a slideshow"
+msgstr ""
+"Slayd-şouda fotolar arasındakı hər keçidin göstərilmə müddəti (saniyə ilə)"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:213
 msgid "Show title"
@@ -318,7 +403,8 @@ msgstr "Başlığı göstər"
 msgid "Whether to show the title of a photo during the slideshow"
 msgstr "Slayd-şou zamanı fotonun başlığının göstərilib-göstərilməməsi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:219 data/ui/slideshow_settings.ui:78
+#: data/gsettings/org.gnome.shotwell.gschema.xml:219
+#: data/ui/slideshow_settings.ui:78
 msgid "Shuffle"
 msgstr "Qarışdır"
 
@@ -356,7 +442,8 @@ msgstr "birbaşa redaktə pəncərəsini böyüt"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:246
 msgid "True if direct-edit application is maximized, false otherwise"
-msgstr "Əgər birbaşa redaktə tətbiqi böyüdülübsə doğrudur, əks halda yanlışdır"
+msgstr ""
+"Əgər birbaşa redaktə tətbiqi böyüdülübsə doğrudur, əks halda yanlışdır"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:251
 msgid "width of direct-edit window"
@@ -379,8 +466,12 @@ msgid "sidebar divider position"
 msgstr "yan panel bölücüsünün mövqeyi"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:264
-msgid "The last recorded position of the divider between the sidebar and view in library application window"
-msgstr "Kitabxana tətbiqi pəncərəsində yan panel ilə görünüş arasındakı bölücünün son qeydə alınmış mövqeyi"
+msgid ""
+"The last recorded position of the divider between the sidebar and view in "
+"library application window"
+msgstr ""
+"Kitabxana tətbiqi pəncərəsində yan panel ilə görünüş arasındakı bölücünün "
+"son qeydə alınmış mövqeyi"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:271
 msgid "import directory"
@@ -395,48 +486,67 @@ msgid "watch library directory for new files"
 msgstr "kitabxana qovluğunu yeni fayllar üçün izləmək"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:278
-msgid "If true, files added to the library directory are automatically imported"
-msgstr "Əgər doğrudursa, kitabxana qovluğuna əlavə edilən fayllar avtomatik idxal ediləcək"
+msgid ""
+"If true, files added to the library directory are automatically imported"
+msgstr ""
+"Əgər doğrudursa, kitabxana qovluğuna əlavə edilən fayllar avtomatik idxal "
+"ediləcək"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:283
 msgid "write metadata to master files"
 msgstr "metadatanı əsas fayllara yaz"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:284
-msgid "If true, changes to metadata (tags, titles, etc.) are written to the master photo file"
-msgstr "Əgər doğrudursa, metadata (teqlər, başlıqlar və s.) dəyişiklikləri əsas foto faylına yazılacaq"
+msgid ""
+"If true, changes to metadata (tags, titles, etc.) are written to the master "
+"photo file"
+msgstr ""
+"Əgər doğrudursa, metadata (teqlər, başlıqlar və s.) dəyişiklikləri əsas foto"
+" faylına yazılacaq"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:289
 msgid "use lowercase filenames"
 msgstr "fayl adlarını kiçik hərflə istifadə et"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:290
-msgid "If true, Shotwell will convert all filenames to lowercase when importing photo files"
-msgstr "Əgər doğrudursa, Shotwell foto faylları idxal edərkən bütün fayl adlarını kiçik hərflərə çevirəcək"
+msgid ""
+"If true, Shotwell will convert all filenames to lowercase when importing "
+"photo files"
+msgstr ""
+"Əgər doğrudursa, Shotwell foto faylları idxal edərkən bütün fayl adlarını "
+"kiçik hərflərə çevirəcək"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:295
 msgid "directory pattern"
 msgstr "qovluq naxışı"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:296
-msgid "A string encoding a naming pattern that will be used to name photo directories on import"
-msgstr "İdxal zamanı foto qovluqlarının adlandırılması üçün istifadə olunacaq ad naxışını kodlayan sətir"
+msgid ""
+"A string encoding a naming pattern that will be used to name photo "
+"directories on import"
+msgstr ""
+"İdxal zamanı foto qovluqlarının adlandırılması üçün istifadə olunacaq ad "
+"naxışını kodlayan sətir"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:301
 msgid "directory pattern custom"
 msgstr "fərdi qovluq naxışı"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:302
-msgid "A string encoding a custom naming pattern that will be used to name photo directories on import"
-msgstr "İdxal zamanı foto qovluqlarını adlandırmaq üçün istifadə olunacaq fərdi ad naxışını kodlayan sətir"
+msgid ""
+"A string encoding a custom naming pattern that will be used to name photo "
+"directories on import"
+msgstr ""
+"İdxal zamanı foto qovluqlarını adlandırmaq üçün istifadə olunacaq fərdi ad "
+"naxışını kodlayan sətir"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:307
 msgid "RAW developer default"
-msgstr "RAW inkişafçı varsayılanı"
+msgstr "RAW inkişafçı standartı"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:308
 msgid "Default option for which RAW developer Shotwell will use"
-msgstr "Shotwell-in istifadə edəcəyi RAW inkişafçısı üçün varsayılan seçim"
+msgstr "Shotwell-in istifadə edəcəyi RAW inkişafçısı üçün standart seçim"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:315
 msgid "Most-recently-used crop aspect ratio menu choice"
@@ -451,16 +561,24 @@ msgid "Most-recently-used crop custom aspect ratio’s numerator"
 msgstr "Ən son istifadə olunmuş fərdi kəsim nisbətinin surəti"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:321
-msgid "A nonzero, positive integer representing the width part of the last custom crop ratio the user entered"
-msgstr "İstifadəçinin daxil etdiyi sonuncu fərdi kəsim nisbətinin en hissəsini təmsil edən müsbət, sıfır olmayan tam ədəd"
+msgid ""
+"A nonzero, positive integer representing the width part of the last custom "
+"crop ratio the user entered"
+msgstr ""
+"İstifadəçinin daxil etdiyi sonuncu fərdi kəsim nisbətinin en hissəsini "
+"təmsil edən müsbət, sıfır olmayan tam ədəd"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:325
 msgid "Most-recently-used crop custom aspect ratio’s denominator"
 msgstr "Ən son istifadə olunmuş fərdi kəsim nisbətinin məxrəci"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:326
-msgid "A nonzero, positive integer representing the height part of the last custom crop ratio the user entered"
-msgstr "İstifadəçinin daxil etdiyi sonuncu fərdi kəsim nisbətinin hündürlük hissəsini təmsil edən müsbət, sıfır olmayan tam ədəd"
+msgid ""
+"A nonzero, positive integer representing the height part of the last custom "
+"crop ratio the user entered"
+msgstr ""
+"İstifadəçinin daxil etdiyi sonuncu fərdi kəsim nisbətinin hündürlük "
+"hissəsini təmsil edən müsbət, sıfır olmayan tam ədəd"
 
 #: data/gsettings/org.gnome.shotwell.gschema.xml:333
 msgid "external photo editor"
@@ -478,476 +596,591 @@ msgstr "xarici RAW redaktor"
 msgid "External application used to edit RAW photos"
 msgstr "RAW fotolarını redaktə etmək üçün istifadə olunan xarici tətbiq"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:383 data/gsettings/org.gnome.shotwell.gschema.xml:384
+#: data/gsettings/org.gnome.shotwell.gschema.xml:385
+#: data/gsettings/org.gnome.shotwell.gschema.xml:386
 msgid "Setting in export dialog: how to trim images"
 msgstr "İxrac dialoqunda tənzimləmə: şəkillərin necə kəsilməsi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:389
+#: data/gsettings/org.gnome.shotwell.gschema.xml:391
 msgid "export metadata"
 msgstr "metadatanı ixrac et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:390
+#: data/gsettings/org.gnome.shotwell.gschema.xml:392
 msgid "Setting in export dialog: option to export metadata"
 msgstr "İxrac dialoqunda tənzimləmə: metadata ixrac seçimi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:395
+#: data/gsettings/org.gnome.shotwell.gschema.xml:397
 msgid "format setting, special value"
 msgstr "format tənzimləməsi, xüsusi dəyər"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:396
+#: data/gsettings/org.gnome.shotwell.gschema.xml:398
 msgid "Setting in export dialog: format setting, special value"
 msgstr "İxrac dialoqunda tənzimləmə: format tənzimləməsi, xüsusi dəyər"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:401
+#: data/gsettings/org.gnome.shotwell.gschema.xml:403
 msgid "format setting, type value"
 msgstr "format tənzimləməsi, tip dəyəri"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:402
+#: data/gsettings/org.gnome.shotwell.gschema.xml:404
 msgid "Setting in export dialog: format setting, type value"
 msgstr "İxrac dialoqunda tənzimləmə: format tənzimləməsi, tip dəyəri"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:407
+#: data/gsettings/org.gnome.shotwell.gschema.xml:409
 msgid "JPEG quality option"
 msgstr "JPEG keyfiyyəti seçimi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:408
+#: data/gsettings/org.gnome.shotwell.gschema.xml:410
 msgid "Setting in export dialog: jpeg quality option"
 msgstr "İxrac dialoqunda tənzimləmə: JPEG keyfiyyəti seçimi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:413
+#: data/gsettings/org.gnome.shotwell.gschema.xml:415
 msgid "maximal size of image"
 msgstr "şəklin maksimal ölçüsü"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:414
+#: data/gsettings/org.gnome.shotwell.gschema.xml:416
 msgid "Setting in export dialog: maximal size of image"
 msgstr "İxrac dialoqunda tənzimləmə: şəklin maksimal ölçüsü"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:421
+#: data/gsettings/org.gnome.shotwell.gschema.xml:423
 msgid "last used publishing service"
 msgstr "ən son istifadə olunmuş yayım xidməti"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:422 data/gsettings/org.gnome.shotwell.gschema.xml:428
-msgid "A numeric code representing the last service to which photos were published"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:424
+#: data/gsettings/org.gnome.shotwell.gschema.xml:430
+msgid ""
+"A numeric code representing the last service to which photos were published"
 msgstr "Fotoların yayımlandığı son xidməti təmsil edən rəqəmsal kod"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:427
+#: data/gsettings/org.gnome.shotwell.gschema.xml:429
 msgid "default publishing service"
-msgstr "varsayılan yayım xidməti"
+msgstr "standart yayım xidməti"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:443
-msgid "The authorization token for the currently logged in Flickr user, if any"
-msgstr "Hazırda daxil olmuş Flickr istifadəçisi üçün səlahiyətləndirmə tokeni (əgər varsa)"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:445
+msgid ""
+"The authorization token for the currently logged in Flickr user, if any"
+msgstr ""
+"Hazırda daxil olmuş Flickr istifadəçisi üçün səlahiyətləndirmə tokeni (əgər "
+"varsa)"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:449
-msgid "The cryptographic secret used to sign requests against the authorization token for the currently logged in Flickr user, if any"
-msgstr "Hazırda daxil olmuş Flickr istifadəçisi üçün səlahiyətləndirmə tokeninə qarşı sorğuları imzalamaqda istifadə olunan kriptoqrafik gizli açar (əgər varsa)"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:451
+msgid ""
+"The cryptographic secret used to sign requests against the authorization "
+"token for the currently logged in Flickr user, if any"
+msgstr ""
+"Hazırda daxil olmuş Flickr istifadəçisi üçün səlahiyətləndirmə tokeninə "
+"qarşı sorğuları imzalamaqda istifadə olunan kriptoqrafik gizli açar (əgər "
+"varsa)"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:460
+#: data/gsettings/org.gnome.shotwell.gschema.xml:462
 msgid "default size code"
-msgstr "varsayılan ölçü kodu"
+msgstr "standart ölçü kodu"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:461
-msgid "A numeric code representing the default size for photos published to Flickr"
-msgstr "Flickr-ə yayımlanan olunan fotolar üçün varsayılan ölçünü təmsil edən rəqəmsal kod"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:463
+msgid ""
+"A numeric code representing the default size for photos published to Flickr"
+msgstr ""
+"Flickr-ə yayımlanan olunan fotolar üçün standart ölçünü təmsil edən rəqəmsal"
+" kod"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:466
+#: data/gsettings/org.gnome.shotwell.gschema.xml:468
 msgid "default visibility"
-msgstr "varsayılan görünürlük"
+msgstr "standart görünürlük"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:467
-msgid "A numeric code representing the default visibility for photos published to Flickr"
-msgstr "Flickr-ə yayımlanan fotolar üçün varsayılan görünürlüğü təmsil edən rəqəmsal kod"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:469
+msgid ""
+"A numeric code representing the default visibility for photos published to "
+"Flickr"
+msgstr ""
+"Flickr-ə yayımlanan fotolar üçün standart görünürlüğü təmsil edən rəqəmsal "
+"kod"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:472 data/gsettings/org.gnome.shotwell.gschema.xml:498 data/gsettings/org.gnome.shotwell.gschema.xml:548 data/gsettings/org.gnome.shotwell.gschema.xml:598
+#: data/gsettings/org.gnome.shotwell.gschema.xml:474
+#: data/gsettings/org.gnome.shotwell.gschema.xml:500
+#: data/gsettings/org.gnome.shotwell.gschema.xml:550
+#: data/gsettings/org.gnome.shotwell.gschema.xml:600
 msgid "remove sensitive info from uploads"
 msgstr "yükləmələrdən həssas məlumatı sil"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:473
-msgid "Whether images being uploaded to Flickr should have their metadata removed first"
-msgstr "Flickr-ə yüklənən şəkillərin metadata məlumatlarının əvvəlcə silinib-silinməməsi"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:475
+msgid ""
+"Whether images being uploaded to Flickr should have their metadata removed "
+"first"
+msgstr ""
+"Flickr-ə yüklənən şəkillərin metadata məlumatlarının əvvəlcə silinib-"
+"silinməməsi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:480 data/gsettings/org.gnome.shotwell.gschema.xml:618
+#: data/gsettings/org.gnome.shotwell.gschema.xml:482
+#: data/gsettings/org.gnome.shotwell.gschema.xml:620
 msgid "refresh token"
 msgstr "yeniləmə tokeni"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:481
-msgid "The OAuth token used to refresh the Google Photos session for the currently logged in user, if any"
-msgstr "Hazırda daxil olmuş istifadəçi üçün Google Photos sessiyasını yeniləməkdə istifadə olunan OAuth tokeni (əgər varsa)"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:483
+msgid ""
+"The OAuth token used to refresh the Google Photos session for the currently "
+"logged in user, if any"
+msgstr ""
+"Hazırda daxil olmuş istifadəçi üçün Google Photos seansını yeniləməkdə "
+"istifadə olunan OAuth tokeni (əgər varsa)"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:487
-msgid "A numeric code representing the default size for photos uploaded to Google Photos Albums"
-msgstr "Google Photos albomlarına yüklənən fotolar üçün varsayılan ölçünü təmsil edən rəqəmsal kod"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:489
+msgid ""
+"A numeric code representing the default size for photos uploaded to Google "
+"Photos Albums"
+msgstr ""
+"Google Photos albomlarına yüklənən fotolar üçün standart ölçünü təmsil edən "
+"rəqəmsal kod"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:492 data/gsettings/org.gnome.shotwell.gschema.xml:592
+#: data/gsettings/org.gnome.shotwell.gschema.xml:494
+#: data/gsettings/org.gnome.shotwell.gschema.xml:594
 msgid "last album"
 msgstr "son albom"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:493 data/gsettings/org.gnome.shotwell.gschema.xml:593
+#: data/gsettings/org.gnome.shotwell.gschema.xml:495
+#: data/gsettings/org.gnome.shotwell.gschema.xml:595
 msgid "The name of the last album the user published photos to, if any"
 msgstr "İstifadəçinin fotoları yayımladığı son albomun adı (əgər varsa)"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:499
-msgid "Whether images being uploaded to Google Photos should have their metadata removed first"
-msgstr "Google Photos-a yüklənən şəkillərin metadata məlumatlarının əvvəlcə silinib-silinməməsi"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:501
+msgid ""
+"Whether images being uploaded to Google Photos should have their metadata "
+"removed first"
+msgstr ""
+"Google Photos-a yüklənən şəkillərin metadata məlumatlarının əvvəlcə silinib-"
+"silinməməsi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:506
+#: data/gsettings/org.gnome.shotwell.gschema.xml:508
 msgid "Piwigo URL"
 msgstr "Piwigo URL-i"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:507
+#: data/gsettings/org.gnome.shotwell.gschema.xml:509
 msgid "URL of the Piwigo server"
 msgstr "Piwigo serverinin URL-i"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:513
+#: data/gsettings/org.gnome.shotwell.gschema.xml:515
 msgid "Piwigo username, if logged in"
 msgstr "Piwigo istifadəçi adı (əgər daxil olunubsa)"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:518
+#: data/gsettings/org.gnome.shotwell.gschema.xml:520
 msgid "password"
 msgstr "şifrə"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:519
+#: data/gsettings/org.gnome.shotwell.gschema.xml:521
 msgid "Piwigo password, if logged in"
 msgstr "Piwigo şifrəsi (əgər daxil olunubsa)"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:524
+#: data/gsettings/org.gnome.shotwell.gschema.xml:526
 msgid "remember password"
 msgstr "şifrəni yadda saxla"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:525
+#: data/gsettings/org.gnome.shotwell.gschema.xml:527
 msgid "If true, remember the Piwigo password"
 msgstr "Əgər doğrudursa, Piwigo şifrəsi yadda saxlanılacaq"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:530
+#: data/gsettings/org.gnome.shotwell.gschema.xml:532
 msgid "last category"
 msgstr "son kateqoriya"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:531
+#: data/gsettings/org.gnome.shotwell.gschema.xml:533
 msgid "The last selected Piwigo category"
 msgstr "Ən son seçilmiş Piwigo kateqoriyası"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:536
+#: data/gsettings/org.gnome.shotwell.gschema.xml:538
 msgid "last permission level"
 msgstr "son icazə səviyyəsi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:537
+#: data/gsettings/org.gnome.shotwell.gschema.xml:539
 msgid "The last chosen Piwigo permission level"
 msgstr "Ən son seçilmiş Piwigo icazə səviyyəsi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:542
+#: data/gsettings/org.gnome.shotwell.gschema.xml:544
 msgid "last photo size"
 msgstr "son foto ölçüsü"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:543
-msgid "A numeric code representing the last photo size preset used when publishing to Piwigo"
-msgstr "Piwigo-ya yayımlanarkən istifadə olunan son foto ölçü əvvəlcədən qurulmasını təmsil edən rəqəmsal kod"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:545
+msgid ""
+"A numeric code representing the last photo size preset used when publishing "
+"to Piwigo"
+msgstr ""
+"Piwigo-ya yayımlanarkən istifadə olunan son foto ölçü əvvəlcədən qurulmasını"
+" təmsil edən rəqəmsal kod"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:549
-msgid "Whether images being uploaded to Piwigo should have their metadata removed first"
-msgstr "Piwigo-ya yüklənən şəkillərin metadata məlumatlarının əvvəlcə silinib-silinməməsi"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:551
+msgid ""
+"Whether images being uploaded to Piwigo should have their metadata removed "
+"first"
+msgstr ""
+"Piwigo-ya yüklənən şəkillərin metadata məlumatlarının əvvəlcə silinib-"
+"silinməməsi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:554
-msgid "if title is set and comment unset, use title as comment for uploads to Piwigo"
-msgstr "əgər başlıq müəyyən edilib, amma rəy müəyyən edilməyibsə, Piwigo-ya yükləmələr üçün başlıqdan rəy kimi istifadə et"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:556
+msgid ""
+"if title is set and comment unset, use title as comment for uploads to "
+"Piwigo"
+msgstr ""
+"əgər başlıq müəyyən edilib, amma rəy müəyyən edilməyibsə, Piwigo-ya "
+"yükləmələr üçün başlıqdan rəy kimi istifadə et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:555
-msgid "Whether images being uploaded to Piwigo should have their comment set from the title if title is set and comment unset"
-msgstr "Əgər başlıq müəyyən olunub, rəy müəyyən edilməyibsə, Piwigo-ya yüklənən şəkillərin rəyinin başlıqdan götürülməsi"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:557
+msgid ""
+"Whether images being uploaded to Piwigo should have their comment set from "
+"the title if title is set and comment unset"
+msgstr ""
+"Əgər başlıq müəyyən olunub, rəy müəyyən edilməyibsə, Piwigo-ya yüklənən "
+"şəkillərin rəyinin başlıqdan götürülməsi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:560
+#: data/gsettings/org.gnome.shotwell.gschema.xml:562
 msgid "do not upload tags when uploading to Piwigo"
 msgstr "Piwigo-ya yükləyərkən etiketləri yükləmə"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:561
-msgid "Whether images being uploaded to Piwigo should have their tags removed on upload, such that these tags will not appear on the remote Piwigo server"
-msgstr "Piwigo-ya yüklənən şəkillərin teqlərinin yükləmə zamanı silinməsi, beləliklə bu teqlərin uzaq Piwigo serverində görünməməsi"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:563
+msgid ""
+"Whether images being uploaded to Piwigo should have their tags removed on "
+"upload, such that these tags will not appear on the remote Piwigo server"
+msgstr ""
+"Piwigo-ya yüklənən şəkillərin teqlərinin yükləmə zamanı silinməsi, beləliklə"
+" bu teqlərin uzaq Piwigo serverində görünməməsi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:566
+#: data/gsettings/org.gnome.shotwell.gschema.xml:568
 msgid "do not upload ratings when uploading to Piwigo"
 msgstr "Piwigo-ya yükləyərkən reytinqləri yükləmə"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:567
-msgid "Whether images being uploaded to Piwigo should have their ratings uploaded, such that these ratings will not appear on the remote Piwigo server"
-msgstr "Piwigo-ya yüklənən şəkillərin reytinqlərinin yüklənməməsi, beləliklə bu reytinqlərin uzaq Piwigo serverində görünməməsi"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:569
+msgid ""
+"Whether images being uploaded to Piwigo should have their ratings uploaded, "
+"such that these ratings will not appear on the remote Piwigo server"
+msgstr ""
+"Piwigo-ya yüklənən şəkillərin reytinqlərinin yüklənməməsi, beləliklə bu "
+"reytinqlərin uzaq Piwigo serverində görünməməsi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:575
+#: data/gsettings/org.gnome.shotwell.gschema.xml:577
 msgid "Gallery3 username"
 msgstr "Gallery3 istifadəçi adı"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:580
+#: data/gsettings/org.gnome.shotwell.gschema.xml:582
 msgid "API key"
 msgstr "API açarı"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:581
+#: data/gsettings/org.gnome.shotwell.gschema.xml:583
 msgid "Gallery3 API key"
 msgstr "Gallery3 API açarı"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:586
+#: data/gsettings/org.gnome.shotwell.gschema.xml:588
 msgid "URL"
 msgstr "URL"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:587
+#: data/gsettings/org.gnome.shotwell.gschema.xml:589
 msgid "Gallery3 site URL"
 msgstr "Gallery3 saytının URL-i"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:599
-msgid "Whether images being uploaded to Gallery3 should have their metadata removed first"
-msgstr "Gallery3-ə yüklənən şəkillərin metadata məlumatlarının əvvəlcə silinib-silinməməsi"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:601
+msgid ""
+"Whether images being uploaded to Gallery3 should have their metadata removed"
+" first"
+msgstr ""
+"Gallery3-ə yüklənən şəkillərin metadata məlumatlarının əvvəlcə silinib-"
+"silinməməsi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:604
+#: data/gsettings/org.gnome.shotwell.gschema.xml:606
 msgid "scaling constraint of uploaded picture"
 msgstr "yüklənmiş şəkil üçün miqyas məhdudiyyəti"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:605
+#: data/gsettings/org.gnome.shotwell.gschema.xml:607
 msgid "The scaling constraint ID of the picture to be uploaded"
 msgstr "Yüklənəcək şəkil üçün miqyas məhdudiyyəti ID-si"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:610
+#: data/gsettings/org.gnome.shotwell.gschema.xml:612
 msgid "pixels of the major axis uploaded picture"
 msgstr "yüklənmiş şəkilin əsas oxunun pikselləri"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:611
-msgid "The pixels of the major axis of the picture to be uploaded; used only if scaling-constraint-id is an appropriate value"
-msgstr "Yüklənəcək şəkilin əsas oxunun pikselləri; yalnız scaling-constraint-id uyğun dəyər olduqda istifadə olunur"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:613
+msgid ""
+"The pixels of the major axis of the picture to be uploaded; used only if "
+"scaling-constraint-id is an appropriate value"
+msgstr ""
+"Yüklənəcək şəkilin əsas oxunun pikselləri; yalnız scaling-constraint-id "
+"uyğun dəyər olduqda istifadə olunur"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:619
-msgid "The OAuth token used to refresh the YouTube session for the currently logged in user, if any"
-msgstr "Hazırda daxil olmuş istifadəçi üçün YouTube sessiyasını yeniləməkdə istifadə olunan OAuth tokeni (əgər varsa)"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:621
+msgid ""
+"The OAuth token used to refresh the YouTube session for the currently logged"
+" in user, if any"
+msgstr ""
+"Hazırda daxil olmuş istifadəçi üçün YouTube seansını yeniləməkdə istifadə "
+"olunan OAuth tokeni (əgər varsa)"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:626
+#: data/gsettings/org.gnome.shotwell.gschema.xml:628
 msgid "last used import service"
 msgstr "ən son istifadə olunmuş idxal xidməti"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:627
-msgid "A numeric code representing the last service from which photos were imported"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:629
+msgid ""
+"A numeric code representing the last service from which photos were imported"
 msgstr "Fotoların idxal edildiyi son xidməti təmsil edən rəqəmsal kod"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:634
+#: data/gsettings/org.gnome.shotwell.gschema.xml:636
 msgid "content layout mode"
 msgstr "məzmun düzülüş rejimi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:635
-msgid "A numeric code that describes how photos are laid out on the page during printing"
-msgstr "Çap zamanı fotoların səhifədə necə yerləşdirildiyini təsvir edən rəqəmsal kod"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:637
+msgid ""
+"A numeric code that describes how photos are laid out on the page during "
+"printing"
+msgstr ""
+"Çap zamanı fotoların səhifədə necə yerləşdirildiyini təsvir edən rəqəmsal "
+"kod"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:640
+#: data/gsettings/org.gnome.shotwell.gschema.xml:642
 msgid "content ppi"
 msgstr "məzmun ppi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:641
-msgid "The number of pixels per inch (ppi) sent to the printer during printing"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:643
+msgid ""
+"The number of pixels per inch (ppi) sent to the printer during printing"
 msgstr "Çap zamanı printerə göndərilən hər düym üçün piksel sayı (ppi)"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:646
+#: data/gsettings/org.gnome.shotwell.gschema.xml:648
 msgid "content width"
 msgstr "məzmunun eni"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:647
+#: data/gsettings/org.gnome.shotwell.gschema.xml:649
 msgid "The width of the printed emulsion on the page when printing"
 msgstr "Çap zamanı səhifədə çap olunan emulsiyanın eni"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:652
+#: data/gsettings/org.gnome.shotwell.gschema.xml:654
 msgid "content height"
 msgstr "məzmunun hündürlüyü"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:653
+#: data/gsettings/org.gnome.shotwell.gschema.xml:655
 msgid "The height of the printed emulsion on the page when printing"
 msgstr "Çap zamanı səhifədə çap olunan emulsiyanın hündürlüyü"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:658
+#: data/gsettings/org.gnome.shotwell.gschema.xml:660
 msgid "content units"
 msgstr "məzmun vahidləri"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:659
-msgid "A numeric code representing unit of measure (inches or centimeters) used when printing"
-msgstr "Çap zamanı istifadə olunan ölçü vahidini (düym və ya santimetr) təmsil edən rəqəmsal kod"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:661
+msgid ""
+"A numeric code representing unit of measure (inches or centimeters) used "
+"when printing"
+msgstr ""
+"Çap zamanı istifadə olunan ölçü vahidini (düym və ya santimetr) təmsil edən "
+"rəqəmsal kod"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:664
+#: data/gsettings/org.gnome.shotwell.gschema.xml:666
 msgid "images per page code"
 msgstr "səhifə üzrə şəkillər kodu"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:665
-msgid "A numeric code representing the currently selected images per page mode used when printing"
-msgstr "Çap zamanı istifadə olunan, seçilmiş səhifə üzrə şəkil rejimini təmsil edən ədədi kod"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:667
+msgid ""
+"A numeric code representing the currently selected images per page mode used"
+" when printing"
+msgstr ""
+"Çap zamanı istifadə olunan, seçilmiş səhifə üzrə şəkil rejimini təmsil edən "
+"ədədi kod"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:670
+#: data/gsettings/org.gnome.shotwell.gschema.xml:672
 msgid "size selection"
 msgstr "ölçü seçimi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:671
-msgid "The index of the current print size in a pre-defined list of standard sizes"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:673
+msgid ""
+"The index of the current print size in a pre-defined list of standard sizes"
 msgstr "Mövcud çap ölçüsünün standart ölçülər siyahısındakı indeksi"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:676
+#: data/gsettings/org.gnome.shotwell.gschema.xml:678
 msgid "match aspect ratio"
 msgstr "nisbəti uyğunlaşdır"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:677
-msgid "Determines whether custom print sizes must match the aspect ratio of the original photo"
-msgstr "Fərdi çap ölçülərinin orijinal şəkilin nisbətinə uyğun olub-olmamasını təyin edir"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:679
+msgid ""
+"Determines whether custom print sizes must match the aspect ratio of the "
+"original photo"
+msgstr ""
+"Fərdi çap ölçülərinin orijinal şəkilin nisbətinə uyğun olub-olmamasını təyin"
+" edir"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:682
+#: data/gsettings/org.gnome.shotwell.gschema.xml:684
 msgid "print titles"
 msgstr "başlıqları çap et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:683
-msgid "True if the title of a photo should be printed when the photo is printed, false otherwise"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:685
+msgid ""
+"True if the title of a photo should be printed when the photo is printed, "
+"false otherwise"
 msgstr "Şəklin çapı zamanı başlıq da çap ediləcəksə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:688
+#: data/gsettings/org.gnome.shotwell.gschema.xml:690
 msgid "titles font"
 msgstr "başlıq şriftləri"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:689
+#: data/gsettings/org.gnome.shotwell.gschema.xml:691
 msgid "The name of the font to use for photo titles when they are printed"
 msgstr "Şəkil başlıqlarını çap edərkən istifadə olunacaq şriftin adı"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:694
+#: data/gsettings/org.gnome.shotwell.gschema.xml:696
 msgid "Stored system printing settings"
-msgstr "Yadda saxlanılan sistem çap ayarları"
+msgstr "Yadda saxlanılan sistem çap tənzimləmələri"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:695
+#: data/gsettings/org.gnome.shotwell.gschema.xml:697
 msgid "The stored settings of the system print dialog"
-msgstr "Sistem çap dialoqunun saxlanılan ayarları"
+msgstr "Sistem çap dialoqunun saxlanılan tənzimləmələri"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:700
+#: data/gsettings/org.gnome.shotwell.gschema.xml:702
 msgid "Stored page settings"
-msgstr "Saxlanılmış səhifə ayarları"
+msgstr "Saxlanılmış səhifə tənzimləmələri"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:701
+#: data/gsettings/org.gnome.shotwell.gschema.xml:703
 msgid "The stored settings of the print dialog page settings"
-msgstr "Çap dialoq səhifəsi ayarlarının saxlanılan ayarları"
+msgstr "Çap dialoq səhifəsi tənzimləmələrinin saxlanılan tənzimləmələri"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:712
+#: data/gsettings/org.gnome.shotwell.gschema.xml:714
 msgid "enable flickr publishing plugin"
 msgstr "Flickr yayımlama qoşmasını aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:713
+#: data/gsettings/org.gnome.shotwell.gschema.xml:715
 msgid "True if the Flickr publishing plugin is enabled, false otherwise"
 msgstr "Flickr yayımlama plaginini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:718 data/gsettings/org.gnome.shotwell.gschema.xml:724
+#: data/gsettings/org.gnome.shotwell.gschema.xml:720
+#: data/gsettings/org.gnome.shotwell.gschema.xml:726
 msgid "enable Google Photos publishing plugin"
 msgstr "Google Fotolar yayımlama qoşmasını aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:719 data/gsettings/org.gnome.shotwell.gschema.xml:725
-msgid "True if the Google Photos publishing plugin is enabled, false otherwise"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:721
+#: data/gsettings/org.gnome.shotwell.gschema.xml:727
+msgid ""
+"True if the Google Photos publishing plugin is enabled, false otherwise"
 msgstr "Google Photos yayımlama plaginini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:730
+#: data/gsettings/org.gnome.shotwell.gschema.xml:732
 msgid "enable youtube publishing plugin"
 msgstr "YouTube yayımlama qoşmasını aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:731
+#: data/gsettings/org.gnome.shotwell.gschema.xml:733
 msgid "True if the YouTube publishing plugin is enabled, false otherwise"
 msgstr "YouTube yayımlama plaginini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:736
+#: data/gsettings/org.gnome.shotwell.gschema.xml:738
 msgid "enable piwigo publishing plugin"
 msgstr "Piwigo yayımlama qoşmasını aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:737
+#: data/gsettings/org.gnome.shotwell.gschema.xml:739
 msgid "True if the Piwigo publishing plugin is enabled, false otherwise"
 msgstr "Piwigo yayımlama plaginini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:742
+#: data/gsettings/org.gnome.shotwell.gschema.xml:744
 msgid "enable tumblr publishing plugin"
 msgstr "Tumblr yayımlama qoşmasını aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:743
+#: data/gsettings/org.gnome.shotwell.gschema.xml:745
 msgid "True if the Tumblr publishing plugin is enabled, false otherwise"
 msgstr "Tumblr yayımlama plaginini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:748
+#: data/gsettings/org.gnome.shotwell.gschema.xml:750
 msgid "enable gallery3 publishing plugin"
 msgstr "Gallery3 yayımlama qoşmasını aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:749
+#: data/gsettings/org.gnome.shotwell.gschema.xml:751
 msgid "True if the Gallery3 publishing plugin is enabled, false otherwise"
 msgstr "Gallery3 yayımlama plaginini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:754
+#: data/gsettings/org.gnome.shotwell.gschema.xml:756
 msgid "enable slideshow crumble transition"
 msgstr "slayd-şou crumble keçidini aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:755
-msgid "True if the Crumble slideshow transition plugin is enabled, false otherwise"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:757
+msgid ""
+"True if the Crumble slideshow transition plugin is enabled, false otherwise"
 msgstr "Crumble slayd-şou keçid plagini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:760
+#: data/gsettings/org.gnome.shotwell.gschema.xml:762
 msgid "enable slideshow fade transition"
 msgstr "slayd-şou fade keçidini aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:761
-msgid "True if the Fade slideshow transition plugin is enabled, false otherwise"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:763
+msgid ""
+"True if the Fade slideshow transition plugin is enabled, false otherwise"
 msgstr "Fade slayd-şou keçid plagini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:766
+#: data/gsettings/org.gnome.shotwell.gschema.xml:768
 msgid "enable slideshow slide transition"
 msgstr "slayd-şou slide keçidini aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:767
-msgid "True if the Slide slideshow transition plugin is enabled, false otherwise"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:769
+msgid ""
+"True if the Slide slideshow transition plugin is enabled, false otherwise"
 msgstr "Slide slayd-şou keçid plagini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:772
+#: data/gsettings/org.gnome.shotwell.gschema.xml:774
 msgid "enable slideshow clock transition"
 msgstr "slayd-şou clock keçidini aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:773
-msgid "True if the Clock slideshow transition plugin is enabled, false otherwise"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:775
+msgid ""
+"True if the Clock slideshow transition plugin is enabled, false otherwise"
 msgstr "Clock slayd-şou keçid plagini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:778
+#: data/gsettings/org.gnome.shotwell.gschema.xml:780
 msgid "enable slideshow circle transition"
 msgstr "slayd-şou circle keçidini aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:779
-msgid "True if the Circle slideshow transition plugin is enabled, false otherwise"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:781
+msgid ""
+"True if the Circle slideshow transition plugin is enabled, false otherwise"
 msgstr "Circle slayd-şou keçid plagini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:784
+#: data/gsettings/org.gnome.shotwell.gschema.xml:786
 msgid "enable slideshow circles transition"
 msgstr "slayd-şou circles keçidini aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:785
-msgid "True if the Circles slideshow transition plugin is enabled, false otherwise"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:787
+msgid ""
+"True if the Circles slideshow transition plugin is enabled, false otherwise"
 msgstr "Circles slayd-şou keçid plagini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:790
+#: data/gsettings/org.gnome.shotwell.gschema.xml:792
 msgid "enable slideshow blinds transition"
 msgstr "slayd-şou blinds keçidini aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:791
-msgid "True if the Blinds slideshow transition plugin is enabled, false otherwise"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:793
+msgid ""
+"True if the Blinds slideshow transition plugin is enabled, false otherwise"
 msgstr "Blinds slayd-şou keçid plagini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:796
+#: data/gsettings/org.gnome.shotwell.gschema.xml:798
 msgid "enable slideshow squares transition"
 msgstr "slayd-şou squares keçidini aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:797
-msgid "True if the Squares slideshow transition plugin is enabled, false otherwise"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:799
+msgid ""
+"True if the Squares slideshow transition plugin is enabled, false otherwise"
 msgstr "Squares slayd-şou keçid plagini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:802
+#: data/gsettings/org.gnome.shotwell.gschema.xml:804
 msgid "enable slideshow stripes transition"
 msgstr "slayd-şou stripes keçidini aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:803
-msgid "True if the Stripes slideshow transition plugin is enabled, false otherwise"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:805
+msgid ""
+"True if the Stripes slideshow transition plugin is enabled, false otherwise"
 msgstr "Stripes slayd-şou keçid plagini aktivdirsə doğru, əks halda yalnış"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:808
+#: data/gsettings/org.gnome.shotwell.gschema.xml:810
 msgid "enable slideshow chess transition"
 msgstr "slayd-şou şahmat keçidini aktiv et"
 
-#: data/gsettings/org.gnome.shotwell.gschema.xml:809
-msgid "True if the Chess-Board slideshow transition plugin is enabled, false otherwise"
-msgstr "Şahmat lövhəsi slayd-şou keçid plagini aktivdirsə doğru, əks halda yalnış"
+#: data/gsettings/org.gnome.shotwell.gschema.xml:811
+msgid ""
+"True if the Chess-Board slideshow transition plugin is enabled, false "
+"otherwise"
+msgstr ""
+"Şahmat lövhəsi slayd-şou keçid plagini aktivdirsə doğru, əks halda yalnış"
 
-#: data/org.gnome.Shotwell.desktop.in:5 data/org.gnome.Shotwell.metainfo.xml.in:11 data/ui/collection.ui:87 data/ui/event.ui:355 data/ui/event.ui:523 data/ui/faces.ui:355 data/ui/media.ui:355
-#: data/ui/photo_context.ui:94 data/ui/photo.ui:348 data/ui/tags.ui:355 src/photos/RawSupport.vala:309
+#: data/org.gnome.Shotwell.desktop.in:5
+#: data/org.gnome.Shotwell.metainfo.xml.in:11 data/ui/collection.ui:87
+#: data/ui/event.ui:355 data/ui/event.ui:523 data/ui/faces.ui:355
+#: data/ui/media.ui:355 data/ui/photo_context.ui:94 data/ui/photo.ui:348
+#: data/ui/tags.ui:355 src/photos/RawSupport.vala:309
 msgid "Shotwell"
 msgstr "Shotwell"
 
@@ -959,10 +1192,13 @@ msgstr "Foto İdarəedicisi"
 msgid "Organize your photos"
 msgstr "Şəkillərinizi təşkil edin"
 
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.Shotwell.desktop.in:9
-msgid "album;camera;cameras;crop;edit;enhance;export;gallery;image;images;import;organize;photo;photographs;photos;picture;pictures;photography;print;publish;rotate;share;tags;video;flickr;picasa;youtube;piwigo;"
-msgstr "albom;kamera;kameralar;kəs;redaktə;inkişaf;ixrac;qalereya;şəkil;şəkillər;idxal;təşkil;foto;fotolar;şəkillər;rəsmlər;fotoqrafiya;çap;yayımla;çevir;paylaş;teqlər;video;flickr;picasa;youtube;piwigo;"
+msgid ""
+"album;camera;cameras;crop;edit;enhance;export;gallery;image;images;import;organize;photo;photographs;photos;picture;pictures;photography;print;publish;rotate;share;tags;video;flickr;picasa;youtube;piwigo;"
+msgstr ""
+"albom;kamera;kameralar;kəs;redaktə;inkişaf;ixrac;qalereya;şəkil;şəkillər;idxal;təşkil;foto;fotolar;şəkillər;rəsmlər;fotoqrafiya;çap;yayımla;çevir;paylaş;teqlər;video;flickr;picasa;youtube;piwigo;"
 
 #: data/org.gnome.Shotwell.desktop.in:22
 msgid "Manage Different Profiles"
@@ -974,20 +1210,33 @@ msgstr "Rəqəmsal foto təşkilatçısı"
 
 #: data/org.gnome.Shotwell.metainfo.xml.in:14
 msgid ""
-"Shotwell is an easy-to-use, fast photo organizer designed for the GNOME desktop. It allows you to import photos from your camera or disk, organize them by date and subject matter, even ratings. It also offers "
-"basic photo editing, like crop, red-eye correction, color adjustments, and straighten. Shotwell’s non-destructive photo editor does not alter your master photos, making it easy to experiment and correct errors."
+"Shotwell is an easy-to-use, fast photo organizer designed for the GNOME "
+"desktop. It allows you to import photos from your camera or disk, organize "
+"them by date and subject matter, even ratings. It also offers basic photo "
+"editing, like crop, red-eye correction, color adjustments, and straighten. "
+"Shotwell’s non-destructive photo editor does not alter your master photos, "
+"making it easy to experiment and correct errors."
 msgstr ""
-"Shotwell GNOME masaüstü üçün hazırlanmış, istifadəsi asan və sürətli foto təşkilatçıdır. O, şəkilləri kameradan və ya diskdən idxal etməyə, onları tarixə və mövzuya, hətta qiymətləndirməyə görə təşkil etməyə "
-"imkan verir. Bundan əlavə, kəsmə, qırmızı gözün aradan qaldırılması, rəng düzəlişləri və düzləşdirmə kimi əsas foto redaktəsini təklif edir. Shotwell-in dağıdıcı olmayan foto redaktoru əsas şəkillərinizi "
-"dəyişmir, bu da sınamağı və xətaları düzəltməyi asanlaşdırır."
+"Shotwell GNOME masaüstü üçün hazırlanmış, istifadəsi asan və sürətli foto "
+"təşkilatçıdır. O, şəkilləri kameradan və ya diskdən idxal etməyə, onları "
+"tarixə və mövzuya, hətta qiymətləndirməyə görə təşkil etməyə imkan verir. "
+"Bundan əlavə, kəsmə, qırmızı gözün aradan qaldırılması, rəng düzəlişləri və "
+"düzləşdirmə kimi əsas foto redaktəsini təklif edir. Shotwell-in dağıdıcı "
+"olmayan foto redaktoru əsas şəkillərinizi dəyişmir, bu da sınamağı və "
+"xətaları düzəltməyi asanlaşdırır."
 
 #: data/org.gnome.Shotwell.metainfo.xml.in:21
-msgid "When ready, Shotwell can upload your photos to various web services, such as Flickr, Google Photos, and more."
-msgstr "Hazır olduqda, Shotwell şəkillərinizi Flickr, Google Photos və digər müxtəlif veb xidmətlərə yükləyə bilər."
+msgid ""
+"When ready, Shotwell can upload your photos to various web services, such as"
+" Flickr, Google Photos, and more."
+msgstr ""
+"Hazır olduqda, Shotwell şəkillərinizi Flickr, Google Photos və digər "
+"müxtəlif veb xidmətlərə yükləyə bilər."
 
 #: data/org.gnome.Shotwell.metainfo.xml.in:25
 msgid "Shotwell supports JPEG, PNG, TIFF, and a variety of RAW file formats."
-msgstr "Shotwell JPEG, PNG, TIFF və müxtəlif RAW fayl formatlarını dəstəkləyir."
+msgstr ""
+"Shotwell JPEG, PNG, TIFF və müxtəlif RAW fayl formatlarını dəstəkləyir."
 
 #: data/org.gnome.Shotwell.metainfo.xml.in:37
 msgid "The Shotwell developers"
@@ -1021,102 +1270,146 @@ msgstr "Shotwell Görüntüləyicisi"
 msgid "Photo Viewer"
 msgstr "Foto Görüntüləyicisi"
 
-#: data/ui/collection.ui:10 data/ui/direct_context.ui:10 data/ui/direct.ui:139 data/ui/event.ui:446 data/ui/photo_context.ui:9 data/ui/photo.ui:224 src/CollectionPage.vala:106 src/Resources.vala:159
+#: data/ui/collection.ui:10 data/ui/direct_context.ui:10 data/ui/direct.ui:139
+#: data/ui/event.ui:446 data/ui/photo_context.ui:9 data/ui/photo.ui:224
+#: src/CollectionPage.vala:106 src/Resources.vala:159
 msgid "_Enhance"
 msgstr "_Təkmilləşdir"
 
-#: data/ui/collection.ui:15 data/ui/direct_context.ui:15 data/ui/direct.ui:166 data/ui/event.ui:451 data/ui/photo_context.ui:14 data/ui/photo.ui:251 src/CollectionPage.vala:107 src/Resources.vala:187
+#: data/ui/collection.ui:15 data/ui/direct_context.ui:15 data/ui/direct.ui:166
+#: data/ui/event.ui:451 data/ui/photo_context.ui:14 data/ui/photo.ui:251
+#: src/CollectionPage.vala:107 src/Resources.vala:187
 msgid "Re_vert to Original"
 msgstr "_Orijinala qaytar"
 
-#: data/ui/collection.ui:21 data/ui/event.ui:406 data/ui/event.ui:457 data/ui/faces.ui:389 data/ui/media.ui:389 data/ui/photo.ui:376 data/ui/tags.ui:389 src/Resources.vala:285
+#: data/ui/collection.ui:21 data/ui/event.ui:406 data/ui/event.ui:457
+#: data/ui/faces.ui:389 data/ui/media.ui:389 data/ui/photo.ui:376
+#: data/ui/tags.ui:389 src/Resources.vala:285
 msgid "Add _Tags…"
 msgstr "_Teqlər əlavə et…"
 
-#: data/ui/collection.ui:26 data/ui/event.ui:411 data/ui/event.ui:462 data/ui/faces.ui:394 data/ui/media.ui:394 data/ui/photo_context.ui:25 data/ui/photo.ui:381 data/ui/tags.ui:394 src/Resources.vala:359
+#: data/ui/collection.ui:26 data/ui/event.ui:411 data/ui/event.ui:462
+#: data/ui/faces.ui:394 data/ui/media.ui:394 data/ui/photo_context.ui:25
+#: data/ui/photo.ui:381 data/ui/tags.ui:394 src/Resources.vala:359
 msgid "Modif_y Tags…"
 msgstr "Teqləri _dəyiş…"
 
-#: data/ui/collection.ui:35 data/ui/event.ui:280 data/ui/event.ui:471 data/ui/faces.ui:280 data/ui/media.ui:280 data/ui/photo_context.ui:33 data/ui/photo.ui:269 data/ui/tags.ui:280
+#: data/ui/collection.ui:35 data/ui/event.ui:280 data/ui/event.ui:471
+#: data/ui/faces.ui:280 data/ui/media.ui:280 data/ui/photo_context.ui:33
+#: data/ui/photo.ui:269 data/ui/tags.ui:280
 msgid "Toggle _Flag"
 msgstr "_İşarəni dəyiş"
 
-#: data/ui/collection.ui:41 data/ui/event.ui:285 data/ui/event.ui:477 data/ui/faces.ui:285 data/ui/media.ui:285 data/ui/photo_context.ui:38 data/ui/photo.ui:274 data/ui/tags.ui:285 src/Resources.vala:219
+#: data/ui/collection.ui:41 data/ui/event.ui:285 data/ui/event.ui:477
+#: data/ui/faces.ui:285 data/ui/media.ui:285 data/ui/photo_context.ui:38
+#: data/ui/photo.ui:274 data/ui/tags.ui:285 src/Resources.vala:219
 msgid "_Set Rating"
 msgstr "_Qiymətləndirmə təyin et"
 
-#: data/ui/collection.ui:64 data/ui/event.ui:313 data/ui/event.ui:500 data/ui/faces.ui:313 data/ui/media.ui:313 data/ui/photo_context.ui:66 data/ui/photo.ui:302 data/ui/tags.ui:313 src/Resources.vala:229
+#: data/ui/collection.ui:64 data/ui/event.ui:313 data/ui/event.ui:500
+#: data/ui/faces.ui:313 data/ui/media.ui:313 data/ui/photo_context.ui:66
+#: data/ui/photo.ui:302 data/ui/tags.ui:313 src/Resources.vala:229
 msgid "_Unrated"
 msgstr "_Qiymətləndirilməmiş"
 
-#: data/ui/collection.ui:68 data/ui/event.ui:318 data/ui/event.ui:504 data/ui/faces.ui:318 data/ui/media.ui:318 data/ui/photo_context.ui:71 data/ui/photo.ui:307 data/ui/tags.ui:318 src/Resources.vala:235
+#: data/ui/collection.ui:68 data/ui/event.ui:318 data/ui/event.ui:504
+#: data/ui/faces.ui:318 data/ui/media.ui:318 data/ui/photo_context.ui:71
+#: data/ui/photo.ui:307 data/ui/tags.ui:318 src/Resources.vala:235
 msgid "_Rejected"
 msgstr "_Rədd edilmiş"
 
-#: data/ui/collection.ui:74 data/ui/event.ui:325 data/ui/event.ui:510 data/ui/faces.ui:325 data/ui/media.ui:325 data/ui/photo_context.ui:78 data/ui/photo.ui:314 data/ui/tags.ui:325 src/Resources.vala:223
+#: data/ui/collection.ui:74 data/ui/event.ui:325 data/ui/event.ui:510
+#: data/ui/faces.ui:325 data/ui/media.ui:325 data/ui/photo_context.ui:78
+#: data/ui/photo.ui:314 data/ui/tags.ui:325 src/Resources.vala:223
 msgid "_Increase"
 msgstr "_Artır"
 
-#: data/ui/collection.ui:78 data/ui/event.ui:330 data/ui/event.ui:514 data/ui/faces.ui:330 data/ui/media.ui:330 data/ui/photo_context.ui:83 data/ui/photo.ui:319 data/ui/tags.ui:330 src/Resources.vala:226
+#: data/ui/collection.ui:78 data/ui/event.ui:330 data/ui/event.ui:514
+#: data/ui/faces.ui:330 data/ui/media.ui:330 data/ui/photo_context.ui:83
+#: data/ui/photo.ui:319 data/ui/tags.ui:330 src/Resources.vala:226
 msgid "_Decrease"
 msgstr "_Azalt"
 
-#: data/ui/collection.ui:84 data/ui/event.ui:352 data/ui/event.ui:520 data/ui/faces.ui:352 data/ui/media.ui:352 data/ui/photo_context.ui:91 data/ui/photo.ui:345 data/ui/tags.ui:352
+#: data/ui/collection.ui:84 data/ui/event.ui:352 data/ui/event.ui:520
+#: data/ui/faces.ui:352 data/ui/media.ui:352 data/ui/photo_context.ui:91
+#: data/ui/photo.ui:345 data/ui/tags.ui:352
 msgid "_Developer"
 msgstr "_İnkişafçı"
 
-#: data/ui/collection.ui:92 data/ui/event.ui:360 data/ui/event.ui:528 data/ui/faces.ui:360 data/ui/media.ui:360 data/ui/photo_context.ui:99 data/ui/photo.ui:353 data/ui/tags.ui:360 src/camera/CameraBranch.vala:97
-#: src/camera/ImportPage.vala:701 src/photos/RawSupport.vala:312
+#: data/ui/collection.ui:92 data/ui/event.ui:360 data/ui/event.ui:528
+#: data/ui/faces.ui:360 data/ui/media.ui:360 data/ui/photo_context.ui:99
+#: data/ui/photo.ui:353 data/ui/tags.ui:360 src/camera/CameraBranch.vala:97
+#: src/camera/ImportPage.vala:561 src/photos/RawSupport.vala:312
 msgid "Camera"
 msgstr "Kamera"
 
-#: data/ui/collection.ui:100 data/ui/event.ui:339 data/ui/event.ui:536 data/ui/faces.ui:339 data/ui/media.ui:339 data/ui/photo_context.ui:108 data/ui/photo.ui:328 data/ui/tags.ui:339 src/Resources.vala:271
+#: data/ui/collection.ui:100 data/ui/event.ui:339 data/ui/event.ui:536
+#: data/ui/faces.ui:339 data/ui/media.ui:339 data/ui/photo_context.ui:108
+#: data/ui/photo.ui:328 data/ui/tags.ui:339 src/Resources.vala:271
 msgid "Edit _Title…"
 msgstr "_Başlığı redaktə et…"
 
-#: data/ui/collection.ui:105 data/ui/events_directory.ui:143 data/ui/events_directory.ui:185 data/ui/event.ui:344 data/ui/event.ui:397 data/ui/event.ui:541 data/ui/faces.ui:344 data/ui/media.ui:344
-#: data/ui/photo_context.ui:113 data/ui/photo.ui:333 data/ui/tags.ui:344 src/Resources.vala:275
+#: data/ui/collection.ui:105 data/ui/events_directory.ui:143
+#: data/ui/events_directory.ui:185 data/ui/event.ui:344 data/ui/event.ui:397
+#: data/ui/event.ui:541 data/ui/faces.ui:344 data/ui/media.ui:344
+#: data/ui/photo_context.ui:113 data/ui/photo.ui:333 data/ui/tags.ui:344
+#: src/Resources.vala:275
 msgid "Edit _Comment…"
 msgstr "_Rəyi redaktə et…"
 
-#: data/ui/collection.ui:110 data/ui/event.ui:546 data/ui/photo_context.ui:118 data/ui/photo.ui:362 src/CollectionPage.vala:130 src/Resources.vala:292
+#: data/ui/collection.ui:110 data/ui/event.ui:546 data/ui/photo_context.ui:118
+#: data/ui/photo.ui:362 src/CollectionPage.vala:130 src/Resources.vala:292
 msgid "Open With E_xternal Editor"
-msgstr "Xarici redaktorla aç"
+msgstr "_Xarici redaktorla aç"
 
-#: data/ui/collection.ui:115 data/ui/event.ui:551 data/ui/photo_context.ui:123 data/ui/photo.ui:367 src/CollectionPage.vala:133 src/Resources.vala:294
+#: data/ui/collection.ui:115 data/ui/event.ui:551 data/ui/photo_context.ui:123
+#: data/ui/photo.ui:367 src/CollectionPage.vala:133 src/Resources.vala:294
 msgid "Open With RA_W Editor"
-msgstr "RAW redaktoru ilə aç"
+msgstr "RA_W redaktoru ilə aç"
 
-#: data/ui/collection.ui:121 data/ui/event.ui:386 data/ui/event.ui:557 data/ui/faces.ui:380 data/ui/media.ui:380 data/ui/photo_context.ui:129 data/ui/tags.ui:380
+#: data/ui/collection.ui:121 data/ui/event.ui:386 data/ui/event.ui:557
+#: data/ui/faces.ui:380 data/ui/media.ui:380 data/ui/photo_context.ui:129
+#: data/ui/tags.ui:380
 msgid "View Eve_nt for Photo"
 msgstr "Şəkil üçün _hadisəyə bax"
 
-#: data/ui/collection.ui:125 data/ui/direct_context.ui:21 data/ui/direct.ui:33 data/ui/event.ui:26 data/ui/event.ui:561 data/ui/faces.ui:26 data/ui/media.ui:26 data/ui/photo_context.ui:133 data/ui/photo.ui:36
-#: data/ui/tags.ui:26 data/ui/trash.ui:19 data/ui/trash.ui:227 src/Resources.vala:782
+#: data/ui/collection.ui:125 data/ui/direct_context.ui:21 data/ui/direct.ui:33
+#: data/ui/event.ui:26 data/ui/event.ui:561 data/ui/faces.ui:26
+#: data/ui/media.ui:26 data/ui/photo_context.ui:133 data/ui/photo.ui:36
+#: data/ui/tags.ui:26 data/ui/trash.ui:19 data/ui/trash.ui:227
+#: src/Resources.vala:782
 msgid "Show in File Mana_ger"
-msgstr "Fayl idarəedicisində göstər"
+msgstr "Fayl idarəedicisində _göstər"
 
-#: data/ui/collection.ui:130 data/ui/direct_context.ui:26 data/ui/direct.ui:26 data/ui/event.ui:566 data/ui/photo.ui:29 src/CollectionPage.vala:70 src/Resources.vala:296
+#: data/ui/collection.ui:130 data/ui/direct_context.ui:26 data/ui/direct.ui:26
+#: data/ui/event.ui:566 data/ui/photo.ui:29 src/CollectionPage.vala:70
+#: src/Resources.vala:296
 msgid "Send _To…"
 msgstr "_Göndər…"
 
-#: data/ui/collection.ui:136 data/ui/event.ui:78 data/ui/event.ui:572 data/ui/faces.ui:78 data/ui/media.ui:78 data/ui/photo_context.ui:144 data/ui/photo.ui:83 data/ui/tags.ui:78 src/Resources.vala:791
+#: data/ui/collection.ui:136 data/ui/event.ui:78 data/ui/event.ui:572
+#: data/ui/faces.ui:78 data/ui/media.ui:78 data/ui/photo_context.ui:144
+#: data/ui/photo.ui:83 data/ui/tags.ui:78 src/Resources.vala:791
 msgid "_Move to Trash"
 msgstr "Zibil qutusuna _köçür"
 
-#: data/ui/collection.ui:152 data/ui/editing-toolbar.ui:16 src/Resources.vala:115
+#: data/ui/collection.ui:152 data/ui/editing-toolbar.ui:16
+#: src/Resources.vala:115
 msgid "Rotate the photos right (press Ctrl to rotate left)"
 msgstr "Şəkilləri sağa döndür (sola döndürmək üçün Ctrl basın)"
 
-#: data/ui/collection.ui:170 data/ui/editing-toolbar.ui:34 src/Resources.vala:113 src/Resources.vala:118
+#: data/ui/collection.ui:170 data/ui/editing-toolbar.ui:34
+#: src/Resources.vala:113 src/Resources.vala:118
 msgid "Rotate"
 msgstr "Döndür"
 
-#: data/ui/collection.ui:180 data/ui/editing-toolbar.ui:161 src/Resources.vala:161
+#: data/ui/collection.ui:180 data/ui/editing-toolbar.ui:161
+#: src/Resources.vala:161
 msgid "Automatically improve the photo’s appearance"
 msgstr "Şəklin görünüşünü avtomatik yaxşılaşdır"
 
-#: data/ui/collection.ui:198 data/ui/editing-toolbar.ui:179 src/Resources.vala:160
+#: data/ui/collection.ui:198 data/ui/editing-toolbar.ui:179
+#: src/Resources.vala:160
 msgid "Enhance"
 msgstr "Yaxşılaşdır"
 
@@ -1124,65 +1417,86 @@ msgstr "Yaxşılaşdır"
 msgid "Publish to various websites"
 msgstr "Müxtəlif vebsaytlarda yayımla"
 
-#: data/ui/collection.ui:232 plugins/shotwell-publishing/piwigo_publishing_options_pane.ui:226 src/Resources.vala:268
+#: data/ui/collection.ui:232
+#: plugins/shotwell-publishing/piwigo_publishing_options_pane.ui:226
+#: src/Resources.vala:268
 msgid "Publish"
 msgstr "Yayımla"
 
-#: data/ui/collection.ui:248 data/ui/import.ui:251 data/ui/offline.ui:228 data/ui/trash.ui:305 src/Resources.vala:301
+#: data/ui/collection.ui:248 data/ui/import.ui:251 data/ui/offline.ui:228
+#: data/ui/trash.ui:305 src/Resources.vala:301
 msgid "Find an image by typing text that appears in its name or tags"
 msgstr "Adında və ya teqlərində görünən mətni yazaraq şəkil tap"
 
-#: data/ui/collection.ui:266 data/ui/import.ui:269 data/ui/offline.ui:246 data/ui/trash.ui:298 src/Resources.vala:300
+#: data/ui/collection.ui:266 data/ui/import.ui:269 data/ui/offline.ui:246
+#: data/ui/trash.ui:298 src/Resources.vala:300
 msgid "Find"
 msgstr "Tap"
 
-#: data/ui/direct.ui:8 data/ui/events_directory.ui:8 data/ui/event.ui:8 data/ui/faces.ui:8 data/ui/import_queue.ui:8 data/ui/import.ui:8 data/ui/media.ui:8 data/ui/offline.ui:9 data/ui/photo.ui:8
+#: data/ui/direct.ui:8 data/ui/events_directory.ui:8 data/ui/event.ui:8
+#: data/ui/faces.ui:8 data/ui/import_queue.ui:8 data/ui/import.ui:8
+#: data/ui/media.ui:8 data/ui/offline.ui:9 data/ui/photo.ui:8
 #: data/ui/tags.ui:8 data/ui/trash.ui:9
 msgid "_File"
 msgstr "_Fayl"
 
 #: data/ui/direct.ui:11 data/ui/textentrydialog.ui:53 src/Resources.vala:148
 msgid "_Save"
-msgstr "_Yadda saxla"
+msgstr "_Saxla"
 
 #: data/ui/direct.ui:16
 msgid "Save _As…"
-msgstr "Fərqli yadda _saxla…"
+msgstr "_Fərqli saxla…"
 
-#: data/ui/direct.ui:40 data/ui/events_directory.ui:24 data/ui/event.ui:39 data/ui/faces.ui:39 data/ui/import_queue.ui:30 data/ui/import.ui:32 data/ui/media.ui:39 data/ui/offline.ui:25 data/ui/photo.ui:49
+#: data/ui/direct.ui:40 data/ui/events_directory.ui:24 data/ui/event.ui:39
+#: data/ui/faces.ui:39 data/ui/import_queue.ui:30 data/ui/import.ui:32
+#: data/ui/media.ui:39 data/ui/offline.ui:25 data/ui/photo.ui:49
 #: data/ui/tags.ui:39 data/ui/trash.ui:30 src/Resources.vala:144
 msgid "_Quit"
 msgstr "_Bitir"
 
-#: data/ui/direct.ui:47 data/ui/events_directory.ui:31 data/ui/event.ui:46 data/ui/faces.ui:46 data/ui/import.ui:39 data/ui/media.ui:46 data/ui/offline.ui:32 data/ui/photo.ui:56 data/ui/tags.ui:46
+#: data/ui/direct.ui:47 data/ui/events_directory.ui:31 data/ui/event.ui:46
+#: data/ui/faces.ui:46 data/ui/import.ui:39 data/ui/media.ui:46
+#: data/ui/offline.ui:32 data/ui/photo.ui:56 data/ui/tags.ui:46
 #: data/ui/trash.ui:37 src/Resources.vala:132
 msgid "_Edit"
 msgstr "_Redaktə"
 
-#: data/ui/direct.ui:50 data/ui/events_directory.ui:34 data/ui/event.ui:49 data/ui/faces.ui:49 data/ui/import.ui:42 data/ui/media.ui:49 data/ui/offline.ui:35 data/ui/photo.ui:59 data/ui/tags.ui:49
+#: data/ui/direct.ui:50 data/ui/events_directory.ui:34 data/ui/event.ui:49
+#: data/ui/faces.ui:49 data/ui/import.ui:42 data/ui/media.ui:49
+#: data/ui/offline.ui:35 data/ui/photo.ui:59 data/ui/tags.ui:49
 #: data/ui/trash.ui:40 src/Resources.vala:197
 msgid "_Undo"
-msgstr "_Geri al"
+msgstr "_Geri qaytar"
 
-#: data/ui/direct.ui:55 data/ui/events_directory.ui:39 data/ui/event.ui:54 data/ui/faces.ui:54 data/ui/import.ui:47 data/ui/media.ui:54 data/ui/offline.ui:40 data/ui/photo.ui:64 data/ui/tags.ui:54
+#: data/ui/direct.ui:55 data/ui/events_directory.ui:39 data/ui/event.ui:54
+#: data/ui/faces.ui:54 data/ui/import.ui:47 data/ui/media.ui:54
+#: data/ui/offline.ui:40 data/ui/photo.ui:64 data/ui/tags.ui:54
 #: data/ui/trash.ui:45 src/Resources.vala:200
 msgid "_Redo"
 msgstr "_Təkrarla"
 
-#: data/ui/direct.ui:62 data/ui/events_directory.ui:70 data/ui/event.ui:98 data/ui/faces.ui:98 data/ui/import_queue.ui:37 data/ui/import.ui:73 data/ui/media.ui:98 data/ui/offline.ui:78 data/ui/photo.ui:96
+#: data/ui/direct.ui:62 data/ui/events_directory.ui:70 data/ui/event.ui:98
+#: data/ui/faces.ui:98 data/ui/import_queue.ui:37 data/ui/import.ui:73
+#: data/ui/media.ui:98 data/ui/offline.ui:78 data/ui/photo.ui:96
 #: data/ui/tags.ui:98 data/ui/trash.ui:87
 msgid "_View"
 msgstr "_Baxış"
 
-#: data/ui/direct.ui:65 data/ui/events_directory.ui:124 data/ui/photo.ui:174 src/Resources.vala:134
+#: data/ui/direct.ui:65 data/ui/events_directory.ui:124 data/ui/photo.ui:174
+#: src/Resources.vala:134
 msgid "Fulls_creen"
 msgstr "Tam _ekran"
 
-#: data/ui/direct.ui:72 data/ui/event.ui:259 data/ui/faces.ui:259 data/ui/media.ui:259 data/ui/photo.ui:145 data/ui/tags.ui:259 src/Resources.vala:156
+#: data/ui/direct.ui:72 data/ui/event.ui:259 data/ui/faces.ui:259
+#: data/ui/media.ui:259 data/ui/photo.ui:145 data/ui/tags.ui:259
+#: src/Resources.vala:156
 msgid "Zoom _In"
 msgstr "_Yaxınlaşdır"
 
-#: data/ui/direct.ui:77 data/ui/event.ui:264 data/ui/faces.ui:264 data/ui/media.ui:264 data/ui/photo.ui:150 data/ui/tags.ui:264 src/Resources.vala:157
+#: data/ui/direct.ui:77 data/ui/event.ui:264 data/ui/faces.ui:264
+#: data/ui/media.ui:264 data/ui/photo.ui:150 data/ui/tags.ui:264
+#: src/Resources.vala:157
 msgid "Zoom _Out"
 msgstr "_Uzaqlaşdır"
 
@@ -1210,19 +1524,23 @@ msgstr "_Əvvəlki foto"
 msgid "_Next Photo"
 msgstr "_Növbəti foto"
 
-#: data/ui/direct.ui:116 data/ui/photo.ui:201 src/CollectionPage.vala:97 src/Resources.vala:112
+#: data/ui/direct.ui:116 data/ui/photo.ui:201 src/CollectionPage.vala:97
+#: src/Resources.vala:112
 msgid "Rotate _Right"
 msgstr "Sağa _döndür"
 
-#: data/ui/direct.ui:121 data/ui/photo.ui:206 src/CollectionPage.vala:100 src/Resources.vala:117
+#: data/ui/direct.ui:121 data/ui/photo.ui:206 src/CollectionPage.vala:100
+#: src/Resources.vala:117
 msgid "Rotate _Left"
 msgstr "Sola _döndür"
 
-#: data/ui/direct.ui:126 data/ui/photo.ui:211 src/CollectionPage.vala:103 src/Resources.vala:122
+#: data/ui/direct.ui:126 data/ui/photo.ui:211 src/CollectionPage.vala:103
+#: src/Resources.vala:122
 msgid "Flip Hori_zontally"
 msgstr "_Üfüqi çevir"
 
-#: data/ui/direct.ui:130 data/ui/photo.ui:215 src/CollectionPage.vala:104 src/Resources.vala:125
+#: data/ui/direct.ui:130 data/ui/photo.ui:215 src/CollectionPage.vala:104
+#: src/Resources.vala:125
 msgid "Flip Verti_cally"
 msgstr "_Şaquli çevir"
 
@@ -1234,7 +1552,8 @@ msgstr "_Alətlər"
 msgid "_Crop"
 msgstr "_Kəs"
 
-#: data/ui/direct.ui:149 data/ui/photo.ui:234 src/editing_tools/StraightenTool.vala:98 src/Resources.vala:175
+#: data/ui/direct.ui:149 data/ui/photo.ui:234
+#: src/editing_tools/StraightenTool.vala:98 src/Resources.vala:175
 msgid "_Straighten"
 msgstr "_Düzləşdir"
 
@@ -1250,26 +1569,37 @@ msgstr "_Düzəliş et"
 msgid "_Adjust Date and Time…"
 msgstr "Tarixi və zamanı _düzəlt…"
 
-#: data/ui/direct.ui:179 data/ui/direct.ui:182 data/ui/events_directory.ui:149 data/ui/events_directory.ui:152 data/ui/event.ui:419 data/ui/event.ui:422 data/ui/faces.ui:429 data/ui/faces.ui:432
-#: data/ui/import_queue.ui:64 data/ui/import_queue.ui:67 data/ui/import.ui:182 data/ui/import.ui:185 data/ui/media.ui:402 data/ui/media.ui:405 data/ui/offline.ui:180 data/ui/offline.ui:183 data/ui/photo.ui:388
-#: data/ui/photo.ui:391 data/ui/tags.ui:421 data/ui/tags.ui:424 data/ui/trash.ui:189 data/ui/trash.ui:192 src/Resources.vala:135
+#: data/ui/direct.ui:179 data/ui/direct.ui:182 data/ui/events_directory.ui:149
+#: data/ui/events_directory.ui:152 data/ui/event.ui:419 data/ui/event.ui:422
+#: data/ui/faces.ui:429 data/ui/faces.ui:432 data/ui/import_queue.ui:64
+#: data/ui/import_queue.ui:67 data/ui/import.ui:182 data/ui/import.ui:185
+#: data/ui/media.ui:402 data/ui/media.ui:405 data/ui/offline.ui:180
+#: data/ui/offline.ui:183 data/ui/photo.ui:388 data/ui/photo.ui:391
+#: data/ui/tags.ui:421 data/ui/tags.ui:424 data/ui/trash.ui:189
+#: data/ui/trash.ui:192 src/Resources.vala:135
 msgid "_Help"
 msgstr "_Kömək"
 
-#: data/ui/direct.ui:187 data/ui/events_directory.ui:157 data/ui/event.ui:427 data/ui/faces.ui:437 data/ui/import_queue.ui:72 data/ui/import.ui:190 data/ui/media.ui:410 data/ui/offline.ui:188 data/ui/photo.ui:396
+#: data/ui/direct.ui:187 data/ui/events_directory.ui:157 data/ui/event.ui:427
+#: data/ui/faces.ui:437 data/ui/import_queue.ui:72 data/ui/import.ui:190
+#: data/ui/media.ui:410 data/ui/offline.ui:188 data/ui/photo.ui:396
 #: data/ui/tags.ui:429 data/ui/trash.ui:197
 msgid "_Frequently Asked Questions"
 msgstr "Tez-tez verilən _sualar"
 
-#: data/ui/direct.ui:191 data/ui/events_directory.ui:161 data/ui/event.ui:431 data/ui/faces.ui:441 data/ui/import_queue.ui:76 data/ui/import.ui:194 data/ui/media.ui:414 data/ui/offline.ui:192 data/ui/photo.ui:400
+#: data/ui/direct.ui:191 data/ui/events_directory.ui:161 data/ui/event.ui:431
+#: data/ui/faces.ui:441 data/ui/import_queue.ui:76 data/ui/import.ui:194
+#: data/ui/media.ui:414 data/ui/offline.ui:192 data/ui/photo.ui:400
 #: data/ui/tags.ui:433 data/ui/trash.ui:201
 msgid "_Report a Problem…"
 msgstr "_Problemi bildir…"
 
-#: data/ui/direct.ui:197 data/ui/events_directory.ui:167 data/ui/event.ui:437 data/ui/faces.ui:447 data/ui/import_queue.ui:82 data/ui/import.ui:200 data/ui/media.ui:420 data/ui/offline.ui:198 data/ui/photo.ui:406
+#: data/ui/direct.ui:197 data/ui/events_directory.ui:167 data/ui/event.ui:437
+#: data/ui/faces.ui:447 data/ui/import_queue.ui:82 data/ui/import.ui:200
+#: data/ui/media.ui:420 data/ui/offline.ui:198 data/ui/photo.ui:406
 #: data/ui/tags.ui:439 data/ui/trash.ui:207 src/Resources.vala:128
 msgid "_About"
-msgstr "Haqqında"
+msgstr "H_aqqında"
 
 #: data/ui/editing-toolbar.ui:45 src/Resources.vala:173
 msgid "Crop the photo’s size"
@@ -1307,7 +1637,8 @@ msgstr "Tənzimlə"
 msgid "Mark faces of people in the photo"
 msgstr "Fotoşəkildəki şəxslərin üzlərini işarələyin"
 
-#: data/ui/editing-toolbar.ui:209 data/ui/faces.ui:402 src/faces/FacesBranch.vala:85 src/Resources.vala:307 src/Resources.vala:308
+#: data/ui/editing-toolbar.ui:209 data/ui/faces.ui:402
+#: src/faces/FacesBranch.vala:85 src/Resources.vala:307 src/Resources.vala:308
 msgid "Faces"
 msgstr "Üzlər"
 
@@ -1319,160 +1650,216 @@ msgstr "Əvvəlki fotoya keç"
 msgid "Go to the next photo"
 msgstr "Növbəti fotoya keç"
 
-#: data/ui/events_directory.ui:11 data/ui/event.ui:11 data/ui/faces.ui:11 data/ui/import_queue.ui:17 data/ui/import.ui:11 data/ui/media.ui:11 data/ui/offline.ui:12 data/ui/photo.ui:11 data/ui/tags.ui:11
+#: data/ui/events_directory.ui:11 data/ui/event.ui:11 data/ui/faces.ui:11
+#: data/ui/import_queue.ui:17 data/ui/import.ui:11 data/ui/media.ui:11
+#: data/ui/offline.ui:12 data/ui/photo.ui:11 data/ui/tags.ui:11
 #: data/ui/trash.ui:12
 msgid "_Import From Folder…"
 msgstr "_Qovluqdan idxal et…"
 
-#: data/ui/events_directory.ui:18 data/ui/event.ui:33 data/ui/faces.ui:33 data/ui/import_queue.ui:24 data/ui/import.ui:26 data/ui/media.ui:33 data/ui/offline.ui:19 data/ui/photo.ui:43 data/ui/tags.ui:33
+#: data/ui/events_directory.ui:18 data/ui/event.ui:33 data/ui/faces.ui:33
+#: data/ui/import_queue.ui:24 data/ui/import.ui:26 data/ui/media.ui:33
+#: data/ui/offline.ui:19 data/ui/photo.ui:43 data/ui/tags.ui:33
 #: data/ui/trash.ui:24 data/ui/trash.ui:234 data/ui/trash.ui:242
 msgid "Empty T_rash"
 msgstr "Zibil qutusunu _boşalt"
 
-#: data/ui/events_directory.ui:46 data/ui/event.ui:61 data/ui/faces.ui:61 data/ui/import.ui:54 data/ui/media.ui:61 data/ui/offline.ui:47 data/ui/tags.ui:61 data/ui/trash.ui:52
+#: data/ui/events_directory.ui:46 data/ui/event.ui:61 data/ui/faces.ui:61
+#: data/ui/import.ui:54 data/ui/media.ui:61 data/ui/offline.ui:47
+#: data/ui/tags.ui:61 data/ui/trash.ui:52
 msgid "_Find"
 msgstr "_Tap"
 
-#: data/ui/events_directory.ui:50 data/ui/event.ui:65 data/ui/faces.ui:65 data/ui/media.ui:65 data/ui/offline.ui:51 data/ui/photo.ui:71 data/ui/search_sidebar_context.ui:9 data/ui/sidebar_default_context.ui:9
+#: data/ui/events_directory.ui:50 data/ui/event.ui:65 data/ui/faces.ui:65
+#: data/ui/media.ui:65 data/ui/offline.ui:51 data/ui/photo.ui:71
+#: data/ui/search_sidebar_context.ui:9 data/ui/sidebar_default_context.ui:9
 #: data/ui/tags.ui:65 data/ui/trash.ui:56
 msgid "Ne_w Saved Search…"
 msgstr "_Yeni yadda saxlanmış axtarış…"
 
-#: data/ui/events_directory.ui:57 data/ui/event.ui:85 data/ui/faces.ui:85 data/ui/import.ui:60 data/ui/media.ui:85 data/ui/offline.ui:65 data/ui/tags.ui:85 data/ui/trash.ui:74 src/Resources.vala:793
+#: data/ui/events_directory.ui:57 data/ui/event.ui:85 data/ui/faces.ui:85
+#: data/ui/import.ui:60 data/ui/media.ui:85 data/ui/offline.ui:65
+#: data/ui/tags.ui:85 data/ui/trash.ui:74 src/Resources.vala:793
 msgid "Select _All"
 msgstr "Hamısını _seç"
 
-#: data/ui/events_directory.ui:64 data/ui/event.ui:92 data/ui/faces.ui:92 data/ui/import.ui:67 data/ui/media.ui:92 data/ui/offline.ui:72 data/ui/photo.ui:90 data/ui/tags.ui:92 data/ui/trash.ui:81
+#: data/ui/events_directory.ui:64 data/ui/event.ui:92 data/ui/faces.ui:92
+#: data/ui/import.ui:67 data/ui/media.ui:92 data/ui/offline.ui:72
+#: data/ui/photo.ui:90 data/ui/tags.ui:92 data/ui/trash.ui:81
 #: src/Resources.vala:141 src/Resources.vala:290
 msgid "_Preferences"
-msgstr "_Tərcihlər"
+msgstr "_Seçimlər"
 
-#: data/ui/events_directory.ui:73 data/ui/event.ui:101 data/ui/faces.ui:101 data/ui/import_queue.ui:40 data/ui/import.ui:76 data/ui/media.ui:101 data/ui/offline.ui:81 data/ui/photo.ui:99 data/ui/tags.ui:101
+#: data/ui/events_directory.ui:73 data/ui/event.ui:101 data/ui/faces.ui:101
+#: data/ui/import_queue.ui:40 data/ui/import.ui:76 data/ui/media.ui:101
+#: data/ui/offline.ui:81 data/ui/photo.ui:99 data/ui/tags.ui:101
 #: data/ui/trash.ui:90
 msgid "_Basic Information"
 msgstr "Əsas _məlumat"
 
-#: data/ui/events_directory.ui:78 data/ui/event.ui:106 data/ui/faces.ui:106 data/ui/import.ui:81 data/ui/media.ui:106 data/ui/offline.ui:86 data/ui/photo.ui:104 data/ui/tags.ui:106 data/ui/trash.ui:95
+#: data/ui/events_directory.ui:78 data/ui/event.ui:106 data/ui/faces.ui:106
+#: data/ui/import.ui:81 data/ui/media.ui:106 data/ui/offline.ui:86
+#: data/ui/photo.ui:104 data/ui/tags.ui:106 data/ui/trash.ui:95
 msgid "E_xtended Information"
 msgstr "_Əlavə məlumat"
 
-#: data/ui/events_directory.ui:83 data/ui/event.ui:111 data/ui/faces.ui:111 data/ui/import.ui:86 data/ui/media.ui:111 data/ui/offline.ui:91 data/ui/tags.ui:111 data/ui/trash.ui:100
+#: data/ui/events_directory.ui:83 data/ui/event.ui:111 data/ui/faces.ui:111
+#: data/ui/import.ui:86 data/ui/media.ui:111 data/ui/offline.ui:91
+#: data/ui/tags.ui:111 data/ui/trash.ui:100
 msgid "_Search Bar"
 msgstr "Axtarış _paneli"
 
-#: data/ui/events_directory.ui:88 data/ui/event.ui:116 data/ui/faces.ui:116 data/ui/import.ui:91 data/ui/media.ui:116 data/ui/offline.ui:96 data/ui/photo.ui:109 data/ui/tags.ui:116 data/ui/trash.ui:105
+#: data/ui/events_directory.ui:88 data/ui/event.ui:116 data/ui/faces.ui:116
+#: data/ui/import.ui:91 data/ui/media.ui:116 data/ui/offline.ui:96
+#: data/ui/photo.ui:109 data/ui/tags.ui:116 data/ui/trash.ui:105
 msgid "S_idebar"
 msgstr "_Yan panel"
 
-#: data/ui/events_directory.ui:93 data/ui/event.ui:121 data/ui/faces.ui:121 data/ui/import.ui:96 data/ui/media.ui:121 data/ui/offline.ui:101 data/ui/photo.ui:114 data/ui/tags.ui:121 data/ui/trash.ui:110
+#: data/ui/events_directory.ui:93 data/ui/event.ui:121 data/ui/faces.ui:121
+#: data/ui/import.ui:96 data/ui/media.ui:121 data/ui/offline.ui:101
+#: data/ui/photo.ui:114 data/ui/tags.ui:121 data/ui/trash.ui:110
 msgid "T_oolbar"
 msgstr "_Alətlər paneli"
 
-#: data/ui/events_directory.ui:100 data/ui/event.ui:133 data/ui/faces.ui:133 data/ui/media.ui:133 data/ui/tags.ui:133
+#: data/ui/events_directory.ui:100 data/ui/event.ui:133 data/ui/faces.ui:133
+#: data/ui/media.ui:133 data/ui/tags.ui:133
 msgid "_Comments"
 msgstr "_Rəylər"
 
-#: data/ui/events_directory.ui:107 data/ui/event.ui:242 data/ui/faces.ui:242 data/ui/import_queue.ui:47 data/ui/import.ui:165 data/ui/media.ui:242 data/ui/offline.ui:163 data/ui/photo.ui:128 data/ui/tags.ui:242
+#: data/ui/events_directory.ui:107 data/ui/event.ui:242 data/ui/faces.ui:242
+#: data/ui/import_queue.ui:47 data/ui/import.ui:165 data/ui/media.ui:242
+#: data/ui/offline.ui:163 data/ui/photo.ui:128 data/ui/tags.ui:242
 #: data/ui/trash.ui:172
 msgid "Sort _Events"
 msgstr "Hadisələri _sırala"
 
-#: data/ui/events_directory.ui:110 data/ui/event.ui:230 data/ui/event.ui:245 data/ui/faces.ui:230 data/ui/faces.ui:245 data/ui/import_queue.ui:50 data/ui/import.ui:168 data/ui/media.ui:230 data/ui/media.ui:245
-#: data/ui/offline.ui:166 data/ui/photo.ui:131 data/ui/tags.ui:230 data/ui/tags.ui:245 data/ui/trash.ui:175
+#: data/ui/events_directory.ui:110 data/ui/event.ui:230 data/ui/event.ui:245
+#: data/ui/faces.ui:230 data/ui/faces.ui:245 data/ui/import_queue.ui:50
+#: data/ui/import.ui:168 data/ui/media.ui:230 data/ui/media.ui:245
+#: data/ui/offline.ui:166 data/ui/photo.ui:131 data/ui/tags.ui:230
+#: data/ui/tags.ui:245 data/ui/trash.ui:175
 msgid "_Ascending"
 msgstr "_Artan"
 
-#: data/ui/events_directory.ui:115 data/ui/event.ui:235 data/ui/faces.ui:235 data/ui/import_queue.ui:55 data/ui/media.ui:235 data/ui/offline.ui:171 data/ui/tags.ui:235 data/ui/trash.ui:180
+#: data/ui/events_directory.ui:115 data/ui/event.ui:235 data/ui/faces.ui:235
+#: data/ui/import_queue.ui:55 data/ui/media.ui:235 data/ui/offline.ui:171
+#: data/ui/tags.ui:235 data/ui/trash.ui:180
 msgid "D_escending"
 msgstr "A_zalan"
 
-#: data/ui/events_directory.ui:131 data/ui/event.ui:378 data/ui/faces.ui:372 data/ui/media.ui:372 data/ui/tags.ui:372
+#: data/ui/events_directory.ui:131 data/ui/event.ui:378 data/ui/faces.ui:372
+#: data/ui/media.ui:372 data/ui/tags.ui:372
 msgid "Even_ts"
 msgstr "_Hadisələr"
 
-#: data/ui/events_directory.ui:134 data/ui/events_directory.ui:176 src/Resources.vala:215
+#: data/ui/events_directory.ui:134 data/ui/events_directory.ui:176
+#: src/Resources.vala:215
 msgid "_Merge Events"
 msgstr "Hadisələri _birləşdir"
 
-#: data/ui/events_directory.ui:138 data/ui/events_directory.ui:180 data/ui/event.ui:392 data/ui/event.ui:587 src/Resources.vala:203
+#: data/ui/events_directory.ui:138 data/ui/events_directory.ui:180
+#: data/ui/event.ui:392 data/ui/event.ui:587 src/Resources.vala:203
 msgid "Re_name Event…"
 msgstr "Hadisəni _adlandır…"
 
-#: data/ui/event.ui:16 data/ui/faces.ui:16 data/ui/media.ui:16 data/ui/photo.ui:16 data/ui/tags.ui:16 src/Resources.vala:263
+#: data/ui/event.ui:16 data/ui/faces.ui:16 data/ui/media.ui:16
+#: data/ui/photo.ui:16 data/ui/tags.ui:16 src/Resources.vala:263
 msgid "_Export…"
 msgstr "_İxrac et…"
 
-#: data/ui/event.ui:73 data/ui/faces.ui:73 data/ui/media.ui:73 data/ui/offline.ui:58 data/ui/offline.ui:207 data/ui/offline.ui:221 data/ui/photo.ui:78 data/ui/tags.ui:73 src/Resources.vala:789
+#: data/ui/event.ui:73 data/ui/faces.ui:73 data/ui/media.ui:73
+#: data/ui/offline.ui:58 data/ui/offline.ui:207 data/ui/offline.ui:221
+#: data/ui/photo.ui:78 data/ui/tags.ui:73 src/Resources.vala:789
 msgid "R_emove From Library"
-msgstr "Kitabxanadan çıxar"
+msgstr "Kitabxanadan _çıxar"
 
-#: data/ui/event.ui:128 data/ui/faces.ui:128 data/ui/import.ui:103 data/ui/media.ui:128 data/ui/tags.ui:128
+#: data/ui/event.ui:128 data/ui/faces.ui:128 data/ui/import.ui:103
+#: data/ui/media.ui:128 data/ui/tags.ui:128
 msgid "_Titles"
-msgstr "Başlıqlar"
+msgstr "_Başlıqlar"
 
-#: data/ui/event.ui:138 data/ui/event.ui:403 data/ui/faces.ui:138 data/ui/faces.ui:386 data/ui/media.ui:138 data/ui/media.ui:386 data/ui/photo.ui:373 data/ui/tags.ui:138 data/ui/tags.ui:386
+#: data/ui/event.ui:138 data/ui/event.ui:403 data/ui/faces.ui:138
+#: data/ui/faces.ui:386 data/ui/media.ui:138 data/ui/media.ui:386
+#: data/ui/photo.ui:373 data/ui/tags.ui:138 data/ui/tags.ui:386
 msgid "Ta_gs"
-msgstr "Teqlər"
+msgstr "_Teqlər"
 
-#: data/ui/event.ui:143 data/ui/faces.ui:143 data/ui/media.ui:143 data/ui/photo.ui:121 data/ui/tags.ui:143 src/Resources.vala:252
+#: data/ui/event.ui:143 data/ui/faces.ui:143 data/ui/media.ui:143
+#: data/ui/photo.ui:121 data/ui/tags.ui:143 src/Resources.vala:252
 msgid "_Ratings"
-msgstr "Qiymətləndirmə"
+msgstr "Qiymətləndi_rmə"
 
-#: data/ui/event.ui:150 data/ui/faces.ui:150 data/ui/import.ui:110 data/ui/media.ui:150 data/ui/offline.ui:108 data/ui/tags.ui:150 data/ui/trash.ui:117 src/Resources.vala:255
+#: data/ui/event.ui:150 data/ui/faces.ui:150 data/ui/import.ui:110
+#: data/ui/media.ui:150 data/ui/offline.ui:108 data/ui/tags.ui:150
+#: data/ui/trash.ui:117 src/Resources.vala:255
 msgid "_Filter Photos"
-msgstr "Şəkilləri süz"
+msgstr "Şəkilləri _süz"
 
-#: data/ui/event.ui:183 data/ui/faces.ui:183 data/ui/import.ui:143 data/ui/media.ui:183 data/ui/offline.ui:141 data/ui/search_bar.ui:188 data/ui/tags.ui:183 data/ui/trash.ui:150 src/Resources.vala:248
+#: data/ui/event.ui:183 data/ui/faces.ui:183 data/ui/import.ui:143
+#: data/ui/media.ui:183 data/ui/offline.ui:141 data/ui/search_bar.ui:188
+#: data/ui/tags.ui:183 data/ui/trash.ui:150 src/Resources.vala:248
 msgid "_All Photos"
-msgstr "Bütün şəkillər"
+msgstr "Bütün _şəkillər"
 
-#: data/ui/event.ui:189 data/ui/faces.ui:189 data/ui/import.ui:149 data/ui/media.ui:189 data/ui/offline.ui:147 data/ui/search_bar.ui:182 data/ui/tags.ui:189 data/ui/trash.ui:156 src/Resources.vala:245
+#: data/ui/event.ui:189 data/ui/faces.ui:189 data/ui/import.ui:149
+#: data/ui/media.ui:189 data/ui/offline.ui:147 data/ui/search_bar.ui:182
+#: data/ui/tags.ui:189 data/ui/trash.ui:156 src/Resources.vala:245
 msgid "All + _Rejected"
-msgstr "Bütün + rədd edilənlər"
+msgstr "Bütün + _rədd edilənlər"
 
-#: data/ui/event.ui:195 data/ui/faces.ui:195 data/ui/import.ui:155 data/ui/media.ui:195 data/ui/offline.ui:153 data/ui/search_bar.ui:176 data/ui/tags.ui:195 data/ui/trash.ui:162 src/Resources.vala:241
+#: data/ui/event.ui:195 data/ui/faces.ui:195 data/ui/import.ui:155
+#: data/ui/media.ui:195 data/ui/offline.ui:153 data/ui/search_bar.ui:176
+#: data/ui/tags.ui:195 data/ui/trash.ui:162 src/Resources.vala:241
 msgid "Rejected _Only"
-msgstr "Yalnız rədd edilənlər"
+msgstr "Yalnız rədd _edilənlər"
 
-#: data/ui/event.ui:205 data/ui/faces.ui:205 data/ui/media.ui:205 data/ui/tags.ui:205
+#: data/ui/event.ui:205 data/ui/faces.ui:205 data/ui/media.ui:205
+#: data/ui/tags.ui:205
 msgid "Sort _Photos"
-msgstr "Şəkilləri sırala"
+msgstr "Şəkilləri _sırala"
 
-#: data/ui/event.ui:208 data/ui/faces.ui:208 data/ui/media.ui:208 data/ui/tags.ui:208
+#: data/ui/event.ui:208 data/ui/faces.ui:208 data/ui/media.ui:208
+#: data/ui/tags.ui:208
 msgid "By _Title"
-msgstr "Başlığa görə"
+msgstr "Başlığa _görə"
 
-#: data/ui/event.ui:213 data/ui/faces.ui:213 data/ui/media.ui:213 data/ui/tags.ui:213
+#: data/ui/event.ui:213 data/ui/faces.ui:213 data/ui/media.ui:213
+#: data/ui/tags.ui:213
 msgid "By _Filename"
-msgstr "Fayl adına görə"
+msgstr "_Fayl adına görə"
 
-#: data/ui/event.ui:218 data/ui/faces.ui:218 data/ui/media.ui:218 data/ui/tags.ui:218
+#: data/ui/event.ui:218 data/ui/faces.ui:218 data/ui/media.ui:218
+#: data/ui/tags.ui:218
 msgid "By Exposure _Date"
-msgstr "Çəkilmə tarixinə görə"
+msgstr "Çəkilmə tarixinə _görə"
 
-#: data/ui/event.ui:223 data/ui/faces.ui:223 data/ui/media.ui:223 data/ui/tags.ui:223
+#: data/ui/event.ui:223 data/ui/faces.ui:223 data/ui/media.ui:223
+#: data/ui/tags.ui:223
 msgid "By _Rating"
-msgstr "Qiymətə görə"
+msgstr "Qiymətə gö_rə"
 
-#: data/ui/event.ui:250 data/ui/faces.ui:250 data/ui/import.ui:173 data/ui/media.ui:250 data/ui/photo.ui:136 data/ui/tags.ui:250
+#: data/ui/event.ui:250 data/ui/faces.ui:250 data/ui/import.ui:173
+#: data/ui/media.ui:250 data/ui/photo.ui:136 data/ui/tags.ui:250
 msgid "_Descending"
-msgstr "Azalan sırada"
+msgstr "Azalan sıra_da"
 
-#: data/ui/event.ui:274 data/ui/faces.ui:274 data/ui/media.ui:274 data/ui/tags.ui:274
+#: data/ui/event.ui:274 data/ui/faces.ui:274 data/ui/media.ui:274
+#: data/ui/tags.ui:274
 msgid "_Photos"
-msgstr "Şəkillər"
+msgstr "_Şəkillər"
 
 #: data/ui/event.ui:372 data/ui/event.ui:579 src/Resources.vala:206
 msgid "Make _Key Photo for Event"
-msgstr "Hadisə üçün əsas şəkil et"
+msgstr "Hadisə üçün əsas şə_kil et"
 
-#: data/ui/event.ui:381 data/ui/faces.ui:375 data/ui/media.ui:375 data/ui/tags.ui:375 src/Resources.vala:209
+#: data/ui/event.ui:381 data/ui/faces.ui:375 data/ui/media.ui:375
+#: data/ui/tags.ui:375 src/Resources.vala:209
 msgid "_New Event"
-msgstr "Yeni hadisə"
+msgstr "Ye_ni hadisə"
 
 #: data/ui/event.ui:591 src/Resources.vala:279
 msgid "Edit Event _Comment…"
-msgstr "Hadisə rəyini redaktə et…"
+msgstr "Hadisə rəyini redaktə _et…"
 
 #: data/ui/faces.ui:464
 msgid "Rename…"
@@ -1484,15 +1871,15 @@ msgstr "Sil"
 
 #: data/ui/import_queue.ui:11
 msgid "_Stop Import"
-msgstr "İdxalı dayandır"
+msgstr "İdxalı _dayandır"
 
-#: data/ui/import.ui:16 data/ui/import.ui:209 data/ui/import.ui:298
+#: data/ui/import.ui:16 data/ui/import.ui:209 data/ui/import.ui:329
 msgid "Import _Selected"
-msgstr "Seçilənləri idxal et"
+msgstr "_Seçilənləri idxal et"
 
-#: data/ui/import.ui:20 data/ui/import.ui:213 data/ui/import.ui:328
+#: data/ui/import.ui:20 data/ui/import.ui:213 data/ui/import.ui:359
 msgid "Import _All"
-msgstr "Hamısını idxal et"
+msgstr "H_amısını idxal et"
 
 #: data/ui/import.ui:228
 msgid "Only display photos that have not been imported"
@@ -1502,24 +1889,34 @@ msgstr "Yalnız idxal edilməmiş fotoları göstər"
 msgid "Hide photos already imported"
 msgstr "Artıq idxal edilmiş fotoları gizlət"
 
-#: data/ui/import.ui:279
+#: data/ui/import.ui:279 src/camera/ImportPage.vala:732
+msgid "Stop fetching media from the camera"
+msgstr "Kameradan medianın alınmasını dayandır"
+
+#: data/ui/import.ui:299 data/ui/multitextentrydialog.ui:41
+#: data/ui/textentrydialog.ui:46 src/AppWindow.vala:220 src/AppWindow.vala:245
+#: src/camera/ImportPage.vala:730 src/Dialogs.vala:18 src/Dialogs.vala:26
+#: src/Dialogs.vala:61 src/Dialogs.vala:787 src/Dialogs.vala:818
+#: src/direct/DirectPhotoPage.vala:316 src/library/LibraryWindow.vala:734
+#: src/publishing/PublishingUI.vala:170 src/publishing/PublishingUI.vala:399
+#: src/Resources.vala:130
+msgid "_Cancel"
+msgstr "İ_mtina et"
+
+#: data/ui/import.ui:310
 msgid "Import the selected media files into the library"
 msgstr "Seçilmiş media fayllarını kitabxanaya idxal edin"
 
-#: data/ui/import.ui:309
+#: data/ui/import.ui:340
 msgid "Import all media files into the library"
 msgstr "Bütün media fayllarını kitabxanaya idxal edin"
 
 #: data/ui/login_welcome_pane_widget.ui:30
 msgid "_Log in"
-msgstr "Daxil ol"
+msgstr "Daxi_l ol"
 
-#: data/ui/multitextentrydialog.ui:41 data/ui/textentrydialog.ui:46 src/AppWindow.vala:220 src/AppWindow.vala:245 src/Dialogs.vala:18 src/Dialogs.vala:26 src/Dialogs.vala:61 src/Dialogs.vala:787
-#: src/Dialogs.vala:818 src/direct/DirectPhotoPage.vala:316 src/library/LibraryWindow.vala:734 src/publishing/PublishingUI.vala:170 src/publishing/PublishingUI.vala:399 src/Resources.vala:130
-msgid "_Cancel"
-msgstr "_Ləğv et"
-
-#: data/ui/multitextentrydialog.ui:48 src/Resources.vala:139 src/widgets/FolderButton.vala:17
+#: data/ui/multitextentrydialog.ui:48 src/Resources.vala:139
+#: src/widgets/FolderButton.vala:17
 msgid "_OK"
 msgstr "_Oldu"
 
@@ -1529,25 +1926,26 @@ msgstr "Seçilmiş şəkilləri kitabxanadan çıxar"
 
 #: data/ui/photo_context.ui:20 src/Resources.vala:286
 msgid "_Add Tags…"
-msgstr "Teqlər əlavə et…"
+msgstr "Teqlər əl_avə et…"
 
 #: data/ui/photo_context.ui:138 src/Resources.vala:297
 msgid "Send T_o…"
-msgstr "Göndər…"
+msgstr "_Göndər…"
 
 #: data/ui/photo.ui:181 src/CollectionPage.vala:89
 msgid "S_lideshow"
-msgstr "Slayd-şou"
+msgstr "S_layd-şou"
 
 #: data/ui/photo.ui:257 src/CollectionPage.vala:109 src/Resources.vala:163
 msgid "_Copy Color Adjustments"
-msgstr "Rəng tənzimləmələrini kopyala"
+msgstr "Rəng tənzimləmələrini _kopyala"
 
 #: data/ui/photo.ui:262 src/CollectionPage.vala:112 src/Resources.vala:167
 msgid "_Paste Color Adjustments"
-msgstr "Rəng tənzimləmələrini yapışdır"
+msgstr "Rəng tənzimləmələrini ya_pışdır"
 
-#: data/ui/preferences_dialog.ui:34 src/library/LibraryBranch.vala:28 src/library/LibraryBranch.vala:125
+#: data/ui/preferences_dialog.ui:34 src/library/LibraryBranch.vala:28
+#: src/library/LibraryBranch.vala:125
 msgid "Library"
 msgstr "Kitabxana"
 
@@ -1557,11 +1955,11 @@ msgstr "Kitabxananın yeri"
 
 #: data/ui/preferences_dialog.ui:101
 msgid "_Import photos to:"
-msgstr "Şəkilləri buraya idxal et:"
+msgstr "Şəkilləri buraya _idxal et:"
 
 #: data/ui/preferences_dialog.ui:112
 msgid "_Watch library directory for new files"
-msgstr "Yeni fayllar üçün kitabxananı izləyin"
+msgstr "Yeni fayllar üçün kitabxananı _izləyin"
 
 #: data/ui/preferences_dialog.ui:129
 msgid "Importing"
@@ -1569,7 +1967,7 @@ msgstr "İdxal"
 
 #: data/ui/preferences_dialog.ui:143
 msgid "_Directory structure:"
-msgstr "Qovluq quruluşu:"
+msgstr "Qovluq _quruluşu:"
 
 #: data/ui/preferences_dialog.ui:155
 msgid "Example:"
@@ -1577,7 +1975,7 @@ msgstr "Nümunə:"
 
 #: data/ui/preferences_dialog.ui:164
 msgid "R_ename imported files to lowercase"
-msgstr "İdxal edilmiş faylları kiçik hərflərlə adlandır"
+msgstr "İdxal _edilmiş faylları kiçik hərflərlə adlandır"
 
 #: data/ui/preferences_dialog.ui:180
 msgid "Metadata"
@@ -1585,7 +1983,7 @@ msgstr "Metaməlumat"
 
 #: data/ui/preferences_dialog.ui:193
 msgid "Write tags, titles, and other _metadata to photo files"
-msgstr "Teqləri, başlıqları və digər metaməlumatları şəkil fayllarına yaz"
+msgstr "Teqləri, başlıqları və digər _metaməlumatları şəkil fayllarına yaz"
 
 #: data/ui/preferences_dialog.ui:209
 msgid "RAW Developer"
@@ -1593,11 +1991,11 @@ msgstr "RAW İnkişafçısı"
 
 #: data/ui/preferences_dialog.ui:223
 msgid "De_fault:"
-msgstr "Varsayılan:"
+msgstr "_Standart:"
 
 #: data/ui/preferences_dialog.ui:270
 msgid "_Pattern:"
-msgstr "Naxış:"
+msgstr "_Naxış:"
 
 #: data/ui/preferences_dialog.ui:293
 msgid "Checkered"
@@ -1612,7 +2010,9 @@ msgid "None"
 msgstr "Heç biri"
 
 #: data/ui/preferences_dialog.ui:335
-msgid "When viewing images that are transparent, they will be drawn against this background."
+msgid ""
+"When viewing images that are transparent, they will be drawn against this "
+"background."
 msgstr "Şəffaf şəkillərə baxarkən onlar bu fon üzərində göstəriləcək."
 
 #: data/ui/preferences_dialog.ui:338
@@ -1631,7 +2031,8 @@ msgstr "Ekran"
 msgid "External Editors"
 msgstr "Xarici redaktorlar"
 
-#: data/ui/preferences_dialog.ui:455 data/ui/search_bar.ui:27 src/library/LibraryBranch.vala:95
+#: data/ui/preferences_dialog.ui:455 data/ui/search_bar.ui:27
+#: src/library/LibraryBranch.vala:95
 msgid "Photos"
 msgstr "Şəkillər"
 
@@ -1649,7 +2050,7 @@ msgstr "Profillər"
 
 #: data/ui/preferences_dialog.ui:546
 msgid "Shotwell Preferences"
-msgstr "Shotwell tərcihləri"
+msgstr "Shotwell seçimləri"
 
 #: data/ui/printing_widget.ui:52
 msgid "<b>Printed Image Size</b>"
@@ -1661,7 +2062,7 @@ msgstr "_Standart ölçü istifadə et:"
 
 #: data/ui/printing_widget.ui:90
 msgid "Use a c_ustom size:"
-msgstr "Fərdi ölçü istifadə et:"
+msgstr "Fərdi ölçü istifadə _et:"
 
 #. Abbreviation for "inch"
 #: data/ui/printing_widget.ui:132
@@ -1679,7 +2080,7 @@ msgstr "Şəklin tərəflər nisbətini avtomatik saxla"
 
 #: data/ui/printing_widget.ui:179
 msgid "_Autosize:"
-msgstr "Avtomatik ölçü:"
+msgstr "_Avtomatik ölçü:"
 
 #: data/ui/printing_widget.ui:210
 msgid "<b>Titles</b>"
@@ -1687,7 +2088,7 @@ msgstr "<b>Başlıqlar</b>"
 
 #: data/ui/printing_widget.ui:220
 msgid "Print image _title"
-msgstr "Şəkil başlığını çap et"
+msgstr "Şəkil başlığını çap e_t"
 
 #: data/ui/printing_widget.ui:248
 msgid "<b>Pixel Resolution</b>"
@@ -1695,7 +2096,7 @@ msgstr "<b>Piksel ölçüsü</b>"
 
 #: data/ui/printing_widget.ui:260
 msgid "_Output photo at:"
-msgstr "Şəkli çıxarış et:"
+msgstr "Şəkli çıxarış _et:"
 
 #: data/ui/printing_widget.ui:287
 msgid "pixels per inch"
@@ -1721,9 +2122,10 @@ msgstr "Məlumat qovluğu"
 msgid "Create"
 msgstr "Yarat"
 
-#: data/ui/profile_editor_dialog.ui:104 data/ui/saved_search_dialog.ui:137 src/ProfileBrowser.vala:166
+#: data/ui/profile_editor_dialog.ui:104 data/ui/saved_search_dialog.ui:137
+#: src/ProfileBrowser.vala:166
 msgid "Cancel"
-msgstr "Ləğv et"
+msgstr "İmtina et"
 
 #: data/ui/saved_search_dialog.ui:8
 msgid "Search"
@@ -1731,11 +2133,11 @@ msgstr "Axtarış"
 
 #: data/ui/saved_search_dialog.ui:32
 msgid "_Name of search:"
-msgstr "Axtarışın adı:"
+msgstr "Axtarışı_n adı:"
 
 #: data/ui/saved_search_dialog.ui:58
 msgid "_Match"
-msgstr "Uyğunluq"
+msgstr "_Uyğunluq"
 
 #: data/ui/saved_search_dialog.ui:71
 msgid "any"
@@ -1759,16 +2161,19 @@ msgstr "Oldu"
 
 #: data/ui/savedsearch.ui:9 src/Resources.vala:400
 msgid "Re_name…"
-msgstr "Yenidən adlandır…"
+msgstr "Ye_nidən adlandır…"
 
 #: data/ui/savedsearch.ui:13 src/Resources.vala:399
 msgid "_Edit…"
-msgstr "Redaktə et…"
+msgstr "Redaktə _et…"
 
-#: data/ui/savedsearch.ui:17 data/ui/tags.ui:459 data/ui/trash.ui:63 data/ui/trash.ui:216 data/ui/trash.ui:257 src/Dialogs.vala:18 src/Dialogs.vala:26 src/Dialogs.vala:61 src/Dialogs.vala:748
-#: src/Resources.vala:131 src/Resources.vala:312 src/Resources.vala:345 src/Resources.vala:398 src/Resources.vala:775
+#: data/ui/savedsearch.ui:17 data/ui/tags.ui:459 data/ui/trash.ui:63
+#: data/ui/trash.ui:216 data/ui/trash.ui:257 src/Dialogs.vala:18
+#: src/Dialogs.vala:26 src/Dialogs.vala:61 src/Dialogs.vala:748
+#: src/Resources.vala:131 src/Resources.vala:312 src/Resources.vala:345
+#: src/Resources.vala:398 src/Resources.vala:775
 msgid "_Delete"
-msgstr "Sil"
+msgstr "_Sil"
 
 #: data/ui/search_bar.ui:21
 msgid "Type"
@@ -1782,17 +2187,20 @@ msgstr "Videolar"
 msgid "RAW photos"
 msgstr "RAW fotolar"
 
-#: data/ui/search_bar.ui:60 data/ui/search_bar.ui:78 src/library/FlaggedPage.vala:6
+#: data/ui/search_bar.ui:60 data/ui/search_bar.ui:78
+#: src/library/FlaggedPage.vala:6
 msgid "Flagged"
 msgstr "İşarələnmiş"
 
-#: data/ui/search_bar.ui:118 src/searches/SearchBoolean.vala:193 src/SearchFilter.vala:813
+#: data/ui/search_bar.ui:118 src/searches/SearchBoolean.vala:193
+#: src/SearchFilter.vala:813
 msgid "Rating"
 msgstr "Qiymət"
 
 #: data/ui/search_bar.ui:134
 msgid "Use a saved search to filter items in the current view"
-msgstr "Cari görünüşdə elementləri süzmək üçün yadda saxlanmış axtarışı istifadə et"
+msgstr ""
+"Cari görünüşdə elementləri süzmək üçün yadda saxlanmış axtarışı istifadə et"
 
 #: data/ui/search_bar.ui:151 src/Resources.vala:394
 msgid "Saved Search"
@@ -1800,17 +2208,19 @@ msgstr "Yadda saxlanmış axtarış"
 
 #: data/ui/search_bar.ui:167
 msgid "Type to filter in current view"
-msgstr "Hazırki görünüşdə süzmək üçün daxil edin"
+msgstr "Cari görünüşdə süzmək üçün daxil edin"
 
 #: data/ui/set_background_dialog.ui:9
 msgid "Set as Desktop Background"
 msgstr "Masaüstü arxa fonu kimi təyin et"
 
-#: data/ui/set_background_dialog.ui:19 data/ui/set_background_slideshow_dialog.ui:52
+#: data/ui/set_background_dialog.ui:19
+#: data/ui/set_background_slideshow_dialog.ui:52
 msgid "Use for Desktop"
 msgstr "Masaüstü üçün istifadə et"
 
-#: data/ui/set_background_dialog.ui:28 data/ui/set_background_slideshow_dialog.ui:61
+#: data/ui/set_background_dialog.ui:28
+#: data/ui/set_background_slideshow_dialog.ui:61
 msgid "Use for Lock Screen"
 msgstr "Kilid ekranı üçün istifadə et"
 
@@ -1836,11 +2246,11 @@ msgstr "Masaüstü arxa fonu üçün slayd-şou yarat"
 
 #: data/ui/sidebar_default_context.ui:14 data/ui/tag_sidebar_context.ui:9
 msgid "New _Tag…"
-msgstr "Yeni teq…"
+msgstr "Yeni _teq…"
 
 #: data/ui/slideshow_settings.ui:29
 msgid "_Duration:"
-msgstr "Müddət:"
+msgstr "Mü_ddət:"
 
 #: data/ui/slideshow_settings.ui:30
 msgid "The time (in seconds) to show each photo"
@@ -1848,11 +2258,11 @@ msgstr "Hər şəkilin göstəriləcəyi vaxt (saniyə ilə)"
 
 #: data/ui/slideshow_settings.ui:42
 msgid "_Transition effect:"
-msgstr "Keçid effekti:"
+msgstr "Keçid effek_ti:"
 
 #: data/ui/slideshow_settings.ui:54
 msgid "Transition d_uration:"
-msgstr "Keçid müddəti:"
+msgstr "Keçid _müddəti:"
 
 #: data/ui/slideshow_settings.ui:55
 msgid "The time (in seconds) to show each transition between photos"
@@ -1860,7 +2270,7 @@ msgstr "Şəkillər arasındakı keçidlərin müddəti (saniyə ilə)"
 
 #: data/ui/slideshow_settings.ui:65
 msgid "Show t_itle"
-msgstr "Başlığı göstər"
+msgstr "Başlığı _göstər"
 
 #: data/ui/slideshow_settings.ui:121 data/ui/slideshow_settings.ui:130
 msgid "seconds"
@@ -1868,19 +2278,20 @@ msgstr "saniyə"
 
 #: data/ui/tags.ui:449 src/Resources.vala:137 src/Resources.vala:347
 msgid "_New"
-msgstr "Yeni"
+msgstr "Ye_ni"
 
 #: data/ui/tags.ui:455 src/Resources.vala:313 src/Resources.vala:357
 msgid "_Rename…"
-msgstr "Yenidən adlandır…"
+msgstr "_Adını dəyiş…"
 
 #: data/ui/textentrydialog.ui:23
 msgid "label"
 msgstr "etiket"
 
-#: data/ui/trash.ui:68 data/ui/trash.ui:221 data/ui/trash.ui:266 src/Resources.vala:779
+#: data/ui/trash.ui:68 data/ui/trash.ui:221 data/ui/trash.ui:266
+#: src/Resources.vala:779
 msgid "_Restore"
-msgstr "Bərpa et"
+msgstr "Bə_rpa et"
 
 #: data/ui/trash.ui:255 src/Resources.vala:776
 msgid "Remove the selected photos from the trash"
@@ -1908,11 +2319,13 @@ msgstr ""
 "\n"
 "Daxil ol düyməsinə klikləyin və veb-brauzer vasitəsilə Flickr hesabınıza giriş edin. Flickr hesabınızı Shotwell Connect ilə əlaqələndirmək üçün icazə verməlisiniz."
 
-#: plugins/authenticator/shotwell/FlickrPublishingAuthenticator.vala:90 plugins/authenticator/shotwell/TumblrAuthenticator.vala:100
+#: plugins/authenticator/shotwell/FlickrPublishingAuthenticator.vala:90
+#: plugins/authenticator/shotwell/TumblrAuthenticator.vala:100
 msgid "Preparing for login…"
 msgstr "Daxil olmağa hazırlanır…"
 
-#: plugins/authenticator/shotwell/FlickrPublishingAuthenticator.vala:163 plugins/authenticator/shotwell/TumblrAuthenticator.vala:172
+#: plugins/authenticator/shotwell/FlickrPublishingAuthenticator.vala:163
+#: plugins/authenticator/shotwell/TumblrAuthenticator.vala:172
 msgid "Verifying authorization…"
 msgstr "Səlahiyətləndirmə təsdiqlənir…"
 
@@ -1922,11 +2335,9 @@ msgid ""
 "\n"
 "You must have already signed up for a Google account and set it up for use with YouTube to continue. You can set up most accounts by using your browser to log into the YouTube site at least once.\n"
 "\n"
-"Shotwell uses the YouTube API services <a href=\"https://developers.google.com/youtube\">https://developers.google.com/youtube</a> for accessing your YouTube channel and upload the videos. By using Shotwell to "
-"access YouTube, you agree to be bound to the YouTube Terms of Service as available at <a href=\"https://www.youtube.com/t/terms\">https://www.youtube.com/t/terms</a>\n"
+"Shotwell uses the YouTube API services <a href=\"https://developers.google.com/youtube\">https://developers.google.com/youtube</a> for accessing your YouTube channel and upload the videos. By using Shotwell to access YouTube, you agree to be bound to the YouTube Terms of Service as available at <a href=\"https://www.youtube.com/t/terms\">https://www.youtube.com/t/terms</a>\n"
 "\n"
-"Shotwell's privacy policy regarding the use of data related to your Google account in general and YouTube in particular can be found in our <a href=\"help:shotwell/privacy-policy\">online services privacy "
-"policy</a>\n"
+"Shotwell's privacy policy regarding the use of data related to your Google account in general and YouTube in particular can be found in our <a href=\"help:shotwell/privacy-policy\">online services privacy policy</a>\n"
 "\n"
 "For Google's own privacy policy, please refer to <a href=\"https://policies.google.com/privacy\">https://policies.google.com/privacy</a>"
 msgstr ""
@@ -1934,8 +2345,7 @@ msgstr ""
 "\n"
 "Davam etmək üçün Google hesabınız olmalı və onu YouTube ilə işlətməlisiniz. Hesabınızı qurmaq üçün ən azı bir dəfə səyyahda YouTube saytına daxil olun.\n"
 "\n"
-"Shotwell, YouTube kanalınıza giriş və video yükləmək üçün YouTube API xidmətlərindən <a href=\"https://developers.google.com/youtube\">https://developers.google.com/youtube</a> istifadə edir. Shotwell ilə "
-"YouTube-a daxil olmaqla, <a href=\"https://www.youtube.com/t/terms\">https://www.youtube.com/t/terms</a> ünvanında olan YouTube Xidmət Şərtlərini qəbul etmiş olursunuz.\n"
+"Shotwell, YouTube kanalınıza giriş və video yükləmək üçün YouTube API xidmətlərindən <a href=\"https://developers.google.com/youtube\">https://developers.google.com/youtube</a> istifadə edir. Shotwell ilə YouTube-a daxil olmaqla, <a href=\"https://www.youtube.com/t/terms\">https://www.youtube.com/t/terms</a> ünvanında olan YouTube Xidmət Şərtlərini qəbul etmiş olursunuz.\n"
 "\n"
 "Google hesabınız və xüsusilə YouTube ilə bağlı məlumatların istifadəsinə dair Shotwell məxfilik siyasətini <a href=\"help:shotwell/privacy-policy\">məxfilik siyasəti</a> bölməsində tapa bilərsiniz.\n"
 "\n"
@@ -1945,29 +2355,27 @@ msgstr ""
 msgid ""
 "You are not currently logged into Google Photos.\n"
 "\n"
-"You must have already signed up for a Google account and set it up for use with Google Photos. Shotwell uses the Google Photos API services <a href=\"https://developers.google.com/photos/\">https://"
-"developers.google.com/photos/</a> for all interaction with your Google Photos data. You will have to grant access Shotwell to your Google Photos library.\n"
+"You must have already signed up for a Google account and set it up for use with Google Photos. Shotwell uses the Google Photos API services <a href=\"https://developers.google.com/photos/\">https://developers.google.com/photos/</a> for all interaction with your Google Photos data. You will have to grant access Shotwell to your Google Photos library.\n"
 "\n"
-"Shotwell's privacy policy regarding the use of data related to your Google account in general and Google Photos in particular can be found in our <a href=\"help:shotwell/privacy-policy\">online services "
-"privacy policy</a>. For Google's own privacy policy, please refer to <a href=\"https://policies.google.com/privacy\">https://policies.google.com/privacy</a>"
+"Shotwell's privacy policy regarding the use of data related to your Google account in general and Google Photos in particular can be found in our <a href=\"help:shotwell/privacy-policy\">online services privacy policy</a>. For Google's own privacy policy, please refer to <a href=\"https://policies.google.com/privacy\">https://policies.google.com/privacy</a>"
 msgstr ""
 "Siz hazırda Google Photos hesabınıza daxil olmamısınız.\n"
 "\n"
-"Google Photos istifadə etmək üçün Google hesabınız olmalı və onu quraşdırmalısınız. Shotwell, Google Photos məlumatlarınıza giriş üçün Google Photos API xidmətlərindən <a href=\"https://developers.google.com/"
-"photos/\">https://developers.google.com/photos/</a> istifadə edir. Shotwell-ə Google Photos kitabxananıza giriş icazəsi verməlisiniz.\n"
+"Google Photos istifadə etmək üçün Google hesabınız olmalı və onu quraşdırmalısınız. Shotwell, Google Photos məlumatlarınıza giriş üçün Google Photos API xidmətlərindən <a href=\"https://developers.google.com/photos/\">https://developers.google.com/photos/</a> istifadə edir. Shotwell-ə Google Photos kitabxananıza giriş icazəsi verməlisiniz.\n"
 "\n"
-"Google hesabınız və xüsusilə Google Photos ilə bağlı məlumatların istifadəsinə dair Shotwell məxfilik siyasətini <a href=\"help:shotwell/privacy-policy\">məxfilik siyasəti</a> bölməsində tapa bilərsiniz. "
-"Google-un öz məxfilik siyasəti üçün isə <a href=\"https://policies.google.com/privacy\">https://policies.google.com/privacy</a> səhifəsinə baxın."
+"Google hesabınız və xüsusilə Google Photos ilə bağlı məlumatların istifadəsinə dair Shotwell məxfilik siyasətini <a href=\"help:shotwell/privacy-policy\">məxfilik siyasəti</a> bölməsində tapa bilərsiniz. Google-un öz məxfilik siyasəti üçün isə <a href=\"https://policies.google.com/privacy\">https://policies.google.com/privacy</a> səhifəsinə baxın."
 
 #: plugins/authenticator/shotwell/tumblr_authentication_pane.ui:31
 msgid "_Email address"
-msgstr "E-poçt ünvanı"
+msgstr "_E-poçt ünvanı"
 
-#: plugins/authenticator/shotwell/tumblr_authentication_pane.ui:67 plugins/shotwell-publishing/piwigo_authentication_pane.ui:98
+#: plugins/authenticator/shotwell/tumblr_authentication_pane.ui:67
+#: plugins/shotwell-publishing/piwigo_authentication_pane.ui:98
 msgid "_Password"
 msgstr "_Şifrə"
 
-#: plugins/authenticator/shotwell/tumblr_authentication_pane.ui:83 plugins/shotwell-publishing/piwigo_authentication_pane.ui:125
+#: plugins/authenticator/shotwell/tumblr_authentication_pane.ui:83
+#: plugins/shotwell-publishing/piwigo_authentication_pane.ui:125
 msgid "Log in"
 msgstr "Daxil ol"
 
@@ -1985,50 +2393,72 @@ msgstr ""
 msgid "Visit the Shotwell home page"
 msgstr "Shotwell ana səhifəsinə bax"
 
-#: plugins/common/Resources.vala:26 src/AppWindow.vala:312 src/plugins/SpitInterfaces.vala:175
+#: plugins/common/Resources.vala:26 src/AppWindow.vala:312
+#: src/plugins/SpitInterfaces.vala:175
 msgid "translator-credits"
 msgstr ""
-"Launchpad Contributions:\n"
-"  Elmin Alirzayev https://launchpad.net/~elminalirzayev\n"
-"  Nicat Məmmədov https://launchpad.net/~nicat\n"
-"  Turan Mahmudov https://launchpad.net/~turan-mahmudov-l"
+"Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Elmin Alirzayev https://launchpad.net/~elminalirzayev\n"
+"Nicat Məmmədov https://launchpad.net/~nicat\n"
+"Turan Mahmudov https://launchpad.net/~turan-mahmudov-l"
 
 #. Possible error message when a site presents a bad certificate.
 #: plugins/common/RESTSupport.vala:248
-msgid "⚫ This website presented identification that belongs to a different website."
+msgid ""
+"⚫ This website presented identification that belongs to a different website."
 msgstr "⚫ Bu sayt başqa bir sayta aid identifikasiya təqdim edib."
 
 #. Possible error message when a site presents a bad certificate.
 #: plugins/common/RESTSupport.vala:253
-msgid "⚫ This website’s identification is too old to trust. Check the date on your computer’s calendar."
-msgstr "⚫ Bu saytın identifikasiyası doğru deyil, çox köhnədir. Kompüterinizin tarixini yoxlayın."
+msgid ""
+"⚫ This website’s identification is too old to trust. Check the date on your "
+"computer’s calendar."
+msgstr ""
+"⚫ Bu saytın identifikasiyası doğru deyil, çox köhnədir. Kompüterinizin "
+"tarixini yoxlayın."
 
 #. Possible error message when a site presents a bad certificate.
 #: plugins/common/RESTSupport.vala:258
-msgid "⚫ This website’s identification was not issued by a trusted organization."
+msgid ""
+"⚫ This website’s identification was not issued by a trusted organization."
 msgstr "⚫ Bu saytın identifikasiyası etibarlı təşkilat tərəfindən verilməyib."
 
 #. Possible error message when a site presents a bad certificate.
 #: plugins/common/RESTSupport.vala:263
-msgid "⚫ This website’s identification could not be processed. It may be corrupted."
+msgid ""
+"⚫ This website’s identification could not be processed. It may be corrupted."
 msgstr "⚫ Bu saytın identifikasiyası işlənə bilmir. Ola bilsin, korlanıb."
 
 #. Possible error message when a site presents a bad certificate.
 #: plugins/common/RESTSupport.vala:268
-msgid "⚫ This website’s identification has been revoked by the trusted organization that issued it."
-msgstr "⚫ Bu saytın identifikasiyası onu verən etibarlı təşkilat tərəfindən ləğv edilib."
+msgid ""
+"⚫ This website’s identification has been revoked by the trusted organization"
+" that issued it."
+msgstr ""
+"⚫ Bu saytın identifikasiyası onu verən etibarlı təşkilat tərəfindən ləğv "
+"edilib."
 
 #. Possible error message when a site presents a bad certificate.
 #: plugins/common/RESTSupport.vala:273
-msgid "⚫ This website’s identification cannot be trusted because it uses very weak encryption."
-msgstr "⚫ Bu saytın identifikasiyası yanlışdır, çünki çox zəif şifrələmədən istifadə edir."
+msgid ""
+"⚫ This website’s identification cannot be trusted because it uses very weak "
+"encryption."
+msgstr ""
+"⚫ Bu saytın identifikasiyası yanlışdır, çünki çox zəif şifrələmədən istifadə"
+" edir."
 
 #. Possible error message when a site presents a bad certificate.
 #: plugins/common/RESTSupport.vala:278
-msgid "⚫ This website’s identification is only valid for future dates. Check the date on your computer’s calendar."
-msgstr "⚫ Bu saytın identifikasiyası yalnız gələcək tarixlər üçün doğrudır. Kompüterinizin tarixini yoxlayın."
+msgid ""
+"⚫ This website’s identification is only valid for future dates. Check the "
+"date on your computer’s calendar."
+msgstr ""
+"⚫ Bu saytın identifikasiyası yalnız gələcək tarixlər üçün doğrudır. "
+"Kompüterinizin tarixini yoxlayın."
 
-#: plugins/common/RESTSupport.vala:580 plugins/shotwell-publishing/TumblrPublishing.vala:540 plugins/shotwell-publishing/YoutubeUploader.vala:67
+#: plugins/common/RESTSupport.vala:580
+#: plugins/shotwell-publishing/TumblrPublishing.vala:540
+#: plugins/shotwell-publishing/YoutubeUploader.vala:67
 msgid "A temporary file needed for publishing is unavailable"
 msgstr "Yayımlama üçün lazım olan müvəqqəti fayl mövcud deyil"
 
@@ -2052,8 +2482,14 @@ msgstr "%s üçün TLS sertifikatı təfərrüatları"
 #. %s is the host name that we tried to connect to
 #: plugins/common/SSLCertificatePane.vala:158
 #, c-format
-msgid "This does not look like the real %s. Attackers might be trying to steal or alter information going to or from this site (for example, private messages, credit card information, or passwords)."
-msgstr "Bu, əsl %s kimi görünmür. Hücumçular bu saytdan gedən və ya gələn məlumatları oğurlamağa və ya dəyişdirməyə çalışa bilər (məsələn, şəxsi mesajlar, kredit kartı məlumatları və ya şifrələr)."
+msgid ""
+"This does not look like the real %s. Attackers might be trying to steal or "
+"alter information going to or from this site (for example, private messages,"
+" credit card information, or passwords)."
+msgstr ""
+"Bu, əsl %s kimi görünmür. Hücumçular bu saytdan gedən və ya gələn "
+"məlumatları oğurlamağa və ya dəyişdirməyə çalışa bilər (məsələn, şəxsi "
+"mesajlar, kredit kartı məlumatları və ya şifrələr)."
 
 #: plugins/common/WebAuthenticationPane.vala:32
 msgid "Sign in with your browser to setup an account"
@@ -2063,25 +2499,36 @@ msgstr "Hesab yaratmaq üçün səyyahınızla daxil olun"
 msgid "Continue"
 msgstr "Davam et"
 
-#: plugins/shotwell-publishing/flickr_publishing_options_pane.ui:49 plugins/shotwell-publishing/tumblr_publishing_options_pane.ui:44
+#: plugins/shotwell-publishing/flickr_publishing_options_pane.ui:49
+#: plugins/shotwell-publishing/tumblr_publishing_options_pane.ui:44
 msgid "Photo _size"
-msgstr "Şəklin ölçüsü"
+msgstr "Şəklin ölçü_sü"
 
-#: plugins/shotwell-publishing/flickr_publishing_options_pane.ui:82 plugins/shotwell-publishing/google_photos_publishing_options_pane.ui:60 plugins/shotwell-publishing/piwigo_publishing_options_pane.ui:178
-msgid "_Remove location, camera, and other identifying information before uploading"
-msgstr "Yükləməzdən əvvəl məkan, kamera və digər identifikasiya məlumatlarını sil"
+#: plugins/shotwell-publishing/flickr_publishing_options_pane.ui:82
+#: plugins/shotwell-publishing/google_photos_publishing_options_pane.ui:60
+#: plugins/shotwell-publishing/piwigo_publishing_options_pane.ui:178
+msgid ""
+"_Remove location, camera, and other identifying information before uploading"
+msgstr ""
+"Yükləməzdən əvvəl məkan, kame_ra və digər identifikasiya məlumatlarını sil"
 
-#: plugins/shotwell-publishing/flickr_publishing_options_pane.ui:105 plugins/shotwell-publishing/google_photos_publishing_options_pane.ui:144 plugins/shotwell-publishing/tumblr_publishing_options_pane.ui:85
+#: plugins/shotwell-publishing/flickr_publishing_options_pane.ui:105
+#: plugins/shotwell-publishing/google_photos_publishing_options_pane.ui:144
+#: plugins/shotwell-publishing/tumblr_publishing_options_pane.ui:85
 #: plugins/shotwell-publishing/youtube_publishing_options_pane.ui:51
 msgid "_Logout"
-msgstr "Çıxış et"
+msgstr "Çıxış _et"
 
-#: plugins/shotwell-publishing/flickr_publishing_options_pane.ui:114 plugins/shotwell-publishing/google_photos_publishing_options_pane.ui:152 plugins/shotwell-publishing/tumblr_publishing_options_pane.ui:94
-#: plugins/shotwell-publishing/youtube_publishing_options_pane.ui:59 src/CollectionPage.vala:69 src/LibraryPhotoPage.vala:136
+#: plugins/shotwell-publishing/flickr_publishing_options_pane.ui:114
+#: plugins/shotwell-publishing/google_photos_publishing_options_pane.ui:152
+#: plugins/shotwell-publishing/tumblr_publishing_options_pane.ui:94
+#: plugins/shotwell-publishing/youtube_publishing_options_pane.ui:59
+#: src/CollectionPage.vala:69 src/LibraryPhotoPage.vala:136
 msgid "_Publish"
-msgstr "Yayımla"
+msgstr "_Yayımla"
 
-#: plugins/shotwell-publishing/FlickrPublishing.vala:25 plugins/shotwell-publishing/PiwigoPublishing.vala:45 src/Resources.vala:13
+#: plugins/shotwell-publishing/FlickrPublishing.vala:25
+#: plugins/shotwell-publishing/PiwigoPublishing.vala:45 src/Resources.vala:13
 msgid "Copyright 2016 Software Freedom Conservancy Inc."
 msgstr "Müəllif hüquqları 2016 Software Freedom Conservancy Inc."
 
@@ -2097,34 +2544,41 @@ msgstr ""
 #: plugins/shotwell-publishing/FlickrPublishing.vala:543
 #, c-format
 msgid ""
-"Your free Flickr account limits how many photos you can upload to the "
-"service.\n"
+"Your free Flickr account limits how many photos you can upload to the service.\n"
 "You have uploaded %llu out of your %lld file limit."
 msgstr ""
-"Ödənişsiz Flickr hesabınız xidmətə yükləyə biləcəyiniz fotoların sayını "
-"məhdudlaşdırır.\n"
+"Ödənişsiz Flickr hesabınız xidmətə yükləyə biləcəyiniz fotoların sayını məhdudlaşdırır.\n"
 "%llu fayl limitindən %lld fayl yükləmisiniz."
 
 #: plugins/shotwell-publishing/FlickrPublishing.vala:545
 #, c-format
-msgid "Your Flickr Pro account entitles you to unlimited uploads. You have currently uploaded a file"
-msgid_plural "Your Flickr Pro account entitles you to unlimited uploads. You have currently uploaded %d files"
-msgstr[0] "Sizin Flickr Pro hesabınız limitsiz yükləmə imkanı verir. Hazırda 1 fayl yükləmisiniz"
-msgstr[1] "Sizin Flickr Pro hesabınız limitsiz yükləmə imkanı verir. Hazırda %d fayl yükləmisiniz"
+msgid ""
+"Your Flickr Pro account entitles you to unlimited uploads. You have "
+"currently uploaded a file"
+msgid_plural ""
+"Your Flickr Pro account entitles you to unlimited uploads. You have "
+"currently uploaded %d files"
+msgstr[0] ""
+"Sizin Flickr Pro hesabınız limitsiz yükləmə imkanı verir. Hazırda 1 fayl "
+"yükləmisiniz"
+msgstr[1] ""
+"Sizin Flickr Pro hesabınız limitsiz yükləmə imkanı verir. Hazırda %d fayl "
+"yükləmisiniz"
 
 #: plugins/shotwell-publishing/FlickrPublishing.vala:550
 msgid "Photos _visible to"
-msgstr "Şəkilləri görənlər"
+msgstr "Şəkilləri _görənlər"
 
 #: plugins/shotwell-publishing/FlickrPublishing.vala:552
 msgid "Videos _visible to"
-msgstr "Videoları görənlər"
+msgstr "_Videoları görənlər"
 
 #: plugins/shotwell-publishing/FlickrPublishing.vala:555
 msgid "Photos and videos _visible to"
-msgstr "Şəkil və videoları görənlər"
+msgstr "Şəkil _və videoları görənlər"
 
-#: plugins/shotwell-publishing/FlickrPublishing.vala:596 plugins/shotwell-publishing/PiwigoPublishing.vala:1243
+#: plugins/shotwell-publishing/FlickrPublishing.vala:596
+#: plugins/shotwell-publishing/PiwigoPublishing.vala:1243
 msgid "Everyone"
 msgstr "Hər kəs"
 
@@ -2144,29 +2598,43 @@ msgstr "Yalnız dostlar"
 msgid "Just me"
 msgstr "Yalnız mən"
 
-#: plugins/shotwell-publishing/FlickrPublishing.vala:620 plugins/shotwell-publishing/PiwigoPublishing.vala:1255 plugins/shotwell-publishing/TumblrPublishing.vala:91
+#: plugins/shotwell-publishing/FlickrPublishing.vala:620
+#: plugins/shotwell-publishing/PiwigoPublishing.vala:1255
+#: plugins/shotwell-publishing/TumblrPublishing.vala:91
 msgid "500 × 375 pixels"
 msgstr "500 × 375 piksel"
 
-#: plugins/shotwell-publishing/FlickrPublishing.vala:621 plugins/shotwell-publishing/PiwigoPublishing.vala:1256 plugins/shotwell-publishing/TumblrPublishing.vala:92
+#: plugins/shotwell-publishing/FlickrPublishing.vala:621
+#: plugins/shotwell-publishing/PiwigoPublishing.vala:1256
+#: plugins/shotwell-publishing/TumblrPublishing.vala:92
 msgid "1024 × 768 pixels"
 msgstr "1024 × 768 piksel"
 
-#: plugins/shotwell-publishing/FlickrPublishing.vala:622 plugins/shotwell-publishing/PiwigoPublishing.vala:1257
+#: plugins/shotwell-publishing/FlickrPublishing.vala:622
+#: plugins/shotwell-publishing/PiwigoPublishing.vala:1257
 msgid "2048 × 1536 pixels"
 msgstr "2048 × 1536 piksel"
 
-#: plugins/shotwell-publishing/FlickrPublishing.vala:623 plugins/shotwell-publishing/PiwigoPublishing.vala:1258
+#: plugins/shotwell-publishing/FlickrPublishing.vala:623
+#: plugins/shotwell-publishing/PiwigoPublishing.vala:1258
 msgid "4096 × 3072 pixels"
 msgstr "4096 × 3072 piksel"
 
-#: plugins/shotwell-publishing/FlickrPublishing.vala:624 plugins/shotwell-publishing/PiwigoPublishing.vala:1259 src/Dimensions.vala:15
+#: plugins/shotwell-publishing/FlickrPublishing.vala:624
+#: plugins/shotwell-publishing/PiwigoPublishing.vala:1259
+#: src/Dimensions.vala:15
 msgid "Original size"
 msgstr "Əsl ölçü"
 
 #: plugins/shotwell-publishing/google_photos_publishing_options_pane.ui:47
-msgid "Shotwell can only publish into albums that it created by itself, so this list might be empty despite the fact that you already have albums in your Google Photos account"
-msgstr "Shotwell yalnız özü yaratdığı albomlara şəkil yerləşdirə bilər, buna görə də siyahı boş ola bilər, hətta Google Foto hesabınızda artıq albomlarınız olsa belə"
+msgid ""
+"Shotwell can only publish into albums that it created by itself, so this "
+"list might be empty despite the fact that you already have albums in your "
+"Google Photos account"
+msgstr ""
+"Shotwell yalnız özü yaratdığı albomlara şəkil yerləşdirə bilər, buna görə də"
+" siyahı boş ola bilər, hətta Google Foto hesabınızda artıq albomlarınız olsa"
+" belə"
 
 #: plugins/shotwell-publishing/google_photos_publishing_options_pane.ui:76
 msgid "Photo _size preset"
@@ -2180,13 +2648,20 @@ msgstr "Mövcud albom"
 msgid "A new album named"
 msgstr "Yeni albomun adı"
 
-#: plugins/shotwell-publishing/PhotosPublisher.vala:7 plugins/shotwell-publishing/PiwigoPublishing.vala:1137
+#: plugins/shotwell-publishing/PhotosPublisher.vala:7
+#: plugins/shotwell-publishing/PiwigoPublishing.vala:1137
 msgid "Shotwell Connect"
 msgstr "Shotwell Connect"
 
 #: plugins/shotwell-publishing/PhotosPublisher.vala:363
-msgid "Could not create album, Shotwell is lacking permission to do so. Please re-authenticate and grant Shotwell the required permission to create new media and albums"
-msgstr "Album yaratmaq mümkün olmadı, Shotwell üçün lazımi icazə çatışmır. Xahiş olunur, yenidən kimlik doğrulamaya keçin və yeni media ilə albomlar yaratmaq üçün Shotwell-ə tələb olunan icazəni verin"
+msgid ""
+"Could not create album, Shotwell is lacking permission to do so. Please re-"
+"authenticate and grant Shotwell the required permission to create new media "
+"and albums"
+msgstr ""
+"Album yaratmaq mümkün olmadı, Shotwell üçün lazımi icazə çatışmır. Xahiş "
+"olunur, yenidən kimlik doğrulamaya keçin və yeni media ilə albomlar yaratmaq"
+" üçün Shotwell-ə tələb olunan icazəni verin"
 
 #: plugins/shotwell-publishing/PhotosPublishingPane.vala:15
 msgid "Small (640 × 480 pixels)"
@@ -2204,7 +2679,8 @@ msgstr "Tövsiyə olunan (1600 × 1200 piksel)"
 msgid "Google+ (2048 × 1536 pixels)"
 msgstr "Google+ (2048 × 1536 piksel)"
 
-#: plugins/shotwell-publishing/PhotosPublishingPane.vala:19 src/editing_tools/CropTool.vala:179
+#: plugins/shotwell-publishing/PhotosPublishingPane.vala:19
+#: src/editing_tools/CropTool.vala:179
 msgid "Original Size"
 msgstr "Orijinal ölçü"
 
@@ -2218,15 +2694,17 @@ msgstr "Google Foto-ya %s istifadəçi adı ilə daxil olmusunuz."
 msgid "Videos will appear in:"
 msgstr "Videolar görünəcək:"
 
-#: plugins/shotwell-publishing/PhotosPublishingPane.vala:67 plugins/shotwell-publishing/piwigo_publishing_options_pane.ui:18
+#: plugins/shotwell-publishing/PhotosPublishingPane.vala:67
+#: plugins/shotwell-publishing/piwigo_publishing_options_pane.ui:18
 msgid "Photos will appear in:"
 msgstr "Şəkillər görünəcək:"
 
-#. Activate last known album id. If none was chosen, either use the old default (Shotwell connect)
+#. Activate last known album id. If none was chosen, either use the old
+#. default (Shotwell connect)
 #. or the new "Default album" album for Google Photos
 #: plugins/shotwell-publishing/PhotosPublishingPane.vala:105
 msgid "Default album"
-msgstr "Varsayılan albom"
+msgstr "Standart albom"
 
 #: plugins/shotwell-publishing/PhotosService.vala:28
 msgid "Copyright 2019 Jens Georg <mail@jensge.org>"
@@ -2270,7 +2748,8 @@ msgstr "Foto ölçüsü"
 
 #: plugins/shotwell-publishing/piwigo_publishing_options_pane.ui:186
 msgid "_If a title is set and comment unset, use title as comment"
-msgstr "_Əgər başlıq təyin olunub, rəy yoxdursa, başlıq rəy kimi istifadə olunsun"
+msgstr ""
+"_Əgər başlıq təyin olunub, rəy yoxdursa, başlıq rəy kimi istifadə olunsun"
 
 #: plugins/shotwell-publishing/piwigo_publishing_options_pane.ui:194
 msgid "_Do no upload tags"
@@ -2294,16 +2773,25 @@ msgid "An error message occurred when publishing to Piwigo. Please try again."
 msgstr "Piwigo-ya yerləşdirərkən xəta baş verdi. Zəhmət olmasa təkrar edin."
 
 #: plugins/shotwell-publishing/PiwigoPublishing.vala:1024
-msgid "Enter the URL of your Piwigo photo library as well as the username and password associated with your Piwigo account for that library."
-msgstr "Piwigo foto kitabxananızın URL-sini və həmin kitabxana üçün Piwigo hesabınıza aid istifadəçi adını və şifrəni daxil edin."
+msgid ""
+"Enter the URL of your Piwigo photo library as well as the username and "
+"password associated with your Piwigo account for that library."
+msgstr ""
+"Piwigo foto kitabxananızın URL-sini və həmin kitabxana üçün Piwigo "
+"hesabınıza aid istifadəçi adını və şifrəni daxil edin."
 
 #: plugins/shotwell-publishing/PiwigoPublishing.vala:1025
-msgid "Shotwell cannot contact your Piwigo photo library. Please verify the URL you entered"
-msgstr "Shotwell Piwigo foto kitabxananızla əlaqə qura bilmir. Zəhmət olmasa daxil etdiyiniz URL-i yoxlayın"
+msgid ""
+"Shotwell cannot contact your Piwigo photo library. Please verify the URL you"
+" entered"
+msgstr ""
+"Shotwell Piwigo foto kitabxananızla əlaqə qura bilmir. Zəhmət olmasa daxil "
+"etdiyiniz URL-i yoxlayın"
 
 #: plugins/shotwell-publishing/PiwigoPublishing.vala:1026
 msgid "Username and/or password invalid. Please try again"
-msgstr "İstifadəçi adı və/və ya şifrə yanlışdır. Zəhmət olmasa təkrar yoxlayın"
+msgstr ""
+"İstifadəçi adı və/və ya şifrə yanlışdır. Zəhmət olmasa təkrar yoxlayın"
 
 #: plugins/shotwell-publishing/PiwigoPublishing.vala:1058
 msgid "Invalid URL"
@@ -2346,8 +2834,11 @@ msgid "1280 × 853 pixels"
 msgstr "1280 × 853 piksel"
 
 #: plugins/shotwell-publishing/TumblrPublishing.vala:370
-msgid "TumblrPublisher: start( ): can’t start; this publisher is not restartable."
-msgstr "TumblrYerləşdirici: start( ): başlaya bilmir; bu yerləşdirici yenidən başlada bilinmir."
+msgid ""
+"TumblrPublisher: start( ): can’t start; this publisher is not restartable."
+msgstr ""
+"TumblrYerləşdirici: start( ): başlaya bilmir; bu yerləşdirici yenidən "
+"başlada bilinmir."
 
 #: plugins/shotwell-publishing/TumblrPublishing.vala:424
 #, c-format
@@ -2497,7 +2988,7 @@ msgstr "_Keç"
 
 #: src/AppWindow.vala:245
 msgid "Rename"
-msgstr "Yenidən adlandır"
+msgstr "Adını dəyiş"
 
 #: src/AppWindow.vala:245
 msgid "_Replace"
@@ -2602,51 +3093,79 @@ msgstr "Kameralar"
 msgid "List of all discovered camera devices"
 msgstr "Aşkarlanmış bütün kamera qurğularının siyahısı"
 
-#. Translators: First %s is the name of camera as gotten from GPhoto, second is the GVolume name, e.g. Mass storage camera (510MB volume)
-#. Translators: First %s is the name of camera as gotten from GPhoto, second is the GMount name, e.g. Mass storage camera (510MB volume)
-#: src/camera/DiscoveredCamera.vala:80 src/camera/DiscoveredCamera.vala:84
+#. Translators: First %s is the name of camera as gotten from GPhoto, second
+#. is the GVolume name, e.g. Mass storage camera (510MB volume)
+#. Translators: First %s is the name of camera as gotten from GPhoto, second
+#. is the GMount name, e.g. Mass storage camera (510MB volume)
+#: src/camera/DiscoveredCamera.vala:288 src/camera/DiscoveredCamera.vala:292
 #, c-format
 msgid "%s (%s)"
 msgstr "%s (%s)"
 
-#: src/camera/ImportPage.vala:303 src/Properties.vala:240
+#: src/camera/ImportPage.vala:306 src/Properties.vala:240
 msgid "RAW+JPEG"
 msgstr "RAW+JPEG"
 
-#: src/camera/ImportPage.vala:462
-msgid "Unable to unmount camera. Try unmounting the camera from the file manager."
-msgstr "Kameranı ayırmaq mümkün olmadı. Kameranı fayl idarəedicisindən ayırmağı sınayın."
+#: src/camera/ImportPage.vala:465
+msgid ""
+"Unable to unmount camera. Try unmounting the camera from the file manager."
+msgstr ""
+"Kameranı ayırmaq mümkün olmadı. Kameranı fayl idarəedicisindən ayırmağı "
+"sınayın."
 
-#: src/camera/ImportPage.vala:770
+#: src/camera/ImportPage.vala:625
 msgid "The camera seems to be empty. No photos/videos found to import"
 msgstr "Kamera boş görünür. İdxal ediləcək foto/video tapılmadı"
 
-#: src/camera/ImportPage.vala:774
+#: src/camera/ImportPage.vala:629
 msgid "No new photos/videos found on camera"
 msgstr "Kamerada yeni foto/video tapılmadı"
 
-#. it's mounted, offer to unmount for the user
-#: src/camera/ImportPage.vala:927
-msgid "Shotwell needs to unmount the camera from the filesystem in order to access it. Continue?"
-msgstr "Shotwell kameraya giriş üçün onu fayl sistemindən ayırmalıdır. Davam edilsin?"
+#: src/camera/ImportPage.vala:737
+msgid "_Re-scan"
+msgstr "_Yenidən skan et"
 
-#: src/camera/ImportPage.vala:933
+#: src/camera/ImportPage.vala:739
+msgid "Scan the camera again for media"
+msgstr "Media üçün kameranı yenidən skan et"
+
+#. The user stopped the scan; leave the page in its (empty) non-busy state.
+#: src/camera/ImportPage.vala:796
+msgid "Import cancelled."
+msgstr "İdxaldan imtina edildi."
+
+#. it's mounted, offer to unmount for the user
+#: src/camera/ImportPage.vala:813
+msgid ""
+"Shotwell needs to unmount the camera from the filesystem in order to access "
+"it. Continue?"
+msgstr ""
+"Shotwell kameraya giriş üçün onu fayl sistemindən ayırmalıdır. Davam "
+"edilsin?"
+
+#: src/camera/ImportPage.vala:819
 msgid "_Unmount"
 msgstr "_Ayır"
 
-#: src/camera/ImportPage.vala:938
+#: src/camera/ImportPage.vala:824
 msgid "Please unmount the camera."
 msgstr "Zəhmət olmasa kameranı ayırın."
 
-#: src/camera/ImportPage.vala:945
-msgid "The camera is locked by another application. Shotwell can only access the camera when it’s unlocked. Please close any other application using the camera and try again."
-msgstr "Kamera başqa bir tətbiq tərəfindən kilidlənib. Shotwell yalnız kamera kilidsiz olduqda ona giriş edə bilər. Zəhmət olmasa kameradan istifadə edən digər tətbiqi bağlayın və yenidən cəhd edin."
+#: src/camera/ImportPage.vala:831
+msgid ""
+"The camera is locked by another application. Shotwell can only access the "
+"camera when it’s unlocked. Please close any other application using the "
+"camera and try again."
+msgstr ""
+"Kamera başqa bir tətbiq tərəfindən kilidlənib. Shotwell yalnız kamera "
+"kilidsiz olduqda ona giriş edə bilər. Zəhmət olmasa kameradan istifadə edən "
+"digər tətbiqi bağlayın və yenidən cəhd edin."
 
-#: src/camera/ImportPage.vala:955
+#: src/camera/ImportPage.vala:841
 msgid "Please close any other application using the camera."
 msgstr "Zəhmət olmasa kameradan istifadə edən digər tətbiqləri bağlayın."
 
-#: src/camera/ImportPage.vala:962
+#: src/camera/ImportPage.vala:848
 #, c-format
 msgid ""
 "Unable to fetch previews from the camera:\n"
@@ -2655,88 +3174,106 @@ msgstr ""
 "Kameradan önizləmələri almaq mümkün olmadı:\n"
 "%s"
 
-#: src/camera/ImportPage.vala:979
+#: src/camera/ImportPage.vala:865
 msgid "Unmounting…"
 msgstr "Ayırılır…"
 
-#: src/camera/ImportPage.vala:1072
-msgid "Connecting to camera, please wait…"
-msgstr "Kameraya qoşulur, zəhmət olmasa gözləyin…"
+#. Setup progressbar here. All camera interaction starting below might take
+#. quite some time.
+#. Keep the user entertained
+#: src/camera/ImportPage.vala:938
+msgid "Connecting to camera"
+msgstr "Kameraya qoşulur"
 
-#: src/camera/ImportPage.vala:1104
+#: src/camera/ImportPage.vala:976
 msgid "Starting import, please wait…"
 msgstr "İdxal başlanır, zəhmət olmasa gözləyin…"
 
-#: src/camera/ImportPage.vala:1110
-msgid "Fetching photo information"
-msgstr "Foto məlumatı alınır"
+#: src/camera/ImportPage.vala:982
+msgid "Fetching camera information"
+msgstr "Kamera məlumatları alınır"
 
-#: src/camera/ImportPage.vala:1465
+#: src/camera/ImportPage.vala:987
+msgid "Fetching file list"
+msgstr "Fayl siyahısı alınır"
+
+#: src/camera/ImportPage.vala:1063
+msgid "Associating files"
+msgstr "Fayllar əlaqələndirilir"
+
+#: src/camera/ImportPage.vala:1066
+msgid "Getting preview images and image metadata"
+msgstr "Önizləmə şəkilləri və şəkil metaməlumatları alınır"
+
+#: src/camera/ImportPage.vala:1179
 #, c-format
 msgid "Fetching preview for %s"
 msgstr "%s üçün önizləmə alınır"
 
-#: src/camera/ImportPage.vala:1566
+#: src/camera/ImportPage.vala:1293
 #, c-format
 msgid "Unable to lock camera: %s"
 msgstr "Kameranı kilidləmək mümkün olmadı: %s"
 
-#: src/camera/ImportPage.vala:1655
+#: src/camera/ImportPage.vala:1392
 #, c-format
 msgid "Delete this photo from camera?"
 msgid_plural "Delete these %d photos from camera?"
 msgstr[0] "Bu fotonu kameradan silmək istəyirsiniz?"
 msgstr[1] "Bu %d fotonu kameradan silmək istəyirsiniz?"
 
-#: src/camera/ImportPage.vala:1658
+#: src/camera/ImportPage.vala:1395
 #, c-format
 msgid "Delete this video from camera?"
 msgid_plural "Delete these %d videos from camera?"
 msgstr[0] "Bu videonu kameradan silmək istəyirsiniz?"
 msgstr[1] "Bu %d videonu kameradan silmək istəyirsiniz?"
 
-#: src/camera/ImportPage.vala:1661
+#: src/camera/ImportPage.vala:1398
 #, c-format
 msgid "Delete this photo/video from camera?"
 msgid_plural "Delete these %d photos/videos from camera?"
 msgstr[0] "Bu foto/videonu kameradan silmək istəyirsiniz?"
 msgstr[1] "Bu %d foto/videonu kameradan silmək istəyirsiniz?"
 
-#: src/camera/ImportPage.vala:1664
+#: src/camera/ImportPage.vala:1401
 #, c-format
 msgid "Delete these files from camera?"
 msgid_plural "Delete these %d files from camera?"
 msgstr[0] "Bu faylları kameradan silmək istəyirsiniz?"
 msgstr[1] "Bu %d faylı kameradan silmək istəyirsiniz?"
 
-#: src/camera/ImportPage.vala:1672 src/Dialogs.vala:747
+#: src/camera/ImportPage.vala:1409 src/Dialogs.vala:747
 msgid "_Keep"
 msgstr "_Saxla"
 
-#: src/camera/ImportPage.vala:1694
+#: src/camera/ImportPage.vala:1462
 msgid "Removing photos/videos from camera"
 msgstr "Kameradan foto/videolar silinir"
 
-#: src/camera/ImportPage.vala:1698
+#: src/camera/ImportPage.vala:1498
 #, c-format
 msgid "Unable to delete %d photo/video from the camera due to errors."
-msgid_plural "Unable to delete %d photos/videos from the camera due to errors."
+msgid_plural ""
+"Unable to delete %d photos/videos from the camera due to errors."
 msgstr[0] "%d foto/videonu kameradan silmək mümkün olmadı."
 msgstr[1] "%d foto/videonu kameradan silmək mümkün olmadı."
 
-#: src/CheckerboardPage.vala:129
+#: src/CheckerboardPage.vala:136
 msgid "No photos/videos"
 msgstr "Foto/video yoxdur"
 
-#: src/CheckerboardPage.vala:133
+#: src/CheckerboardPage.vala:140
 msgid "No photos/videos found which match the current filter"
 msgstr "Cari süzgəclə uyğun foto/video tapılmadı"
 
-#: src/CollectionPage.vala:67 src/direct/DirectPhotoPage.vala:76 src/LibraryPhotoPage.vala:131 src/Resources.vala:143
+#: src/CollectionPage.vala:67 src/direct/DirectPhotoPage.vala:76
+#: src/LibraryPhotoPage.vala:131 src/Resources.vala:143
 msgid "_Print"
 msgstr "_Çap et"
 
-#: src/CollectionPage.vala:71 src/direct/DirectPhotoPage.vala:81 src/LibraryPhotoPage.vala:141 src/Resources.vala:193
+#: src/CollectionPage.vala:71 src/direct/DirectPhotoPage.vala:81
+#: src/LibraryPhotoPage.vala:141 src/Resources.vala:193
 msgid "Set as _Desktop Background"
 msgstr "Masaüstü arxa fonu olaraq _qur"
 
@@ -2911,7 +3448,8 @@ msgstr "Zaman tənzimləmə xətası"
 
 #: src/Commands.vala:1444
 msgid "Time adjustments could not be undone on the following photo file."
-msgid_plural "Time adjustments could not be undone on the following photo files."
+msgid_plural ""
+"Time adjustments could not be undone on the following photo files."
 msgstr[0] "Zaman tənzimləməsi bu şəkil faylında geri qaytarıla bilmədi."
 msgstr[1] "Zaman tənzimləməsi bu şəkil fayllarında geri qaytarıla bilmədi."
 
@@ -3006,12 +3544,14 @@ msgstr ""
 msgid "Unable to restore photo database %s"
 msgstr "Şəkil verilənlər bazası %s bərpa edilə bilmədi"
 
-#. Use empty list for addresses instead of null to word around bug in xdg-desktop-portal-gtk
+#. Use empty list for addresses instead of null to word around bug in xdg-
+#. desktop-portal-gtk
 #: src/DesktopIntegration.vala:111
 msgid "Send files per Mail: "
 msgstr "Faylları e-poçt ilə göndər: "
 
-#. Translators: The first %s is the name of the file, the second %s is the reason why it could not be sent
+#. Translators: The first %s is the name of the file, the second %s is the
+#. reason why it could not be sent
 #: src/DesktopIntegration.vala:114
 #, c-format
 msgid "Unable to send file %s, %s"
@@ -3122,8 +3662,10 @@ msgid_plural "seconds"
 msgstr[0] "saniyə"
 msgstr[1] "saniyə"
 
-#. "Unmodified" and "Current," though they appear in the "Format:" popup menu, really
-#. aren't formats so much as they are operating modes that determine specific formats.
+#. "Unmodified" and "Current," though they appear in the "Format:" popup menu,
+#. really
+#. aren't formats so much as they are operating modes that determine specific
+#. formats.
 #. Hereafter we'll refer to these as "special formats."
 #: src/dialogs/ExportDialog.vala:13
 msgid "Unmodified"
@@ -3155,7 +3697,8 @@ msgid "Export _metadata:"
 msgstr "Meta məlumatı _ixrac et:"
 
 #. We're installed system-wide, so use the system help.
-#. We're being run from the build directory; we'll have to handle clicks to this
+#. We're being run from the build directory; we'll have to handle clicks to
+#. this
 #. link manually ourselves, due to a limitation of help: URIs.
 #: src/dialogs/Preferences.vala:116 src/dialogs/Preferences.vala:120
 msgid "(Help)"
@@ -3232,10 +3775,18 @@ msgid "This will remove the saved search “%s”. Continue?"
 msgstr "Bu, saxlanılmış “%s” axtarışını siləcək. Davam edilsin?"
 
 #: src/Dialogs.vala:34
-msgid "Switching developers will undo all changes you have made to this photo in Shotwell"
-msgid_plural "Switching developers will undo all changes you have made to these photos in Shotwell"
-msgstr[0] "İnkişafçıları dəyişmək, bu şəkilə Shotwell-də etdiyiniz bütün dəyişiklikləri geri qaytaracaq"
-msgstr[1] "İnkişafçıları dəyişmək, bu şəkillərə Shotwell-də etdiyiniz bütün dəyişiklikləri geri qaytaracaq"
+msgid ""
+"Switching developers will undo all changes you have made to this photo in "
+"Shotwell"
+msgid_plural ""
+"Switching developers will undo all changes you have made to these photos in "
+"Shotwell"
+msgstr[0] ""
+"İnkişafçıları dəyişmək, bu şəkilə Shotwell-də etdiyiniz bütün dəyişiklikləri"
+" geri qaytaracaq"
+msgstr[1] ""
+"İnkişafçıları dəyişmək, bu şəkillərə Shotwell-də etdiyiniz bütün "
+"dəyişiklikləri geri qaytaracaq"
 
 #: src/Dialogs.vala:38
 msgid "_Switch Developer"
@@ -3269,8 +3820,12 @@ msgstr "Şəkilləri ixrac et"
 #. Yes - display an alternate error message here.
 #: src/Dialogs.vala:128
 #, c-format
-msgid "Shotwell couldn’t create a file for editing this photo because you do not have permission to write to %s."
-msgstr "Shotwell bu şəkili redaktə etmək üçün fayl yarada bilmədi, çünki %s üçün yazma icazəniz yoxdur."
+msgid ""
+"Shotwell couldn’t create a file for editing this photo because you do not "
+"have permission to write to %s."
+msgstr ""
+"Shotwell bu şəkili redaktə etmək üçün fayl yarada bilmədi, çünki %s üçün "
+"yazma icazəniz yoxdur."
 
 #: src/Dialogs.vala:143
 msgid ""
@@ -3317,9 +3872,7 @@ msgid_plural "Of these, %d files were successfully imported."
 msgstr[0] "Onlardan %d fayl uğurla idxal edildi."
 msgstr[1] "Onlardan %d fayl uğurla idxal edildi."
 
-#.
 #. Duplicates
-#.
 #: src/Dialogs.vala:242
 msgid "Duplicate Photos/Videos Not Imported:"
 msgstr "Surətlənən şəkillər/videolar idxal edilmədi:"
@@ -3328,37 +3881,41 @@ msgstr "Surətlənən şəkillər/videolar idxal edilmədi:"
 msgid "duplicates existing media item"
 msgstr "mövcud media elementini surətləyir"
 
-#.
 #. Files Not Imported Due to Camera Errors
-#.
 #: src/Dialogs.vala:257
 msgid "Photos/Videos Not Imported Due to Camera Errors:"
 msgstr "Kamera xətaları səbəbindən şəkillər/videolar idxal edilmədi:"
 
-#: src/Dialogs.vala:260 src/Dialogs.vala:275 src/Dialogs.vala:290 src/Dialogs.vala:306 src/Dialogs.vala:321 src/Dialogs.vala:335
+#: src/Dialogs.vala:260 src/Dialogs.vala:275 src/Dialogs.vala:290
+#: src/Dialogs.vala:306 src/Dialogs.vala:321 src/Dialogs.vala:335
 msgid "error message:"
 msgstr "xəta mesajı:"
 
-#.
 #. Files Not Imported Because They Weren't Recognized as Photos or Videos
-#.
 #: src/Dialogs.vala:271
-msgid "Files Not Imported Because They Weren’t Recognized as Photos or Videos:"
+msgid ""
+"Files Not Imported Because They Weren’t Recognized as Photos or Videos:"
 msgstr "Fayllar şəkil və ya video kimi tanınmadığı üçün idxal edilmədi:"
 
-#.
-#. Photos/Videos Not Imported Because They Weren't in a Format Shotwell Understands
-#.
+#. Photos/Videos Not Imported Because They Weren't in a Format Shotwell
+#. Understands
 #: src/Dialogs.vala:286
-msgid "Photos/Videos Not Imported Because They Weren’t in a Format Shotwell Understands:"
-msgstr "Şəkillər/videolar Shotwell-in başa düşdüyü formatda olmadığından idxal edilmədi:"
+msgid ""
+"Photos/Videos Not Imported Because They Weren’t in a Format Shotwell "
+"Understands:"
+msgstr ""
+"Şəkillər/videolar Shotwell-in başa düşdüyü formatda olmadığından idxal "
+"edilmədi:"
 
-#.
-#. Photos/Videos Not Imported Because Shotwell Couldn't Copy Them into its Library
-#.
+#. Photos/Videos Not Imported Because Shotwell Couldn't Copy Them into its
+#. Library
 #: src/Dialogs.vala:301
-msgid "Photos/Videos Not Imported Because Shotwell Couldn’t Copy Them into its Library:"
-msgstr "Şəkillər/videolar Shotwell kitabxanasına kopyalana bilmədiyi üçün idxal edilmədi:"
+msgid ""
+"Photos/Videos Not Imported Because Shotwell Couldn’t Copy Them into its "
+"Library:"
+msgstr ""
+"Şəkillər/videolar Shotwell kitabxanasına kopyalana bilmədiyi üçün idxal "
+"edilmədi:"
 
 #: src/Dialogs.vala:305
 #, c-format
@@ -3369,16 +3926,13 @@ msgstr ""
 "%s kopyalana bilmədi\n"
 "\t→ %s"
 
-#.
-#. Photos/Videos Not Imported Because GDK Pixbuf Library Identified them as Corrupt
-#.
+#. Photos/Videos Not Imported Because GDK Pixbuf Library Identified them as
+#. Corrupt
 #: src/Dialogs.vala:317
 msgid "Photos/Videos Not Imported Because Files Are Corrupt:"
 msgstr "Şəkillər/videolar fayllar zədələndiyi üçün idxal edilmədi:"
 
-#.
 #. Photos/Videos Not Imported for Other Reasons
-#.
 #: src/Dialogs.vala:332
 msgid "Photos/Videos Not Imported for Other Reasons:"
 msgstr "Şəkillər/videolar başqa səbəblərə görə idxal edilmədi:"
@@ -3409,56 +3963,94 @@ msgstr[1] "%d surətli şəkil/video idxal edilmədi:\n"
 msgid "1 photo failed to import due to a file or hardware error:\n"
 msgid_plural "%d photos failed to import due to a file or hardware error:\n"
 msgstr[0] "1 foto fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
-msgstr[1] "%d foto fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
+msgstr[1] ""
+"%d foto fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
 
 #: src/Dialogs.vala:375
 #, c-format
 msgid "1 video failed to import due to a file or hardware error:\n"
 msgid_plural "%d videos failed to import due to a file or hardware error:\n"
-msgstr[0] "1 video fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
-msgstr[1] "%d video fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
+msgstr[0] ""
+"1 video fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
+msgstr[1] ""
+"%d video fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
 
 #: src/Dialogs.vala:378
 #, c-format
 msgid "1 photo/video failed to import due to a file or hardware error:\n"
-msgid_plural "%d photos/videos failed to import due to a file or hardware error:\n"
-msgstr[0] "1 foto/video fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
-msgstr[1] "%d foto/video fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
+msgid_plural ""
+"%d photos/videos failed to import due to a file or hardware error:\n"
+msgstr[0] ""
+"1 foto/video fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
+msgstr[1] ""
+"%d foto/video fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
 
 #: src/Dialogs.vala:381
 #, c-format
 msgid "1 file failed to import due to a file or hardware error:\n"
 msgid_plural "%d files failed to import due to a file or hardware error:\n"
 msgstr[0] "1 fayl fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
-msgstr[1] "%d fayl fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
+msgstr[1] ""
+"%d fayl fayl və ya avadanlıq xətası səbəbindən idxal edilə bilmədi:\n"
 
 #: src/Dialogs.vala:395
 #, c-format
-msgid "1 photo failed to import because the photo library folder was not writable:\n"
-msgid_plural "%d photos failed to import because the photo library folder was not writable:\n"
-msgstr[0] "1 foto idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən deyil:\n"
-msgstr[1] "%d foto idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən deyil:\n"
+msgid ""
+"1 photo failed to import because the photo library folder was not "
+"writable:\n"
+msgid_plural ""
+"%d photos failed to import because the photo library folder was not "
+"writable:\n"
+msgstr[0] ""
+"1 foto idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən "
+"deyil:\n"
+msgstr[1] ""
+"%d foto idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən "
+"deyil:\n"
 
 #: src/Dialogs.vala:398
 #, c-format
-msgid "1 video failed to import because the photo library folder was not writable:\n"
-msgid_plural "%d videos failed to import because the photo library folder was not writable:\n"
-msgstr[0] "1 video idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən deyil:\n"
-msgstr[1] "%d video idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən deyil:\n"
+msgid ""
+"1 video failed to import because the photo library folder was not "
+"writable:\n"
+msgid_plural ""
+"%d videos failed to import because the photo library folder was not "
+"writable:\n"
+msgstr[0] ""
+"1 video idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən "
+"deyil:\n"
+msgstr[1] ""
+"%d video idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən "
+"deyil:\n"
 
 #: src/Dialogs.vala:401
 #, c-format
-msgid "1 photo/video failed to import because the photo library folder was not writable:\n"
-msgid_plural "%d photos/videos failed to import because the photo library folder was not writable:\n"
-msgstr[0] "1 foto/video idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən deyil:\n"
-msgstr[1] "%d foto/video idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən deyil:\n"
+msgid ""
+"1 photo/video failed to import because the photo library folder was not "
+"writable:\n"
+msgid_plural ""
+"%d photos/videos failed to import because the photo library folder was not "
+"writable:\n"
+msgstr[0] ""
+"1 foto/video idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla "
+"bilən deyil:\n"
+msgstr[1] ""
+"%d foto/video idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla "
+"bilən deyil:\n"
 
 #: src/Dialogs.vala:404
 #, c-format
-msgid "1 file failed to import because the photo library folder was not writable:\n"
-msgid_plural "%d files failed to import because the photo library folder was not writable:\n"
-msgstr[0] "1 fayl idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən deyil:\n"
-msgstr[1] "%d fayl idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən deyil:\n"
+msgid ""
+"1 file failed to import because the photo library folder was not writable:\n"
+msgid_plural ""
+"%d files failed to import because the photo library folder was not "
+"writable:\n"
+msgstr[0] ""
+"1 fayl idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən "
+"deyil:\n"
+msgstr[1] ""
+"%d fayl idxal edilə bilmədi, çünki foto kitabxanası qovluğu yazıla bilən "
+"deyil:\n"
 
 #: src/Dialogs.vala:418
 #, c-format
@@ -3517,7 +4109,8 @@ msgstr[0] "1 fayl zədələndiyi üçün idxal edilə bilmədi:\n"
 msgstr[1] "%d fayl zədələndiyi üçün idxal edilə bilmədi:\n"
 
 #. we have no notion of "unsupported" video files right now in Shotwell (all
-#. standard container formats are supported, it's just that the streams in them
+#. standard container formats are supported, it's just that the streams in
+#. them
 #. might or might not be interpretable), so this message does not need to be
 #. media specific
 #: src/Dialogs.vala:467
@@ -3585,7 +4178,8 @@ msgid_plural "%d photos/videos successfully imported.\n"
 msgstr[0] "1 şəkil/video uğurla idxal edildi.\n"
 msgstr[1] "%d şəkil/video uğurla idxal edildi.\n"
 
-#. if no media items were imported at all (i.e. an empty directory attempted), need to at least
+#. if no media items were imported at all (i.e. an empty directory attempted),
+#. need to at least
 #. report that nothing was imported
 #: src/Dialogs.vala:538
 msgid "No photos or videos imported.\n"
@@ -3647,9 +4241,12 @@ msgstr "Xarici redaktələri geri qaytarmaq?"
 #: src/Dialogs.vala:779
 #, c-format
 msgid "This will destroy all changes made to the external file. Continue?"
-msgid_plural "This will destroy all changes made to %d external files. Continue?"
-msgstr[0] "Bu, xarici faylda edilmiş bütün dəyişiklikləri siləcək. Davam edilsin?"
-msgstr[1] "Bu, %d xarici faylda edilmiş bütün dəyişiklikləri siləcək. Davam edilsin?"
+msgid_plural ""
+"This will destroy all changes made to %d external files. Continue?"
+msgstr[0] ""
+"Bu, xarici faylda edilmiş bütün dəyişiklikləri siləcək. Davam edilsin?"
+msgstr[1] ""
+"Bu, %d xarici faylda edilmiş bütün dəyişiklikləri siləcək. Davam edilsin?"
 
 #: src/Dialogs.vala:783
 msgid "Re_vert External Edit"
@@ -3701,11 +4298,17 @@ msgstr[1] ""
 msgid "Tags (separated by commas):"
 msgstr "Teqlər (vergüllə ayrılmış):"
 
-#. This function is used to determine whether or not files should be copied or linked when imported.
-#. Returns ACCEPT for copy, REJECT for link, and CANCEL for (drum-roll) cancel.
+#. This function is used to determine whether or not files should be copied or
+#. linked when imported.
+#. Returns ACCEPT for copy, REJECT for link, and CANCEL for (drum-roll)
+#. cancel.
 #: src/Dialogs.vala:1002
-msgid "Shotwell can copy the photos into your library folder or it can import them without copying."
-msgstr "Shotwell şəkilləri kitabxana qovluğuna kopyalaya bilər və ya onları kopyalamadan idxal edə bilər."
+msgid ""
+"Shotwell can copy the photos into your library folder or it can import them "
+"without copying."
+msgstr ""
+"Shotwell şəkilləri kitabxana qovluğuna kopyalaya bilər və ya onları "
+"kopyalamadan idxal edə bilər."
 
 #: src/Dialogs.vala:1007
 msgid "Co_py Photos"
@@ -3788,10 +4391,16 @@ msgstr[1] ""
 
 #: src/Dialogs.vala:1082
 #, c-format
-msgid "The photo or video cannot be moved to your desktop trash. Delete this file?"
-msgid_plural "%d photos/videos cannot be moved to your desktop trash. Delete these files?"
-msgstr[0] "Foto və ya video masaüstü zibil qutusuna köçürülə bilməz. Bu faylı silmək istəyirsiniz?"
-msgstr[1] "%d foto/video masaüstü zibil qutusuna köçürülə bilməz. Bu faylları silmək istəyirsiniz?"
+msgid ""
+"The photo or video cannot be moved to your desktop trash. Delete this file?"
+msgid_plural ""
+"%d photos/videos cannot be moved to your desktop trash. Delete these files?"
+msgstr[0] ""
+"Foto və ya video masaüstü zibil qutusuna köçürülə bilməz. Bu faylı silmək "
+"istəyirsiniz?"
+msgstr[1] ""
+"%d foto/video masaüstü zibil qutusuna köçürülə bilməz. Bu faylları silmək "
+"istəyirsiniz?"
 
 #. Alert the user that the files were not removed.
 #: src/Dialogs.vala:1099
@@ -3883,7 +4492,9 @@ msgstr "%s fotosunu açmaq mümkün olmadı. Üzr istəyirik."
 #: src/direct/DirectPhotoPage.vala:315
 #, c-format
 msgid "%s has unsaved changes. If you quit now, these changes will be lost."
-msgstr "%s yadda saxlanılmamış dəyişikliklərə malikdir. İndi çıxsanız, bu dəyişikliklər itəcək."
+msgstr ""
+"%s yadda saxlanılmamış dəyişikliklərə malikdir. İndi çıxsanız, bu "
+"dəyişikliklər itəcək."
 
 #: src/direct/DirectPhotoPage.vala:316
 msgid "Discard changes"
@@ -3896,7 +4507,7 @@ msgstr "%s üzərinə saxlanarkən xəta baş verdi: %s"
 
 #: src/direct/DirectPhotoPage.vala:387
 msgid "Save As"
-msgstr "Fərqli yadda saxla"
+msgstr "Fərqli saxla"
 
 #: src/direct/DirectPhotoPage.vala:403
 msgid "Supported image formats"
@@ -3917,12 +4528,14 @@ msgstr "%s izlənilə bilmir: Bu qovluq deyil (%s)"
 msgid "Photo source file missing: %s"
 msgstr "Foto mənbə faylı yoxdur: %s"
 
-#: src/editing_tools/AdjustTool.vala:45 src/editing_tools/StraightenTool.vala:100
+#: src/editing_tools/AdjustTool.vala:45
+#: src/editing_tools/StraightenTool.vala:100
 msgid "_Reset"
 msgstr "_Sıfırla"
 
 #. fit both on the top line, emit and move on
-#: src/editing_tools/AdjustTool.vala:59 src/Properties.vala:449 src/Properties.vala:453 src/Properties.vala:460
+#: src/editing_tools/AdjustTool.vala:59 src/Properties.vala:449
+#: src/Properties.vala:453 src/Properties.vala:460
 msgid "Exposure:"
 msgstr "Ekspozisiya:"
 
@@ -4001,7 +4614,8 @@ msgstr "Bu foto üçün kəsmə sahəsini təyin et"
 
 #: src/editing_tools/CropTool.vala:98
 msgid "Pivot the crop rectangle between portrait and landscape orientations"
-msgstr "Kəsmə düzbucaqlısını portret və landşaft istiqamətləri arasında döndər"
+msgstr ""
+"Kəsmə düzbucaqlısını portret və landşaft istiqamətləri arasında döndər"
 
 #: src/editing_tools/CropTool.vala:176
 msgid "Unconstrained"
@@ -4015,7 +4629,8 @@ msgstr "Kvadrat"
 msgid "Screen"
 msgstr "Ekran"
 
-#: src/editing_tools/CropTool.vala:180 src/editing_tools/CropTool.vala:183 src/editing_tools/CropTool.vala:193 src/editing_tools/CropTool.vala:203
+#: src/editing_tools/CropTool.vala:180 src/editing_tools/CropTool.vala:183
+#: src/editing_tools/CropTool.vala:193 src/editing_tools/CropTool.vala:203
 msgid "-"
 msgstr "-"
 
@@ -4116,7 +4731,7 @@ msgstr "Seçilmiş sahədəki qırmızı-göz effektlərini sil"
 msgid "Angle:"
 msgstr "Bucaq:"
 
-#: src/events/EventPage.vala:127
+#: src/events/EventPage.vala:132
 msgid "No Event"
 msgstr "Hadisə yoxdur"
 
@@ -4286,7 +4901,7 @@ msgid ""
 "Do you want to continue importing photos?"
 msgstr ""
 "Shotwell fotoları ev qovluğunuza idxal etmək üçün qurulub.\n"
-"Bunu Redaktə et %s Tərcihləri bölməsindən dəyişməyinizi tövsiyə edirik.\n"
+"Bunu Redaktə et %s Seçimləri bölməsindən dəyişməyinizi tövsiyə edirik.\n"
 "Fotoları idxal etməyə davam etmək istəyirsiniz?"
 
 #: src/library/LibraryWindow.vala:734
@@ -4351,27 +4966,43 @@ msgstr "Fotolar silinir"
 
 #: src/main.vala:52
 #, c-format
-msgid "Your photo library is not compatible with this version of Shotwell. It appears it was created by Shotwell %s (schema %d). This version is %s (schema %d). Please use the latest version of Shotwell."
-msgstr "Foto kitabxananız bu Shotwell versiyası ilə uyğun deyil. Görünür ki, Shotwell %s (sxema %d) ilə yaradılıb. Bu versiya %s (sxema %d). Zəhmət olmasa Shotwell-in ən son versiyasını istifadə edin."
+msgid ""
+"Your photo library is not compatible with this version of Shotwell. It "
+"appears it was created by Shotwell %s (schema %d). This version is %s "
+"(schema %d). Please use the latest version of Shotwell."
+msgstr ""
+"Foto kitabxananız bu Shotwell versiyası ilə uyğun deyil. Görünür ki, "
+"Shotwell %s (sxema %d) ilə yaradılıb. Bu versiya %s (sxema %d). Zəhmət "
+"olmasa Shotwell-in ən son versiyasını istifadə edin."
 
 #: src/main.vala:57
 #, c-format
-msgid "Shotwell was unable to upgrade your photo library from version %s (schema %d) to %s (schema %d). For more information please check the Shotwell Wiki at %s"
-msgstr "Shotwell foto kitabxananızı %s versiyasından (sxema %d) %s versiyasına (sxema %d) yüksəldə bilmədi. Əlavə məlumat üçün Shotwell Vikisinə baxın: %s"
+msgid ""
+"Shotwell was unable to upgrade your photo library from version %s (schema "
+"%d) to %s (schema %d). For more information please check the Shotwell Wiki "
+"at %s"
+msgstr ""
+"Shotwell foto kitabxananızı %s versiyasından (sxema %d) %s versiyasına "
+"(sxema %d) yüksəldə bilmədi. Əlavə məlumat üçün Shotwell Vikisinə baxın: %s"
 
 #: src/main.vala:63
 #, c-format
 msgid ""
-"Your photo library is not compatible with this version of Shotwell. It appears it was created by Shotwell %s (schema %d). This version is %s (schema %d). Please clear your library by deleting %s and re-import "
-"your photos."
+"Your photo library is not compatible with this version of Shotwell. It "
+"appears it was created by Shotwell %s (schema %d). This version is %s "
+"(schema %d). Please clear your library by deleting %s and re-import your "
+"photos."
 msgstr ""
-"Foto kitabxananız bu Shotwell versiyası ilə uyğun deyil. Görünür ki, Shotwell %s (sxema %d) ilə yaradılıb. Bu versiya %s (sxema %d). Zəhmət olmasa kitabxananızı %s faylını silərək təmizləyin və fotoları "
-"yenidən idxal edin."
+"Foto kitabxananız bu Shotwell versiyası ilə uyğun deyil. Görünür ki, "
+"Shotwell %s (sxema %d) ilə yaradılıb. Bu versiya %s (sxema %d). Zəhmət "
+"olmasa kitabxananızı %s faylını silərək təmizləyin və fotoları yenidən idxal"
+" edin."
 
 #: src/main.vala:69
 #, c-format
 msgid "Unknown error attempting to verify Shotwell’s database: %s"
-msgstr "Shotwell verilənlər bazasını yoxlama zamanı naməlum xəta baş verdi: %s"
+msgstr ""
+"Shotwell verilənlər bazasını yoxlama zamanı naməlum xəta baş verdi: %s"
 
 #: src/main.vala:79
 msgid "Unable to start Shotwell"
@@ -4432,7 +5063,9 @@ msgstr "Mövcud profilləri göstər"
 #: src/main.vala:416
 #, c-format
 msgid "Run “%s --help” to see a full list of available command line options.\n"
-msgstr "Mövcud əmr sətiri seçimlərinin tam siyahısını görmək üçün “%s --help” icra edin.\n"
+msgstr ""
+"Mövcud əmr sətiri seçimlərinin tam siyahısını görmək üçün “%s --help” icra "
+"edin.\n"
 
 #: src/main.vala:424
 msgid "Choose Shotwell's profile"
@@ -4441,7 +5074,8 @@ msgstr "Shotwell profilini seçin"
 #: src/main.vala:458
 #, c-format
 msgid "Profile %s does not exist. Did you mean to pass --create as well?"
-msgstr "Profil %s mövcud deyil. Yəqin ki, --create parametrini də verməliydiniz?"
+msgstr ""
+"Profil %s mövcud deyil. Yəqin ki, --create parametrini də verməliydiniz?"
 
 #: src/MapWidget.vala:601
 msgid "Improve this map"
@@ -4449,7 +5083,8 @@ msgstr "Bu xəritəni yaxşılaşdır"
 
 #: src/MapWidget.vala:651
 msgid "Lock or unlock map for geotagging by dragging pictures onto the map"
-msgstr "Şəkilləri xəritəyə sürüşdürərək xəritəni geoteqləmə üçün kilidlə və ya aç"
+msgstr ""
+"Şəkilləri xəritəyə sürüşdürərək xəritəni geoteqləmə üçün kilidlə və ya aç"
 
 #: src/MediaMonitor.vala:398
 #, c-format
@@ -4489,22 +5124,22 @@ msgstr "HEIF"
 msgid "JPEG"
 msgstr "JPEG"
 
-#: src/photos/JfifSupport.vala:272
+#: src/photos/JfifSupport.vala:274
 #, c-format
 msgid "Low (%d%%)"
 msgstr "Aşağı (%d%%)"
 
-#: src/photos/JfifSupport.vala:275
+#: src/photos/JfifSupport.vala:277
 #, c-format
 msgid "Medium (%d%%)"
 msgstr "Orta (%d%%)"
 
-#: src/photos/JfifSupport.vala:278
+#: src/photos/JfifSupport.vala:280
 #, c-format
 msgid "High (%d%%)"
 msgstr "Yüksək (%d%%)"
 
-#: src/photos/JfifSupport.vala:281
+#: src/photos/JfifSupport.vala:283
 #, c-format
 msgid "Maximum (%d%%)"
 msgstr "Maksimum (%d%%)"
@@ -4525,8 +5160,10 @@ msgstr "TIFF"
 msgid "WebP"
 msgstr "WebP"
 
-#. TRANSLATORS: "modified" here is part of a file name that was changed with another image tool outside of Shotwell. Note that there are potential issues with UTF-8 characters
-#: src/Photo.vala:3983
+#. TRANSLATORS: "modified" here is part of a file name that was changed with
+#. another image tool outside of Shotwell. Note that there are potential
+#. issues with UTF-8 characters
+#: src/Photo.vala:4001
 msgid "modified"
 msgstr "dəyişdirilmiş"
 
@@ -4534,7 +5171,8 @@ msgstr "dəyişdirilmiş"
 msgid "Enable or disable the plugin"
 msgstr "Qoşmanı aktiv və ya deaktiv et"
 
-#. TRANSLATORS: %s is the name of an online service such as YouTube, Mastodon, ...
+#. TRANSLATORS: %s is the name of an online service such as YouTube, Mastodon,
+#. ...
 #: src/plugins/ManifestWidget.vala:155
 #, c-format
 msgid "Manage accounts for %s"
@@ -4655,7 +5293,9 @@ msgid "Remove profile “%s”"
 msgstr "“%s” profilini sil"
 
 #: src/ProfileBrowser.vala:165
-msgid "None of the options will remove any of the images associated with this profile"
+msgid ""
+"None of the options will remove any of the images associated with this "
+"profile"
 msgstr "Seçimlərin heç biri bu profilə bağlı şəkilləri silməyəcək"
 
 #: src/ProfileBrowser.vala:166
@@ -4751,7 +5391,7 @@ msgstr "Fayl ölçüsü:"
 
 #: src/Properties.vala:606
 msgid "Current Development:"
-msgstr "Hazırkı inkişaf:"
+msgstr "Cari inkişaf:"
 
 #: src/Properties.vala:608
 msgid "Original dimensions:"
@@ -4821,7 +5461,8 @@ msgstr "%s-ə yayımlama davam edə bilmir, çünki xəta baş verdi:"
 
 #: src/publishing/PublishingPluginHost.vala:98
 msgid "To try publishing to another service, select one from the above menu."
-msgstr "Başqa xidmətə yayımlamağa çalışmaq üçün yuxarıdakı menyudan birini seçin."
+msgstr ""
+"Başqa xidmətə yayımlamağa çalışmaq üçün yuxarıdakı menyudan birini seçin."
 
 #: src/publishing/PublishingUI.vala:67
 msgid "Publish Photos"
@@ -4856,11 +5497,15 @@ msgstr "Yayımlamaq mümkün deyil"
 #: src/publishing/PublishingUI.vala:282
 #, c-format
 msgid ""
-"Shotwell cannot publish the selected items because you do not have a compatible publishing plugin enabled. To correct this, choose Edit %s Preferences and enable one or more of the publishing plugins on the "
-"Plugins tab."
+"Shotwell cannot publish the selected items because you do not have a "
+"compatible publishing plugin enabled. To correct this, choose Edit %s "
+"Preferences and enable one or more of the publishing plugins on the Plugins "
+"tab."
 msgstr ""
-"Seçilmiş elementləri yayımlamaq mümkün deyil, çünki uyğun yayımlama qoşması aktiv deyil. Bunu düzəltmək üçün \"%s tərcihlərini redaktə et\"i seçin və <b>Qoşmalar</b> vərəqəsində bir və ya bir neçə yayımlama "
-"qoşmasını aktiv edin."
+"Shotwell seçilmiş elementləri yayımlaya bilmir, çünki uyğun yayımlama "
+"qoşması aktiv deyil. Bunu düzəltmək üçün Redaktə %s Seçimlər bölməsini seçin"
+" və Qoşmalar vərəqəsində bir və ya bir neçə yayımlama qoşmasını "
+"aktivləşdirin."
 
 #: src/publishing/PublishingUI.vala:394
 msgid "_Close"
@@ -4878,7 +5523,8 @@ msgstr "Hesab məlumatları alınır…"
 msgid "Logging in…"
 msgstr "Daxil olunur…"
 
-#. Here, we check whether more than one item is being uploaded, and if so, display
+#. Here, we check whether more than one item is being uploaded, and if so,
+#. display
 #. an alternate message.
 #: src/publishing/SuccessPaneWidget.vala:15
 msgid "The selected video was successfully published."
@@ -4944,7 +5590,7 @@ msgstr "_İrəli"
 
 #: src/Resources.vala:136
 msgid "Leave _Fullscreen"
-msgstr "Tam ekranı tərk et"
+msgstr "Tam ekranı tərk _et"
 
 #: src/Resources.vala:138
 msgid "_Next"
@@ -4968,11 +5614,11 @@ msgstr "_Fərqli yadda saxla"
 
 #: src/Resources.vala:150
 msgid "Sort _Ascending"
-msgstr "Artan sırala"
+msgstr "_Artan sırala"
 
 #: src/Resources.vala:151
 msgid "Sort _Descending"
-msgstr "Azalan sırala"
+msgstr "Azalan _sırala"
 
 #: src/Resources.vala:152
 msgid "_Stop"
@@ -4984,7 +5630,7 @@ msgstr "_Silinməni geri al"
 
 #: src/Resources.vala:154
 msgid "_Normal Size"
-msgstr "Normal ölçü"
+msgstr "_Normal ölçü"
 
 #: src/Resources.vala:155
 msgid "Best _Fit"
@@ -5012,7 +5658,7 @@ msgstr "Orijinala qayıt"
 
 #: src/Resources.vala:190
 msgid "Revert External E_dits"
-msgstr "Xarici düzəlişlərə qayıt"
+msgstr "Xarici _düzəlişlərə qayıt"
 
 #: src/Resources.vala:191
 msgid "Revert to the master photo"
@@ -5028,11 +5674,11 @@ msgstr "_Masaüstü slaydşou kimi təyin et…"
 
 #: src/Resources.vala:198
 msgid "Undo"
-msgstr "Geri al"
+msgstr "Geri qaytar"
 
 #: src/Resources.vala:201
 msgid "Redo"
-msgstr "Təkrar et"
+msgstr "Təkrarla"
 
 #: src/Resources.vala:207
 msgid "Make Key Photo for Event"
@@ -5150,7 +5796,7 @@ msgstr "_Çap et…"
 
 #: src/Resources.vala:267
 msgid "Pu_blish…"
-msgstr "Yayımla…"
+msgstr "_Yayımla…"
 
 #. Button label
 #: src/Resources.vala:273
@@ -5183,7 +5829,7 @@ msgstr "_İşarələ"
 
 #: src/Resources.vala:305
 msgid "Un_flag"
-msgstr "İşarəni götür"
+msgstr "İşarəni _götür"
 
 #: src/Resources.vala:310
 msgid "Modify Faces"
@@ -5232,7 +5878,7 @@ msgstr "Teqi sil"
 #: src/Resources.vala:350
 #, c-format
 msgid "Re_name Tag “%s”…"
-msgstr "“%s” teqini yenidən adlandır…"
+msgstr "“%s” teqi_ni yenidən adlandır…"
 
 #: src/Resources.vala:354
 #, c-format
@@ -5261,8 +5907,8 @@ msgstr[1] "Seçilmiş fotoları “%s” teqi ilə işarələ"
 #, c-format
 msgid "Remove Tag “%s” From _Photo"
 msgid_plural "Remove Tag “%s” From _Photos"
-msgstr[0] "Fotodan “%s” teqini sil"
-msgstr[1] "Fotolardan “%s” teqini sil"
+msgstr[0] "Fotodan “%s” teqini _sil"
+msgstr[1] "Fotolardan “%s” teqini _sil"
 
 #: src/Resources.vala:381
 #, c-format
@@ -5274,12 +5920,15 @@ msgstr[1] "Fotolardan “%s” teqini sil"
 #: src/Resources.vala:387
 #, c-format
 msgid "Unable to rename tag to “%s” because the tag already exists."
-msgstr "Teqi “%s” olaraq dəyişmək mümkün deyil, çünki belə bir teq artıq mövcuddur."
+msgstr ""
+"Teqi “%s” olaraq dəyişmək mümkün deyil, çünki belə bir teq artıq mövcuddur."
 
 #: src/Resources.vala:391
 #, c-format
 msgid "Unable to rename search to “%s” because the search already exists."
-msgstr "Axtarışı “%s” olaraq dəyişmək mümkün deyil, çünki belə bir axtarış artıq mövcuddur."
+msgstr ""
+"Axtarışı “%s” olaraq dəyişmək mümkün deyil, çünki belə bir axtarış artıq "
+"mövcuddur."
 
 #: src/Resources.vala:396
 msgid "Delete Search"
@@ -5298,14 +5947,15 @@ msgstr "“%s” axtarışını sil"
 #: src/Resources.vala:411
 #, c-format
 msgid "Unable to rename face to “%s” because the face already exists."
-msgstr "Üzü “%s” olaraq dəyişmək mümkün deyil, çünki belə bir üz artıq mövcuddur."
+msgstr ""
+"Üzü “%s” olaraq dəyişmək mümkün deyil, çünki belə bir üz artıq mövcuddur."
 
 #: src/Resources.vala:415
 #, c-format
 msgid "Remove Face “%s” From _Photo"
 msgid_plural "Remove Face “%s” From _Photos"
-msgstr[0] "Fotodan “%s” üzünü sil"
-msgstr[1] "Fotolardan “%s” üzünü sil"
+msgstr[0] "Fotodan “%s” üzünü _sil"
+msgstr[1] "Fotolardan “%s” üzünü _sil"
 
 #: src/Resources.vala:420
 #, c-format
@@ -5318,12 +5968,12 @@ msgstr[1] "Fotolardan “%s” üzünü sil"
 #: src/Resources.vala:426 src/Resources.vala:431
 #, c-format
 msgid "_Train Face “%s” From Photo"
-msgstr "Üzü “%s” fotoşəkildən öyrət"
+msgstr "Üzü “%s” fo_toşəkildən öyrət"
 
 #: src/Resources.vala:439
 #, c-format
 msgid "Re_name Face “%s”…"
-msgstr "Üzü “%s” yenidən adlandır…"
+msgstr "Üzü “%s” ye_nidən adlandır…"
 
 #: src/Resources.vala:443
 #, c-format
@@ -5395,20 +6045,27 @@ msgstr "Bütün elementləri seç"
 
 #. ...precache the timestamp string...
 #. / Locale-specific time format for 12-hour time, i.e. 8:31 PM
-#. / Precede modifier with a dash ("-") to pad with spaces, otherwise will pad with zeroes
-#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-format
-#. / Locale-specific time format for 12-hour time with seconds, i.e. 8:31:42 PM
-#. / Precede modifier with a dash ("-") to pad with spaces, otherwise will pad with zeroes
-#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-format
+#. / Precede modifier with a dash ("-") to pad with spaces, otherwise will pad
+#. with zeroes
+#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-
+#. format
+#. / Locale-specific time format for 12-hour time with seconds, i.e. 8:31:42
+#. PM
+#. / Precede modifier with a dash ("-") to pad with spaces, otherwise will pad
+#. with zeroes
+#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-
+#. format
 #. / Locale-specific calendar date format, i.e. "Tue Mar 08, 2006"
-#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-format
+#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-
+#. format
 #: src/Resources.vala:853
 msgid "%a %b %d, %Y"
 msgstr "%a %b %d, %Y"
 
 #. / Locale-specific starting date format for multi-date strings,
 #. / i.e. the "Tue Mar 08" in "Tue Mar 08 - 10, 2006"
-#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-format
+#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-
+#. format
 #: src/Resources.vala:859
 #, no-c-format
 msgctxt "MultidayFormat"
@@ -5417,7 +6074,8 @@ msgstr "%a %b %d"
 
 #. / Locale-specific ending date format for multi-date strings,
 #. / i.e. the "10, 2006" in "Tue Mar 08 - 10, 2006"
-#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-format
+#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-
+#. format
 #: src/Resources.vala:864
 msgctxt "MultidayFormat"
 msgid "%d, %Y"
@@ -5425,7 +6083,8 @@ msgstr "%d, %Y"
 
 #. / Locale-specific calendar date format for multi-month strings,
 #. / i.e. the "Tue Mar 08" in "Tue Mar 08 to Mon Apr 06, 2006"
-#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-format
+#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-
+#. format
 #: src/Resources.vala:870
 #, no-c-format
 msgctxt "MultimonthFormat"
@@ -5434,7 +6093,8 @@ msgstr "%a %b %d"
 
 #. / Locale-specific calendar date format for multi-month strings,
 #. / i.e. the "Mon Apr 06, 2006" in "Tue Mar 08 to Mon Apr 06, 2006"
-#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-format
+#. / See http://developer.gnome.org/glib/2.32/glib-GDateTime.html#g-date-time-
+#. format
 #: src/Resources.vala:875
 msgctxt "MultimonthFormat"
 msgid "%a %b %d, %Y"
@@ -5446,7 +6106,8 @@ msgid "contains"
 msgstr "ehtiva edir"
 
 #. Ordering must correspond with Context
-#: src/searches/SavedSearchDialog.vala:166 src/searches/SavedSearchDialog.vala:495
+#: src/searches/SavedSearchDialog.vala:166
+#: src/searches/SavedSearchDialog.vala:495
 msgid "is exactly"
 msgstr "dəqiqdir"
 
@@ -5462,7 +6123,8 @@ msgstr "ilə bitir"
 msgid "does not contain"
 msgstr "ehtiva etmir"
 
-#: src/searches/SavedSearchDialog.vala:167 src/searches/SavedSearchDialog.vala:499
+#: src/searches/SavedSearchDialog.vala:167
+#: src/searches/SavedSearchDialog.vala:499
 msgid "is not set"
 msgstr "təyin edilməyib"
 
@@ -5471,7 +6133,9 @@ msgid "is set"
 msgstr "təyin edilib"
 
 #. Ordering must correspond with SearchConditionMediaType.Context
-#: src/searches/SavedSearchDialog.vala:236 src/searches/SavedSearchDialog.vala:370 src/searches/SavedSearchDialog.vala:439
+#: src/searches/SavedSearchDialog.vala:236
+#: src/searches/SavedSearchDialog.vala:370
+#: src/searches/SavedSearchDialog.vala:439
 msgid "is"
 msgstr "dir"
 
@@ -5706,15 +6370,23 @@ msgstr "Videoları ixrac et"
 #~ msgid "_Match photo aspect ratio"
 #~ msgstr "Şəklin nisbətinə uyğunlaşdır"
 
-#~ msgid "A file required for publishing is unavailable. Publishing to Flickr can’t continue."
-#~ msgstr "Yayımlama üçün tələb olunan fayl mövcud deyil. Flickr-a yayımlama davam edə bilməz."
+#~ msgid ""
+#~ "A file required for publishing is unavailable. Publishing to Flickr can’t "
+#~ "continue."
+#~ msgstr ""
+#~ "Yayımlama üçün tələb olunan fayl mövcud deyil. Flickr-a yayımlama davam edə "
+#~ "bilməz."
 
 #, c-format
 #~ msgid "Could not load UI: %s"
 #~ msgstr "İstifadəçi interfeysi yüklənə bilmədi: %s"
 
-#~ msgid "A file required for publishing is unavailable. Publishing to YouTube can’t continue."
-#~ msgstr "Yayımlama üçün tələb olunan fayl mövcud deyil. YouTube-a yayımlamağa davam etmək mümkün deyil."
+#~ msgid ""
+#~ "A file required for publishing is unavailable. Publishing to YouTube can’t "
+#~ "continue."
+#~ msgstr ""
+#~ "Yayımlama üçün tələb olunan fayl mövcud deyil. YouTube-a yayımlamağa davam "
+#~ "etmək mümkün deyil."
 
 #~ msgid "Pin Toolbar"
 #~ msgstr "Alətlər çubuğunu sabitlə"
@@ -5728,7 +6400,8 @@ msgstr "Videoları ixrac et"
 #~ msgstr "%s-dən idxal davam etdirilə bilmədi, çünki xəta baş verdi:"
 
 #~ msgid "To try importing from another service, select one from the above menu."
-#~ msgstr "Başqa xidmətdən idxalı yoxlamaq üçün yuxarıdakı menyudan birini seçin."
+#~ msgstr ""
+#~ "Başqa xidmətdən idxalı yoxlamaq üçün yuxarıdakı menyudan birini seçin."
 
 #~ msgid ""
 #~ "You do not have any data imports plugins enabled.\n"
